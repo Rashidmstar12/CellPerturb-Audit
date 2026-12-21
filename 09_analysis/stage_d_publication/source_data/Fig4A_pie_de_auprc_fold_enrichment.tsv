@@ -1,0 +1,4 @@
+Cohort	n_valid_conditions	actual_de_prevalence_mean	actual_de_prevalence_median	PIE_p_de_auprc_mean	PIE_p_de_auprc_fold_over_prevalence	PIE_abs_delta_p_auprc_mean	PIE_abs_delta_p_auprc_fold_over_prevalence	B02_native_mpc_abs_delta_auprc_mean	B02_native_mpc_abs_delta_auprc_fold_over_prevalence	B03_R5_mpc_abs_delta_auprc_mean	B03_R5_mpc_abs_delta_auprc_fold_over_prevalence	B05_Ridge_mpc_abs_delta_auprc_mean	B05_Ridge_mpc_abs_delta_auprc_fold_over_prevalence
+D03 Beta Line (prev 0.91%)	20	0.009133	0.000125	0.01053	1.15	0.101773	11.14	0.019994	2.19	0.019103	2.09	0.022912	2.51
+D01 CD4+ T Cell (prev 1.49%)	240	0.014855	0.004817	0.017895	1.2	0.024521	1.65	0.02055	1.38	0.034557	2.33	0.034782	2.34
+D02 Mac Pooled (prev 0.27%)	328	0.002702	0.000624	0.00568	2.1	0.013104	4.85	0.003539	1.31	0.007249	2.68	0.007282	2.69

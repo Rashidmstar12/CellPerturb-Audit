@@ -1,0 +1,16 @@
+model	hyperparams	val_n	val_pearson_mean	val_rmse_mean
+B05_Ridge	alpha=0.01	10	0.34027	0.02543
+B05_Ridge	alpha=0.1	10	0.36638	0.02369
+B05_Ridge	alpha=1.0	10	0.3705	0.02349
+B05_Ridge	alpha=10.0	10	0.37008	0.0232
+B05_Ridge	alpha=100.0	10	0.33108	0.02349
+B05_Ridge	alpha=1000.0	10	0.31062	0.02372
+B07_MLP	hidden=(16,),alpha=0.1	10	0.3172	0.02404
+B07_MLP	hidden=(16,),alpha=1.0	10	0.37204	0.02344
+B07_MLP	hidden=(16,),alpha=10.0	10	0.37153	0.02312
+B07_MLP	hidden=(32,),alpha=0.1	10	0.35743	0.0237
+B07_MLP	hidden=(32,),alpha=1.0	10	0.37307	0.02344
+B07_MLP	hidden=(32,),alpha=10.0	10	0.37121	0.02312
+B07_MLP	hidden=(64,),alpha=0.1	10	0.36557	0.02364
+B07_MLP	hidden=(64,),alpha=1.0	10	0.37054	0.02355
+B07_MLP	hidden=(64,),alpha=10.0	10	0.37138	0.02312

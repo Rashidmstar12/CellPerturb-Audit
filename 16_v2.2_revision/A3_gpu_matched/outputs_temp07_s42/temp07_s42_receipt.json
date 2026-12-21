@@ -1,0 +1,261 @@
+{
+  "timestamp_utc": "2026-12-18T23:20:17.351824+00:00",
+  "status": "STOPPED_WALL_CAP",
+  "stopped_by_wall_cap": true,
+  "hardware": {
+    "run_tag": "temp07_s42",
+    "mode": "sampled_t07",
+    "seed": 42,
+    "max_new_tokens": 8192,
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "cuda": "13.0",
+    "devices": [
+      {
+        "index": 0,
+        "name": "Tesla T4",
+        "vram_gib": 14.56,
+        "cc": [
+          7,
+          5
+        ]
+      },
+      {
+        "index": 1,
+        "name": "Tesla T4",
+        "vram_gib": 14.56,
+        "cc": [
+          7,
+          5
+        ]
+      }
+    ],
+    "bf16_native": false,
+    "bf16_emulated": true,
+    "bundle_sha256": "9d10cdfc2184a05e6eca1d7c3db9d1984eafcfeacbe13265e223a23c98a6b9c2"
+  },
+  "model_load_sec": 111.27,
+  "bf16_probe": {
+    "has_nan": false,
+    "has_inf": false
+  },
+  "mem_after_load": [
+    {
+      "gpu": 0,
+      "free_gib": 5.93,
+      "total_gib": 14.56
+    },
+    {
+      "gpu": 1,
+      "free_gib": 8.5,
+      "total_gib": 14.56
+    }
+  ],
+  "pilot_results": [
+    {
+      "bs": 6,
+      "error": "OOM"
+    },
+    {
+      "bs": 4,
+      "error": "OOM"
+    },
+    {
+      "bs": 2,
+      "sec": 49.34,
+      "gen_toks": 96,
+      "tps": 1.95,
+      "peak_alloc_gib": [
+        12.3,
+        9.38
+      ]
+    },
+    {
+      "bs": 1,
+      "sec": 22.23,
+      "gen_toks": 11,
+      "tps": 0.49,
+      "peak_alloc_gib": [
+        10.45,
+        7.67
+      ]
+    }
+  ],
+  "chosen_batch_size": 2,
+  "n_completed": 26,
+  "n_total_planned": 46,
+  "elapsed_sec": 22528.6,
+  "batch_logs": [
+    {
+      "batch_tag": "temp07_s42_B01_W1_core18_D01",
+      "batch_index": 1,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 48.78,
+      "out_tokens": 30,
+      "toks_per_sec": 0.62,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B02_W1_core18_D01",
+      "batch_index": 2,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 88.45,
+      "out_tokens": 157,
+      "toks_per_sec": 1.78,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B03_W1_core18_D01",
+      "batch_index": 3,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 64.36,
+      "out_tokens": 82,
+      "toks_per_sec": 1.27,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B04_W1_core18_D03",
+      "batch_index": 4,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D03_GSE273677",
+      "n_prompts": 2,
+      "runtime_sec": 3059.2,
+      "out_tokens": 16384,
+      "toks_per_sec": 5.36,
+      "n_eos": 0,
+      "n_truncated": 2
+    },
+    {
+      "batch_tag": "temp07_s42_B05_W1_core18_D03",
+      "batch_index": 5,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D03_GSE273677",
+      "n_prompts": 2,
+      "runtime_sec": 3081.24,
+      "out_tokens": 16384,
+      "toks_per_sec": 5.32,
+      "n_eos": 0,
+      "n_truncated": 2
+    },
+    {
+      "batch_tag": "temp07_s42_B06_W1_core18_D03",
+      "batch_index": 6,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D03_GSE273677",
+      "n_prompts": 2,
+      "runtime_sec": 3119.44,
+      "out_tokens": 16384,
+      "toks_per_sec": 5.25,
+      "n_eos": 0,
+      "n_truncated": 2
+    },
+    {
+      "batch_tag": "temp07_s42_B07_W1_core18_D02",
+      "batch_index": 7,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D02_GSE327644",
+      "n_prompts": 2,
+      "runtime_sec": 403.5,
+      "out_tokens": 2062,
+      "toks_per_sec": 5.11,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B08_W1_core18_D02",
+      "batch_index": 8,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D02_GSE327644",
+      "n_prompts": 2,
+      "runtime_sec": 3089.99,
+      "out_tokens": 9299,
+      "toks_per_sec": 3.01,
+      "n_eos": 1,
+      "n_truncated": 1
+    },
+    {
+      "batch_tag": "temp07_s42_B09_W1_core18_D02",
+      "batch_index": 9,
+      "total_batches": 23,
+      "wave": "W1_core18",
+      "dataset_id": "D02_GSE327644",
+      "n_prompts": 2,
+      "runtime_sec": 3100.16,
+      "out_tokens": 16384,
+      "toks_per_sec": 5.28,
+      "n_eos": 0,
+      "n_truncated": 2
+    },
+    {
+      "batch_tag": "temp07_s42_B10_W2_ext36_D01",
+      "batch_index": 10,
+      "total_batches": 23,
+      "wave": "W2_ext36",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 3037.13,
+      "out_tokens": 8483,
+      "toks_per_sec": 2.79,
+      "n_eos": 1,
+      "n_truncated": 1
+    },
+    {
+      "batch_tag": "temp07_s42_B11_W2_ext36_D01",
+      "batch_index": 11,
+      "total_batches": 23,
+      "wave": "W2_ext36",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 84.92,
+      "out_tokens": 130,
+      "toks_per_sec": 1.53,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B12_W2_ext36_D01",
+      "batch_index": 12,
+      "total_batches": 23,
+      "wave": "W2_ext36",
+      "dataset_id": "D01_GSE314342",
+      "n_prompts": 2,
+      "runtime_sec": 68.04,
+      "out_tokens": 54,
+      "toks_per_sec": 0.79,
+      "n_eos": 2,
+      "n_truncated": 0
+    },
+    {
+      "batch_tag": "temp07_s42_B13_W2_ext36_D03",
+      "batch_index": 13,
+      "total_batches": 23,
+      "wave": "W2_ext36",
+      "dataset_id": "D03_GSE273677",
+      "n_prompts": 2,
+      "runtime_sec": 3037.08,
+      "out_tokens": 16384,
+      "toks_per_sec": 5.39,
+      "n_eos": 0,
+      "n_truncated": 2
+    }
+  ]
+}

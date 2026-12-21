@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-03T14:05:21.979968+00:00",
+  "elapsed_seconds": 321.28,
+  "sealed_test_excluded_verified": true,
+  "n_genes": 19138,
+  "n_dev": 42,
+  "n_val": 10,
+  "n_pilot": 25,
+  "msigdb_hallmark_version": "2024.1.Hs",
+  "msigdb_hallmark_n_pathways": 50,
+  "pearson_pb19_vs_pb36_mean": 0.99974,
+  "pearson_pb19_vs_mpc36_mean": 0.86196,
+  "pearson_pb19_vs_mpc36_min": 0.79927,
+  "pearson_pb19_vs_mpc36_max": 0.95862,
+  "pilot_mean_de_genes_fdr05": 55.6,
+  "pilot_median_de_genes_fdr05": 1.0
+}

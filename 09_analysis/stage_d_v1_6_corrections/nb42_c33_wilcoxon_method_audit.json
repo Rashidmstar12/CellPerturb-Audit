@@ -1,0 +1,202 @@
+{
+  "timestamp_utc": "2026-12-04T19:13:05.147490+00:00",
+  "scipy_version": "1.13.1",
+  "note": "In SciPy 1.13.1 wilcoxon(method='auto'), method='exact' is selected when len(d) <= 50 and there are no zeros (verified directly via absence of w_auto.zstatistic); for len(d) > 50 or with zeros, method='auto' uses the tie-corrected normal approximation (method='approx'). Note: for D03 (C=22, CG_vs_Ridge), all 22 cluster differences are strictly negative (W=0), so exact sign-flip/Wilcoxon probability is 2 * 2^(-22) = 4.768e-07 even with ties, while tie-corrected normal approximation yields 3.88e-05. For D01 (C=60) and D02 (C=167), reported p-values are tie-corrected normal-approximation Wilcoxon signed-rank p-values, NOT exact p-values.",
+  "cohorts": {
+    "D03": {
+      "n_clusters": 22,
+      "CG_vs_Ridge": {
+        "n_nonzero_clusters": 22,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 12,
+        "w_statistic": 0.0,
+        "scipy_auto_method_used": "exact",
+        "p_auto": 4.76837158203125e-07,
+        "p_auto_fmt": "4.77e-07",
+        "p_approx": 3.87560331067397e-05,
+        "p_approx_fmt": "3.88e-05",
+        "p_exact": 4.76837158203125e-07,
+        "p_exact_fmt": "4.77e-07",
+        "exact_matches_auto": true
+      },
+      "CG_vs_PureNull": {
+        "n_nonzero_clusters": 22,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 6,
+        "w_statistic": 78.0,
+        "scipy_auto_method_used": "exact",
+        "p_auto": 0.12067747116088867,
+        "p_auto_fmt": "0.12068",
+        "p_approx": 0.11520872481628068,
+        "p_approx_fmt": "0.11521",
+        "p_exact": 0.12067747116088867,
+        "p_exact_fmt": "0.12068",
+        "exact_matches_auto": true
+      },
+      "sp50_empirical_summary": {
+        "cg_mean": 0.00909,
+        "cg_median": 0.0,
+        "pure_null_mean": 0.00127,
+        "pure_null_median": 0.00126,
+        "ridge_mean": 0.10636,
+        "ridge_median": 0.09
+      }
+    },
+    "D01": {
+      "n_clusters": 60,
+      "CG_vs_Ridge": {
+        "n_nonzero_clusters": 59,
+        "n_zero_diffs": 1,
+        "n_abs_ties": 42,
+        "w_statistic": 0.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 2.3310325725933575e-11,
+        "p_auto_fmt": "2.33e-11",
+        "p_approx": 2.3310325725933575e-11,
+        "p_approx_fmt": "2.33e-11",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "CG_vs_PureNull": {
+        "n_nonzero_clusters": 60,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 3,
+        "w_statistic": 666.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 0.06679397984286628,
+        "p_auto_fmt": "0.06679",
+        "p_approx": 0.06679397984286628,
+        "p_approx_fmt": "0.06679",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "sp50_empirical_summary": {
+        "cg_mean": 0.00317,
+        "cg_median": 0.0,
+        "pure_null_mean": 0.00084,
+        "pure_null_median": 0.00076,
+        "ridge_mean": 0.061,
+        "ridge_median": 0.06
+      }
+    },
+    "D02_Ctrl": {
+      "n_clusters": 167,
+      "CG_vs_Ridge": {
+        "n_nonzero_clusters": 156,
+        "n_zero_diffs": 11,
+        "n_abs_ties": 146,
+        "w_statistic": 184.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 6.618730965053137e-26,
+        "p_auto_fmt": "6.62e-26",
+        "p_approx": 6.618730965053137e-26,
+        "p_approx_fmt": "6.62e-26",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "CG_vs_PureNull": {
+        "n_nonzero_clusters": 167,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 87,
+        "w_statistic": 4186.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 6.203388127191693e-06,
+        "p_auto_fmt": "6.20e-06",
+        "p_approx": 6.203388127191693e-06,
+        "p_approx_fmt": "6.20e-06",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "sp50_empirical_summary": {
+        "cg_mean": 0.01593,
+        "cg_median": 0.0,
+        "pure_null_mean": 0.00138,
+        "pure_null_median": 0.00138,
+        "ridge_mean": 0.08024,
+        "ridge_median": 0.08
+      }
+    },
+    "D02_LPS": {
+      "n_clusters": 167,
+      "CG_vs_Ridge": {
+        "n_nonzero_clusters": 158,
+        "n_zero_diffs": 9,
+        "n_abs_ties": 144,
+        "w_statistic": 277.5,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 1.64990887802194e-25,
+        "p_auto_fmt": "1.65e-25",
+        "p_approx": 1.64990887802194e-25,
+        "p_approx_fmt": "1.65e-25",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "CG_vs_PureNull": {
+        "n_nonzero_clusters": 167,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 74,
+        "w_statistic": 3828.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 3.555032030026535e-07,
+        "p_auto_fmt": "3.56e-07",
+        "p_approx": 3.555032030026535e-07,
+        "p_approx_fmt": "3.56e-07",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "sp50_empirical_summary": {
+        "cg_mean": 0.01737,
+        "cg_median": 0.0,
+        "pure_null_mean": 0.00138,
+        "pure_null_median": 0.00138,
+        "ridge_mean": 0.09485,
+        "ridge_median": 0.08
+      }
+    },
+    "D02_Pooled": {
+      "n_clusters": 167,
+      "CG_vs_Ridge": {
+        "n_nonzero_clusters": 165,
+        "n_zero_diffs": 2,
+        "n_abs_ties": 148,
+        "w_statistic": 76.5,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 2.9006312684737387e-28,
+        "p_auto_fmt": "2.90e-28",
+        "p_approx": 2.9006312684737387e-28,
+        "p_approx_fmt": "2.90e-28",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "CG_vs_PureNull": {
+        "n_nonzero_clusters": 167,
+        "n_zero_diffs": 0,
+        "n_abs_ties": 53,
+        "w_statistic": 1378.0,
+        "scipy_auto_method_used": "approx",
+        "p_auto": 2.1312378776222556e-19,
+        "p_auto_fmt": "2.13e-19",
+        "p_approx": 2.1312378776222556e-19,
+        "p_approx_fmt": "2.13e-19",
+        "p_exact": null,
+        "p_exact_fmt": "not_computed_n_gt_50_or_zeros",
+        "exact_matches_auto": false
+      },
+      "sp50_empirical_summary": {
+        "cg_mean": 0.01665,
+        "cg_median": 0.0,
+        "pure_null_mean": 0.00138,
+        "pure_null_median": 0.00138,
+        "ridge_mean": 0.08754,
+        "ridge_median": 0.08
+      }
+    }
+  }
+}

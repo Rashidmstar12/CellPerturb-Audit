@@ -1,0 +1,157 @@
+{
+  "timestamp_utc": "2026-12-03T13:47:16.424569+00:00",
+  "version": "Stage_B3_v1.3_Frozen_Confirmatory_Manifest",
+  "protocol_lock_status": "DRAFT_READY_FOR_INVESTIGATOR_APPROVAL_NOT_LOCKED",
+  "governance_assertions": {
+    "old_v11_exposed_tcell_targets_count": 57,
+    "v12_outcome_blind_pool_count": 1361,
+    "overlap_old_exposed_vs_new_blind": 0,
+    "high_depth_all4donors_ge50_pool": 303,
+    "frozen_confirmatory_tcell_targets": 60,
+    "outcome_columns_in_selection_input": false,
+    "custodian_gt_accessed": false,
+    "selection_rule": "seed=20261203; 15 targets per total_cells_4donors quartile from 303 >=50-cell-all-4-donor blind candidates"
+  },
+  "donor_generalization_track_separation": {
+    "Track_S4a_known_pert_unseen_donor": "Evaluates transferring a perturbation observed in 3 training donors to a held-out 4th donor (B04 same-perturbation baseline IS eligible; evaluated on validation_benchmark and dev cross-donor folds).",
+    "Track_S4b_unseen_pert_unseen_donor": "PRIMARY confirmatory T-cell track on the 60 frozen outcome-blind targets; neither the target perturbation nor the held-out donor was used in reference/model fitting (B04 same-perturbation baseline is NOT eligible; only R0, 3-donor R5, Ridge/MLP, CellGemma, PIE, and STATE S2 are eligible)."
+  },
+  "confirmatory_cohorts": {
+    "D03_GSE273677": {
+      "n_sealed_test_targets": 22,
+      "sealed_test_genes": [
+        "ABCF2",
+        "ANKRD36C",
+        "CALCOCO2",
+        "COBLL1",
+        "GCN1",
+        "HNF4A",
+        "HSP90B1",
+        "HSPA5",
+        "LTN1",
+        "MADD",
+        "MPHOSPH9",
+        "PLCB3",
+        "PPARG",
+        "PTPRT",
+        "RNF14",
+        "RREB1",
+        "SGSM2",
+        "SLC30A8",
+        "TCF25",
+        "TRIP4",
+        "ZHX3",
+        "ZZEF1"
+      ],
+      "states": [
+        "EndoC_bH1_baseline"
+      ],
+      "donors": [
+        "EndoC_bH1_cell_line"
+      ]
+    },
+    "D02_GSE327644": {
+      "n_sealed_test_targets": 167,
+      "states": [
+        "Ctrl",
+        "LPS"
+      ],
+      "correlation_structure": "Paired/correlated states within single donor RG5581; analyzed within-state and with target-cluster resampling."
+    },
+    "D01_GSE314342": {
+      "n_frozen_blind_test_targets": 60,
+      "frozen_blind_genes": [
+        "ADK",
+        "AKAP13",
+        "ALDH3A2",
+        "ARHGDIA",
+        "ARMC2",
+        "BAIAP2",
+        "BCAT1",
+        "BRD4",
+        "BRMS1",
+        "CD70",
+        "CDK17",
+        "CHIC1",
+        "CNNM3",
+        "CNTF",
+        "DOK1",
+        "DRICH1",
+        "EEF1AKMT3",
+        "ERAP2",
+        "FBXW8",
+        "GOLGA8B",
+        "GSDME",
+        "HBD",
+        "ITGB7",
+        "ITPKC",
+        "KIAA0408",
+        "KLHDC10",
+        "LYRM7",
+        "MBP",
+        "MFF",
+        "MGAM",
+        "MTUS1",
+        "MZF1",
+        "NCKAP1L",
+        "NPIPA1",
+        "PAX9",
+        "PIAS2",
+        "PKIA",
+        "PLCE1",
+        "PNRC1",
+        "POMK",
+        "PRDX6",
+        "SEMA5A",
+        "SENP5",
+        "SERPINE3",
+        "SIGMAR1",
+        "SLC38A7",
+        "SLC52A2",
+        "SNX9",
+        "STAT4",
+        "TBC1D23",
+        "TBC1D2B",
+        "TGFBR3",
+        "TMCC2",
+        "TMEM273",
+        "TNFSF8",
+        "USP22",
+        "VPS33B",
+        "ZNF302",
+        "ZNF319",
+        "ZNF385B"
+      ],
+      "s1_lean_donor_counts": {
+        "D1": 15,
+        "D2": 15,
+        "D3": 15,
+        "D4": 15
+      },
+      "s2_full_lodo_pairs": 240,
+      "donors": [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    }
+  },
+  "cross_dataset_target_overlap_audit": {
+    "sum_cohort_targets": 249,
+    "unique_gene_symbols_across_3_cohorts": 249,
+    "overlap_GSE273677_vs_GSE327644": [],
+    "overlap_GSE273677_vs_GSE314342_60": [],
+    "overlap_GSE327644_vs_GSE314342_60": []
+  },
+  "permitted_input_sha256": {
+    "04_splits/gse273677_locked_splits.tsv": "3de83349fb58a2a909989ad2318a44857834ab6d1e2494fbececffea608b7fa4",
+    "05_references/pilot_references_gse273677.npz": "6aa15525387fd432512636a503061e822482ecd3edced4745c4210286e9aa989",
+    "09_analysis/nb07b_corrections/gse273677_reference_lineage.json": "b0f7717fbe3db7c9bd3df61103d6b95ef6b23c25ed2cb3a24eb72bd70a1eacd8",
+    "09_analysis/cohort_gse327644/gse327644_locked_splits.tsv": "c447a73ef4514db02245b1aeeb767460af559037d7b253b4c9bb0e486d9a7378",
+    "09_analysis/cohort_gse327644/gse327644_reference_lineage.json": "7c7bacb2ac43627b235b966e398822a1e1d26aadae7f64557e043bab37361fb0",
+    "09_analysis/cohort_gse314342_v12/gse314342_v12_outcome_blind_splits.tsv": "96a71b2dbaf8c5eb1fbc570c14812ddb587e9ebb79d0c2d028c23b216e10fbaa",
+    "09_analysis/cohort_gse314342_v12/gse314342_v12_reference_lineage.json": "5fa7087744c29c157f75362df7a7da68073d1beb7940a0f04ac8ecb5ccecac76",
+    "04_splits/gse314342_v13_frozen_60_blind_targets.tsv": "938efe5c009a8909006509b168a86028dc5311d75b20bd6c387e92056244b5e8"
+  }
+}

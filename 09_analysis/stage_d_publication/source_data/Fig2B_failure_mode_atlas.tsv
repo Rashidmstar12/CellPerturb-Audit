@@ -1,0 +1,5 @@
+Stratum	inference_engine	dataset_id	reference_level	n	eos_rate	truncation_rate	mean_new_tokens	mean_valid_unique_genes	frac_contradictions	frac_contradiction_in_top50	median_first_contradiction_rank	mean_duplicate_ratio	frac_severe_dup_loop_gt30pct	frac_bare_sign_burst_ge5	mean_up_fraction	total_true_vocab_violations	total_dataset_missing_invocab
+D03 R5 [TF, n=22]	transformers_bf16	D03_GSE273677	R5	22	0.0455	0.9545	8028.4	3122.3	0.9545	0.8636	13.0	0.1953	0.0	0.3182	0.6489	82	1185
+D02 R0 [TF, n=38]	transformers_bf16	D02_GSE327644	R0	38	0.1579	0.8421	7268.3	2064.9	0.5	0.0789	236.0	0.3565	0.8421	0.0	0.6325	3	7007
+D02 R5 [vLLM, n=334]	vllm_bf16	D02_GSE327644	R5	334	0.1617	0.8383	7175.9	2070.4	0.5659	0.1916	128.0	0.345	0.7665	0.0	0.6346	34	61909
+D01 R5 [vLLM, n=240]	vllm_bf16	D01_GSE314342	R5	240	0.7625	0.2375	1999.6	720.9	0.1792	0.1667	12.0	0.0618	0.0792	0.0	0.9425	77	12522

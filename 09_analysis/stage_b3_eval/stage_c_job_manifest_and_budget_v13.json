@@ -1,0 +1,248 @@
+{
+  "timestamp_utc": "2026-12-03T14:07:29.740655+00:00",
+  "version": "Stage_B3_v1.3_Measured_BS10_and_BS5_Budget",
+  "stage_c_execution_status": "HELD_PENDING_V13_REVIEW_AND_EXPLICIT_USER_APPROVAL",
+  "departure_from_original_v1_0_design": "EXPLICIT RESOURCE DEPARTURE: The original v1.0 protocol planned \u20b90 execution solely on free Kaggle CPU + dual-T4 GPUs. Empirical Stage B validation established that Kaggle T4 lacks native hardware BF16 (CellGemma suffers hard NaN overflow in FP16 and severe degradation in 4-bit NF4). Confirmatory Stage C GPU inference therefore runs on Modal native BF16 A100-40GB + L4 24GB (paid/credit-funded), while all dataset streaming, QC, statistical baselines, 20-repeat nested reference curves, and evaluation remain \u20b90 on Kaggle CPU.",
+  "reference_curve_scope_clarification": {
+    "cpu_statistical_baselines": "20 strictly nested permutation draws across R1-R5 on Kaggle CPU (\u20b90).",
+    "gpu_foundation_model_stress_curve": "1 pre-specified nested draw across R1-R4 on a 100-condition subset (400 prompts in S2; 200 in S1) to keep GPU spend bounded."
+  },
+  "measured_telemetry": {
+    "bs10_8192_status": "COMPLETE",
+    "bs10_8192_gpu_assigned": "NVIDIA A100-SXM4-80GB",
+    "bs10_8192_peak_vram_gb": 22.349,
+    "bs10_8192_fits_a100_40gb_with_headroom_gb": 17.65,
+    "bs10_8192_batch_runtime_sec": 700.65,
+    "bs10_8192_sec_per_pred": 70.06,
+    "bs5_8192_pb_sec_per_pred": 138.04,
+    "bs5_8192_arm4_sec_per_pred": 136.15,
+    "bs10_vs_bs5_measured_speedup": 1.97,
+    "bs10_4096_sec_per_pred_reference": 38.45,
+    "a100_40gb_load_sec": 13.81,
+    "modal_rates_usd_per_hr": {
+      "A100_40GB": 2.1,
+      "A100_80GB": 2.5,
+      "L4_24GB": 0.8
+    }
+  },
+  "frozen_confirmatory_cohort_summary": {
+    "total_unique_test_targets": 249,
+    "cross_dataset_overlaps": 0,
+    "tcell_frozen_targets_count": 60,
+    "tcell_s4a_vs_s4b_tracks": {
+      "Track_S4a_known_pert_unseen_donor": "Evaluates transferring a perturbation observed in 3 training donors to a held-out 4th donor (B04 same-perturbation baseline IS eligible; evaluated on validation_benchmark and dev cross-donor folds).",
+      "Track_S4b_unseen_pert_unseen_donor": "PRIMARY confirmatory T-cell track on the 60 frozen outcome-blind targets; neither the target perturbation nor the held-out donor was used in reference/model fitting (B04 same-perturbation baseline is NOT eligible; only R0, 3-donor R5, Ridge/MLP, CellGemma, PIE, and STATE S2 are eligible)."
+    }
+  },
+  "scenarios": {
+    "S2_PREFERRED_Full_4Donor_LODO_8192_bs10_measured": {
+      "scenario_id": "S2_bs10",
+      "label": "PREFERRED: Full 4-Donor LODO Confirmatory at 8,192 tokens using empirically measured bs=10 (70.06s/pred, 22.35 GB peak VRAM on A100-40GB)",
+      "recommended": true,
+      "is_full_4donor_lodo": true,
+      "batch_size": 10,
+      "sec_per_pred_measured": 70.06,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_x_4donors_LODO_R0_R5": 480,
+        "StressCurve_1draw_GPU_R1_R4_100conds": 400
+      },
+      "total_cellgemma_prompts": 1592,
+      "cellgemma_a100_hr_base": 31.1,
+      "cellgemma_a100_hr_with_15pct_contingency": 35.77,
+      "pie_and_state_l4_hr_base": 2.54,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.92,
+      "total_gpu_hr_with_15pct_contingency": 38.69,
+      "est_usd_a100_40gb_with_15pct_contingency": 77.45,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 91.76,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S2_Conservative_Full_4Donor_LODO_8192_bs5_measured": {
+      "scenario_id": "S2_bs5",
+      "label": "Full 4-Donor LODO Confirmatory at 8,192 tokens at conservative bs=5 (138.04s/pred fallback)",
+      "recommended": false,
+      "is_full_4donor_lodo": true,
+      "batch_size": 5,
+      "sec_per_pred_measured": 138.04,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_x_4donors_LODO_R0_R5": 480,
+        "StressCurve_1draw_GPU_R1_R4_100conds": 400
+      },
+      "total_cellgemma_prompts": 1592,
+      "cellgemma_a100_hr_base": 61.24,
+      "cellgemma_a100_hr_with_15pct_contingency": 70.42,
+      "pie_and_state_l4_hr_base": 2.54,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.92,
+      "total_gpu_hr_with_15pct_contingency": 73.35,
+      "est_usd_a100_40gb_with_15pct_contingency": 150.23,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 178.4,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S1_Lean_1DonorPerTarget_8192_bs10_measured": {
+      "scenario_id": "S1_bs10",
+      "label": "Lean 1-donor-per-target balanced subset (NOT full four-donor LODO) at 8,192 tokens, measured bs=10",
+      "recommended": false,
+      "is_full_4donor_lodo": false,
+      "batch_size": 10,
+      "sec_per_pred_measured": 70.06,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_1donor_per_target_R0_R5": 120,
+        "StressCurve_1draw_GPU_R1_R4_50conds": 200
+      },
+      "total_cellgemma_prompts": 1032,
+      "cellgemma_a100_hr_base": 20.18,
+      "cellgemma_a100_hr_with_15pct_contingency": 23.21,
+      "pie_and_state_l4_hr_base": 2.12,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.43,
+      "total_gpu_hr_with_15pct_contingency": 25.64,
+      "est_usd_a100_40gb_with_15pct_contingency": 50.68,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 59.97,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S1_Lean_1DonorPerTarget_8192_bs5_measured": {
+      "scenario_id": "S1_bs5",
+      "label": "Lean 1-donor-per-target balanced subset (NOT full four-donor LODO) at 8,192 tokens, measured bs=5",
+      "recommended": false,
+      "is_full_4donor_lodo": false,
+      "batch_size": 5,
+      "sec_per_pred_measured": 138.04,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_1donor_per_target_R0_R5": 120,
+        "StressCurve_1draw_GPU_R1_R4_50conds": 200
+      },
+      "total_cellgemma_prompts": 1032,
+      "cellgemma_a100_hr_base": 39.69,
+      "cellgemma_a100_hr_with_15pct_contingency": 45.65,
+      "pie_and_state_l4_hr_base": 2.12,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.43,
+      "total_gpu_hr_with_15pct_contingency": 48.08,
+      "est_usd_a100_40gb_with_15pct_contingency": 97.81,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 116.06,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S3_Full_4Donor_LODO_Plus_K5_SingleCell_8192_bs10_measured": {
+      "scenario_id": "S3_bs10",
+      "label": "Full 4-Donor LODO + K=5 Single-Cell Sensitivity Extension (620 extra prompts) at 8,192 tokens, measured bs=10",
+      "recommended": false,
+      "is_full_4donor_lodo": true,
+      "batch_size": 10,
+      "sec_per_pred_measured": 70.06,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_x_4donors_LODO_R0_R5": 480,
+        "StressCurve_1draw_GPU_R1_R4_100conds": 400,
+        "MultiCell_K5_Sensitivity_62conds_R0_R5": 620
+      },
+      "total_cellgemma_prompts": 2212,
+      "cellgemma_a100_hr_base": 43.22,
+      "cellgemma_a100_hr_with_15pct_contingency": 49.7,
+      "pie_and_state_l4_hr_base": 2.54,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.92,
+      "total_gpu_hr_with_15pct_contingency": 52.62,
+      "est_usd_a100_40gb_with_15pct_contingency": 106.71,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 126.59,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S3_Full_4Donor_LODO_Plus_K5_SingleCell_8192_bs5_measured": {
+      "scenario_id": "S3_bs5",
+      "label": "Full 4-Donor LODO + K=5 Single-Cell Sensitivity Extension at 8,192 tokens, measured bs=5",
+      "recommended": false,
+      "is_full_4donor_lodo": true,
+      "batch_size": 5,
+      "sec_per_pred_measured": 138.04,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_x_4donors_LODO_R0_R5": 480,
+        "StressCurve_1draw_GPU_R1_R4_100conds": 400,
+        "MultiCell_K5_Sensitivity_62conds_R0_R5": 620
+      },
+      "total_cellgemma_prompts": 2212,
+      "cellgemma_a100_hr_base": 85.09,
+      "cellgemma_a100_hr_with_15pct_contingency": 97.85,
+      "pie_and_state_l4_hr_base": 2.54,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.92,
+      "total_gpu_hr_with_15pct_contingency": 100.77,
+      "est_usd_a100_40gb_with_15pct_contingency": 207.82,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 246.96,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S4_Reference_4096_Only_NotRecommended": {
+      "scenario_id": "S4_4096_ref",
+      "label": "Reference Comparison ONLY: S2 prompt set capped at max_new_tokens=4096 (32.11s/pred \u2014 NOT recommended)",
+      "recommended": false,
+      "is_full_4donor_lodo": true,
+      "batch_size": 10,
+      "sec_per_pred_measured": 38.45,
+      "prompt_breakdown": {
+        "D03_GSE273677_sealed22_R0_R5": 44,
+        "D02_GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "D01_GSE314342_frozen60_x_4donors_LODO_R0_R5": 480,
+        "StressCurve_1draw_GPU_R1_R4_100conds": 400
+      },
+      "total_cellgemma_prompts": 1592,
+      "cellgemma_a100_hr_base": 17.1,
+      "cellgemma_a100_hr_with_15pct_contingency": 19.67,
+      "pie_and_state_l4_hr_base": 2.54,
+      "pie_and_state_l4_hr_with_15pct_contingency": 2.92,
+      "total_gpu_hr_with_15pct_contingency": 22.59,
+      "est_usd_a100_40gb_with_15pct_contingency": 43.64,
+      "est_usd_a100_80gb_upper_bound_with_15pct_contingency": 51.5,
+      "kaggle_cpu_cost_usd": 0.0
+    }
+  },
+  "preferred_s2_job_manifest": [
+    {
+      "job_id": "J01_CPU_Baselines_Nested_Refs",
+      "platform": "Kaggle CPU (free, \u20b90)",
+      "scope": "All 3 cohorts: B01-B08 baselines (including Track S4a B04 vs Track S4b non-B04), 20-repeat genuinely nested R1-R5 CPU reference curves, dual-scale pb19/mpc36/gpudge ground-truth assembly",
+      "gpu_hours": 0.0,
+      "est_usd": 0.0
+    },
+    {
+      "job_id": "J02_Modal_A100_CellGemma_D03_GSE273677",
+      "platform": "Modal A100-40GB BF16 (bs=10, max_new_tokens=8192)",
+      "cohort": "D03_GSE273677 (EndoC-betaH1, 22 sealed_final_test conditions)",
+      "prompts": 132,
+      "breakdown": "44 core {R0, R5} + 88 single-draw {R1..R4} stress curve",
+      "est_a100_hr_base": 2.58
+    },
+    {
+      "job_id": "J03_Modal_A100_CellGemma_D02_GSE327644",
+      "platform": "Modal A100-40GB BF16 (bs=10, max_new_tokens=8192, chunked 2 jobs)",
+      "cohort": "D02_GSE327644 (Primary Macrophages, 167 sealed_final_test targets x {Ctrl, LPS})",
+      "prompts": 868,
+      "breakdown": "668 core {R0, R5} across Ctrl & LPS + 200 single-draw {R1..R4} on 50 pre-specified Ctrl targets",
+      "est_a100_hr_base": 16.94
+    },
+    {
+      "job_id": "J04_Modal_A100_CellGemma_D01_GSE314342",
+      "platform": "Modal A100-40GB BF16 (bs=10, max_new_tokens=8192, 4 donor-fold chunks)",
+      "cohort": "D01_GSE314342 (Primary CD4+ T cells, 60 frozen outcome-blind targets x ALL 4 donors LODO)",
+      "prompts": 592,
+      "breakdown": "480 core {R0, R5_train3donors} full 4-donor LODO + 112 single-draw {R1..R4} on 28 balanced donor-target pairs",
+      "est_a100_hr_base": 11.57
+    },
+    {
+      "job_id": "J05_Modal_L4_PIE_All_3_Cohorts",
+      "platform": "Modal L4 24GB (arc-pie==1.0.1, native mpc36 & dual-scale evaluation)",
+      "cohort": "D03 (22) + D02 (334 Ctrl/LPS) + D01 (240 donor-target LODO)",
+      "queries": 596,
+      "est_l4_hr_base": 1.91
+    },
+    {
+      "job_id": "J06_Modal_L4_STATE_Eligible_Subsets",
+      "platform": "Modal L4 24GB (arc-state, strictly task-eligible subsets only)",
+      "cohort": "Track S2/S4a eligible known-perturbation transfer subsets only (strictly audited zero-overlap vs pretraining)",
+      "est_l4_hr_base": 0.63
+    }
+  ]
+}

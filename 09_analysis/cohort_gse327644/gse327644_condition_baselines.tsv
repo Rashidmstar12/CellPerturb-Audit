@@ -1,0 +1,15 @@
+state	model_name	reference_level	n_val	pearson_mean	pearson_sd	rmse_mean
+Ctrl	B02_external_R0_crispri_mean	R0	110	0.00032	0.02579	0.04113
+Ctrl	B03_Ctrl_context_mean_R1	R1	110	0.03306	0.03898	0.02339
+Ctrl	B03_Ctrl_context_mean_R2	R2	110	0.05009	0.05639	0.02285
+Ctrl	B03_Ctrl_context_mean_R3	R3	110	0.08412	0.07542	0.02256
+Ctrl	B03_Ctrl_context_mean_R4	R4	110	0.09785	0.08062	0.02244
+Ctrl	B03_Ctrl_context_mean_R5	R5	110	0.1087	0.08263	0.02239
+Ctrl	B04_cross_state_LPS_to_Ctrl	cross_state	110	0.05029	0.09734	0.03034
+LPS	B02_external_R0_crispri_mean	R0	110	0.00904	0.0303	0.04059
+LPS	B03_LPS_context_mean_R1	R1	110	0.03935	0.05222	0.02239
+LPS	B03_LPS_context_mean_R2	R2	110	0.05245	0.06681	0.0219
+LPS	B03_LPS_context_mean_R3	R3	110	0.07682	0.10823	0.02169
+LPS	B03_LPS_context_mean_R4	R4	110	0.08327	0.10266	0.02158
+LPS	B03_LPS_context_mean_R5	R5	110	0.09378	0.10111	0.02152
+LPS	B04_cross_state_Ctrl_to_LPS	cross_state	110	0.05029	0.09734	0.03034

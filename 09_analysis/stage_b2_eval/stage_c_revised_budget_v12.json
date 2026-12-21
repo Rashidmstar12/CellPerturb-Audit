@@ -1,0 +1,91 @@
+{
+  "timestamp_utc": "2026-12-03T13:05:22.440214+00:00",
+  "version": "Stage_B2_v1.2_Measured_8192_Budget",
+  "departure_from_original_v1_0_design": "EXPLICIT RESOURCE DEPARTURE: The original v1.0 protocol planned \u20b90 execution solely on free Kaggle CPU + dual-T4 GPUs. Empirical Stage B validation proved Kaggle T4 (Compute Capability 7.5, 6h/wk quota) lacks native hardware BF16, and CellGemma (Gemma 4 E4B) suffers hard NaN overflow in FP16 and severe decoding degradation in 4-bit NF4. Confirmatory Stage C GPU inference therefore requires native BF16 A100-40GB + L4 24GB cloud GPUs on Modal (paid/credit-funded), while all dataset streaming, QC, statistical baselines, and evaluation remain \u20b90 on Kaggle CPU.",
+  "measured_telemetry_inputs": {
+    "a100_40gb_load_seconds": 12.54,
+    "a100_40gb_4096_bs10_sec_per_pred": 38.45,
+    "a100_40gb_8192_bs5_pseudobulk_sec_per_pred": 138.04,
+    "a100_40gb_8192_bs5_arm4_singlecell_sec_per_pred": 136.15,
+    "a100_40gb_8192_conservative_sec_per_pred": 138.04,
+    "modal_a100_40gb_rate_usd_per_hr": 2.1,
+    "modal_l4_24gb_rate_usd_per_hr": 0.8,
+    "gse314342_v12_blind_test_available": 1361
+  },
+  "v1_1_budget_audit_correction": "Stage B v1.1 underestimated Stage C cost (~7.3 GPU-hr, ~$14-$17) because it extrapolated from max_new_tokens=4096 at bs=10 (32.1s/pred) across ~650 prompts. At Google's recommended max_new_tokens=8192 (bs=5 on A100-40GB to avoid KV-cache OOM, measured 138.0s/pred \u2014 4.3x slower per prompt) and with full state/donor coverage (1,032\u20131,592 prompts), the honest Stage C budget is substantially larger and must be approved explicitly before Stage C launch.",
+  "scenarios": {
+    "S1_Lean_Confirmatory_8192_bs5": {
+      "scenario_name": "Lean Confirmatory at max_new_tokens=8192 (bs=5, 60 balanced 4-donor T-cell holdouts + full GSE273677 & GSE327644 + R1-R4 subset)",
+      "sec_per_pred_used": 138.04,
+      "prompt_breakdown": {
+        "GSE273677_sealed22_R0_R5": 44,
+        "GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "GSE314342_blind60_balanced4donor_R0_R5": 120,
+        "StressCurve_R1_R4_50conds": 200
+      },
+      "total_cellgemma_prompts": 1032,
+      "cellgemma_a100_hours_base": 39.69,
+      "cellgemma_a100_hours_with_15pct_contingency": 45.64,
+      "pie_and_state_l4_hours_base": 2.54,
+      "pie_and_state_l4_hours_with_15pct_contingency": 2.92,
+      "total_gpu_hours_with_15pct_contingency": 48.56,
+      "estimated_modal_cost_usd_with_15pct_contingency": 98.19,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S2_Full_4Donor_LODO_8192_bs5": {
+      "scenario_name": "Full 4-Donor LODO Confirmatory at max_new_tokens=8192 (bs=5, 60 blind T-cell targets x ALL 4 donors + full GSE273677 & GSE327644 + R1-R4)",
+      "sec_per_pred_used": 138.04,
+      "prompt_breakdown": {
+        "GSE273677_sealed22_R0_R5": 44,
+        "GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "GSE314342_blind60_x_4donors_R0_R5": 480,
+        "StressCurve_R1_R4_100conds": 400
+      },
+      "total_cellgemma_prompts": 1592,
+      "cellgemma_a100_hours_base": 61.23,
+      "cellgemma_a100_hours_with_15pct_contingency": 70.42,
+      "pie_and_state_l4_hours_base": 2.54,
+      "pie_and_state_l4_hours_with_15pct_contingency": 2.92,
+      "total_gpu_hours_with_15pct_contingency": 73.34,
+      "estimated_modal_cost_usd_with_15pct_contingency": 150.22,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S3_Full_Plus_5Cell_Sensitivity_8192_bs5": {
+      "scenario_name": "Full 4-Donor LODO + K=5 Single-Cell Sensitivity Extension (62 conditions x 5 cells x 2 refs = 620 extra prompts) at 8,192",
+      "sec_per_pred_used": 138.04,
+      "prompt_breakdown": {
+        "GSE273677_sealed22_R0_R5": 44,
+        "GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "GSE314342_blind60_x_4donors_R0_R5": 480,
+        "StressCurve_R1_R4_100conds": 400,
+        "MultiCell_K5_Sensitivity_62conds_R0_R5": 620
+      },
+      "total_cellgemma_prompts": 2212,
+      "cellgemma_a100_hours_base": 85.08,
+      "cellgemma_a100_hours_with_15pct_contingency": 97.84,
+      "pie_and_state_l4_hours_base": 2.54,
+      "pie_and_state_l4_hours_with_15pct_contingency": 2.92,
+      "total_gpu_hours_with_15pct_contingency": 100.76,
+      "estimated_modal_cost_usd_with_15pct_contingency": 207.8,
+      "kaggle_cpu_cost_usd": 0.0
+    },
+    "S4_Reference_Comparison_4096_bs10_ONLY_IF_CAPPED": {
+      "scenario_name": "Reference Comparison ONLY: S2 prompt set if capped at max_new_tokens=4096 (bs=10, 32.1s/pred \u2014 NOT recommended unless 4096=8192 proven equivalent)",
+      "sec_per_pred_used": 38.45,
+      "prompt_breakdown": {
+        "GSE273677_sealed22_R0_R5": 44,
+        "GSE327644_sealed167_Ctrl_LPS_R0_R5": 668,
+        "GSE314342_blind60_x_4donors_R0_R5": 480,
+        "StressCurve_R1_R4_100conds": 400
+      },
+      "total_cellgemma_prompts": 1592,
+      "cellgemma_a100_hours_base": 17.12,
+      "cellgemma_a100_hours_with_15pct_contingency": 19.69,
+      "pie_and_state_l4_hours_base": 2.54,
+      "pie_and_state_l4_hours_with_15pct_contingency": 2.92,
+      "total_gpu_hours_with_15pct_contingency": 22.61,
+      "estimated_modal_cost_usd_with_15pct_contingency": 43.69,
+      "kaggle_cpu_cost_usd": 0.0
+    }
+  }
+}

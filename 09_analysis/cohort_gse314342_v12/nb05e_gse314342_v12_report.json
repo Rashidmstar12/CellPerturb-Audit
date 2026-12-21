@@ -1,0 +1,154 @@
+{
+  "timestamp_utc": "2026-12-03T11:48:58.772062+00:00",
+  "dataset_id": "D01_GSE314342",
+  "version": "v1.2_outcome_blind_32lane",
+  "elapsed_seconds": 1835.88,
+  "n_streamed_lanes": 32,
+  "total_single_guide_cells_streamed": 2446899,
+  "n_shared_genes_kg": 17995,
+  "n_total_4donor_eligible_no_cap": 2325,
+  "split_counts": {
+    "v1_2_outcome_blind_test": 1361,
+    "development": 935,
+    "v1_1_outcomes_exposed_quarantined": 19,
+    "validation_benchmark": 10
+  },
+  "outcome_blind_governance_verified": true,
+  "outcome_blind_test_qc_exported": false,
+  "strict_ntc_audit_passed": true,
+  "n_ntc_guides_verified": 994,
+  "axis_alignment_audit": [
+    {
+      "lane": "GSM9393851_CD4i_R2L01_D3_Rest_sample_filtered_feature_bc_matrix.h5",
+      "same_gene_set_reordered": true,
+      "n_missing": 0
+    },
+    {
+      "lane": "GSM9393851_CD4i_R2L01_D4_Rest_sample_filtered_feature_bc_matrix.h5",
+      "same_gene_set_reordered": true,
+      "n_missing": 0
+    }
+  ],
+  "lodo_4donor_validation_summary": [
+    {
+      "held_out_donor": "D1",
+      "train_donors": "D2,D3,D4",
+      "model_name": "B02_R0_external_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.08172,
+      "pearson_sd": 0.19248,
+      "rmse_mean": 0.04936
+    },
+    {
+      "held_out_donor": "D1",
+      "train_donors": "D2,D3,D4",
+      "model_name": "B03_R5_train3donors_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.08732,
+      "pearson_sd": 0.14964,
+      "rmse_mean": 0.0388
+    },
+    {
+      "held_out_donor": "D1",
+      "train_donors": "D2,D3,D4",
+      "model_name": "B04_same_pert_train3donors_to_heldout",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.112,
+      "pearson_sd": 0.15085,
+      "rmse_mean": 0.0442
+    },
+    {
+      "held_out_donor": "D2",
+      "train_donors": "D1,D3,D4",
+      "model_name": "B02_R0_external_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.01133,
+      "pearson_sd": 0.15786,
+      "rmse_mean": 0.05819
+    },
+    {
+      "held_out_donor": "D2",
+      "train_donors": "D1,D3,D4",
+      "model_name": "B03_R5_train3donors_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": -0.04416,
+      "pearson_sd": 0.15241,
+      "rmse_mean": 0.04822
+    },
+    {
+      "held_out_donor": "D2",
+      "train_donors": "D1,D3,D4",
+      "model_name": "B04_same_pert_train3donors_to_heldout",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.03335,
+      "pearson_sd": 0.1056,
+      "rmse_mean": 0.0537
+    },
+    {
+      "held_out_donor": "D3",
+      "train_donors": "D1,D2,D4",
+      "model_name": "B02_R0_external_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.12032,
+      "pearson_sd": 0.27141,
+      "rmse_mean": 0.05507
+    },
+    {
+      "held_out_donor": "D3",
+      "train_donors": "D1,D2,D4",
+      "model_name": "B03_R5_train3donors_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.05629,
+      "pearson_sd": 0.10954,
+      "rmse_mean": 0.04778
+    },
+    {
+      "held_out_donor": "D3",
+      "train_donors": "D1,D2,D4",
+      "model_name": "B04_same_pert_train3donors_to_heldout",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.03213,
+      "pearson_sd": 0.16377,
+      "rmse_mean": 0.05357
+    },
+    {
+      "held_out_donor": "D4",
+      "train_donors": "D1,D2,D3",
+      "model_name": "B02_R0_external_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": -0.03737,
+      "pearson_sd": 0.21588,
+      "rmse_mean": 0.05329
+    },
+    {
+      "held_out_donor": "D4",
+      "train_donors": "D1,D2,D3",
+      "model_name": "B03_R5_train3donors_clipped",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": -0.01304,
+      "pearson_sd": 0.19473,
+      "rmse_mean": 0.04069
+    },
+    {
+      "held_out_donor": "D4",
+      "train_donors": "D1,D2,D3",
+      "model_name": "B04_same_pert_train3donors_to_heldout",
+      "n_val_genes": 10,
+      "n_dev_genes": 935,
+      "pearson_mean": 0.04673,
+      "pearson_sd": 0.12213,
+      "rmse_mean": 0.04775
+    }
+  ]
+}

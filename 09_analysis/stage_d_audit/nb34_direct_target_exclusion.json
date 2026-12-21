@@ -1,0 +1,419 @@
+{
+  "timestamp_utc": "2026-12-04T16:18:43.797375+00:00",
+  "notebook": "NB34_direct_target_exclusion_sensitivity",
+  "cohorts": {
+    "D03": {
+      "n_conditions": 22,
+      "n_target_genes_present_in_eval_universe": 22,
+      "SP50_comparison": {
+        "CellGemma_R5_full": 0.00909,
+        "CellGemma_R5_target_excluded": 0.00636,
+        "B05_Ridge_R5_full": 0.10636,
+        "B05_Ridge_R5_target_excluded": 0.10727,
+        "PureNull_target_excluded": 0.00132,
+        "paired_CG_minus_Ridge_target_excluded": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00636,
+          "mean_b": 0.10727,
+          "mean_diff": -0.10091,
+          "se_matched_to_estimand": 0.01188,
+          "approx_t_ci95_halfwidth": 0.0247,
+          "ci95_low": -0.12545,
+          "ci95_high": -0.08,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "paired_CG_minus_PureNull_target_excluded": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00636,
+          "mean_b": 0.00132,
+          "mean_diff": 0.00504,
+          "se_matched_to_estimand": 0.00205,
+          "approx_t_ci95_halfwidth": 0.00425,
+          "ci95_low": 0.00138,
+          "ci95_high": 0.00876,
+          "mc_perm_p_two_sided": 0.0172
+        }
+      },
+      "Pearson_r_comparison": {
+        "B03_R5_full": 0.28928,
+        "B03_R5_target_excluded": 0.29524,
+        "B05_Ridge_full": 0.32284,
+        "B05_Ridge_target_excluded": 0.3276,
+        "CellGemma_R5_official_full": 0.01769,
+        "CellGemma_R5_official_target_excluded": 0.01662
+      },
+      "on_target_direct_knockdown_recovery": {
+        "n_targets_in_universe": 22,
+        "observed_target_neg_frac": 0.9545,
+        "B03_R5_target_neg_frac": 0.3636,
+        "B05_Ridge_target_neg_frac": 0.4091,
+        "CellGemma_R5_target_emitted_frac": 0.4545,
+        "CellGemma_R5_target_neg_frac": 0.2727,
+        "CellGemma_R5_median_emitted_rank_when_present": 894.5
+      },
+      "PIE_target_excluded_sensitivity": {
+        "PIE_mpc_r_full": -0.00011,
+        "PIE_mpc_r_target_excluded": -0.00411,
+        "PIE_p_de_auprc_target_excluded": 0.01509,
+        "PIE_abs_delta_p_auprc_target_excluded": 0.08149,
+        "PIE_cond_DE_spearman_full": 0.54656,
+        "PIE_cond_DE_spearman_target_excluded": 0.74923,
+        "PIE_cond_DE_dir_match_full": 0.7565,
+        "PIE_cond_DE_dir_match_target_excluded": 0.6052,
+        "PIE_on_target_delta_p_neg_frac": 0.7727
+      }
+    },
+    "D01": {
+      "n_conditions": 240,
+      "n_target_genes_present_in_eval_universe": 228,
+      "SP50_comparison": {
+        "CellGemma_R5_full": 0.00317,
+        "CellGemma_R5_target_excluded": 0.00308,
+        "B05_Ridge_R5_full": 0.061,
+        "B05_Ridge_R5_target_excluded": 0.06142,
+        "PureNull_target_excluded": 0.00085,
+        "paired_CG_minus_Ridge_target_excluded": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00308,
+          "mean_b": 0.06142,
+          "mean_diff": -0.05833,
+          "se_matched_to_estimand": 0.00259,
+          "approx_t_ci95_halfwidth": 0.00519,
+          "ci95_low": -0.06342,
+          "ci95_high": -0.05317,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "paired_CG_minus_PureNull_target_excluded": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00308,
+          "mean_b": 0.00085,
+          "mean_diff": 0.00223,
+          "se_matched_to_estimand": 0.00085,
+          "approx_t_ci95_halfwidth": 0.0017,
+          "ci95_low": 0.00081,
+          "ci95_high": 0.00403,
+          "mc_perm_p_two_sided": 0.0014
+        }
+      },
+      "Pearson_r_comparison": {
+        "B03_R5_full": 0.04392,
+        "B03_R5_target_excluded": 0.04395,
+        "B05_Ridge_full": 0.04177,
+        "B05_Ridge_target_excluded": 0.04179,
+        "CellGemma_R5_official_full": 0.04054,
+        "CellGemma_R5_official_target_excluded": 0.0405
+      },
+      "on_target_direct_knockdown_recovery": {
+        "n_targets_in_universe": 228,
+        "observed_target_neg_frac": 0.9254,
+        "B03_R5_target_neg_frac": 0.6053,
+        "B05_Ridge_target_neg_frac": 0.5877,
+        "CellGemma_R5_target_emitted_frac": 0.057,
+        "CellGemma_R5_target_neg_frac": 0.0351,
+        "CellGemma_R5_median_emitted_rank_when_present": 576.0
+      },
+      "PIE_target_excluded_sensitivity": {
+        "PIE_mpc_r_full": -0.00182,
+        "PIE_mpc_r_target_excluded": -0.00275,
+        "PIE_p_de_auprc_target_excluded": 0.01784,
+        "PIE_abs_delta_p_auprc_target_excluded": 0.02236,
+        "PIE_cond_DE_spearman_full": 0.71726,
+        "PIE_cond_DE_spearman_target_excluded": 0.7126,
+        "PIE_cond_DE_dir_match_full": 0.7959,
+        "PIE_cond_DE_dir_match_target_excluded": 0.7951,
+        "PIE_on_target_delta_p_neg_frac": 0.7851
+      }
+    },
+    "D02_Ctrl": {
+      "n_conditions": 167,
+      "n_target_genes_present_in_eval_universe": 163,
+      "SP50_comparison": {
+        "CellGemma_R5_full": 0.01593,
+        "CellGemma_R5_target_excluded": 0.01581,
+        "B05_Ridge_R5_full": 0.08024,
+        "B05_Ridge_R5_target_excluded": 0.08024,
+        "PureNull_target_excluded": 0.001362,
+        "paired_CG_minus_Ridge_target_excluded": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01581,
+          "mean_b": 0.08024,
+          "mean_diff": -0.06443,
+          "se_matched_to_estimand": 0.0035,
+          "approx_t_ci95_halfwidth": 0.00691,
+          "ci95_low": -0.07114,
+          "ci95_high": -0.0576,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "paired_CG_minus_PureNull_target_excluded": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01581,
+          "mean_b": 0.00136,
+          "mean_diff": 0.01445,
+          "se_matched_to_estimand": 0.00181,
+          "approx_t_ci95_halfwidth": 0.00358,
+          "ci95_low": 0.01097,
+          "ci95_high": 0.01807,
+          "mc_perm_p_two_sided": 0.0002
+        }
+      },
+      "Pearson_r_comparison": {
+        "B03_R5_full": 0.10805,
+        "B03_R5_target_excluded": 0.10814,
+        "B05_Ridge_full": 0.09898,
+        "B05_Ridge_target_excluded": 0.0991,
+        "CellGemma_R5_official_full": 0.00894,
+        "CellGemma_R5_official_target_excluded": 0.0088
+      },
+      "on_target_direct_knockdown_recovery": {
+        "n_targets_in_universe": 163,
+        "observed_target_neg_frac": 0.8773,
+        "B03_R5_target_neg_frac": 0.4663,
+        "B05_Ridge_target_neg_frac": 0.4172,
+        "CellGemma_R5_target_emitted_frac": 0.2577,
+        "CellGemma_R5_target_neg_frac": 0.0982,
+        "CellGemma_R5_median_emitted_rank_when_present": 1130.5
+      }
+    },
+    "D02_LPS": {
+      "n_conditions": 167,
+      "n_target_genes_present_in_eval_universe": 163,
+      "SP50_comparison": {
+        "CellGemma_R5_full": 0.01737,
+        "CellGemma_R5_target_excluded": 0.01737,
+        "B05_Ridge_R5_full": 0.09485,
+        "B05_Ridge_R5_target_excluded": 0.09497,
+        "PureNull_target_excluded": 0.001386,
+        "paired_CG_minus_Ridge_target_excluded": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.09497,
+          "mean_diff": -0.0776,
+          "se_matched_to_estimand": 0.00481,
+          "approx_t_ci95_halfwidth": 0.0095,
+          "ci95_low": -0.08707,
+          "ci95_high": -0.06838,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "paired_CG_minus_PureNull_target_excluded": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.00139,
+          "mean_diff": 0.01598,
+          "se_matched_to_estimand": 0.00188,
+          "approx_t_ci95_halfwidth": 0.00372,
+          "ci95_low": 0.01251,
+          "ci95_high": 0.01981,
+          "mc_perm_p_two_sided": 0.0002
+        }
+      },
+      "Pearson_r_comparison": {
+        "B03_R5_full": 0.10972,
+        "B03_R5_target_excluded": 0.10986,
+        "B05_Ridge_full": 0.09993,
+        "B05_Ridge_target_excluded": 0.10003,
+        "CellGemma_R5_official_full": 0.01208,
+        "CellGemma_R5_official_target_excluded": 0.01177
+      },
+      "on_target_direct_knockdown_recovery": {
+        "n_targets_in_universe": 163,
+        "observed_target_neg_frac": 0.8589,
+        "B03_R5_target_neg_frac": 0.4601,
+        "B05_Ridge_target_neg_frac": 0.4663,
+        "CellGemma_R5_target_emitted_frac": 0.2883,
+        "CellGemma_R5_target_neg_frac": 0.1656,
+        "CellGemma_R5_median_emitted_rank_when_present": 802.0
+      }
+    },
+    "D02_Pooled": {
+      "n_conditions": 334,
+      "n_target_genes_present_in_eval_universe": 326,
+      "SP50_comparison": {
+        "CellGemma_R5_full": 0.01665,
+        "CellGemma_R5_target_excluded": 0.01659,
+        "B05_Ridge_R5_full": 0.08754,
+        "B05_Ridge_R5_target_excluded": 0.0876,
+        "PureNull_target_excluded": 0.001395,
+        "paired_CG_minus_Ridge_target_excluded": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01659,
+          "mean_b": 0.0876,
+          "mean_diff": -0.07102,
+          "se_matched_to_estimand": 0.00303,
+          "approx_t_ci95_halfwidth": 0.00599,
+          "ci95_low": -0.07701,
+          "ci95_high": -0.06515,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "paired_CG_minus_PureNull_target_excluded": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01659,
+          "mean_b": 0.00139,
+          "mean_diff": 0.01519,
+          "se_matched_to_estimand": 0.00146,
+          "approx_t_ci95_halfwidth": 0.00287,
+          "ci95_low": 0.01244,
+          "ci95_high": 0.01818,
+          "mc_perm_p_two_sided": 0.0002
+        }
+      },
+      "Pearson_r_comparison": {
+        "B03_R5_full": 0.10889,
+        "B03_R5_target_excluded": 0.109,
+        "B05_Ridge_full": 0.09945,
+        "B05_Ridge_target_excluded": 0.09957,
+        "CellGemma_R5_official_full": 0.01051,
+        "CellGemma_R5_official_target_excluded": 0.01029
+      },
+      "on_target_direct_knockdown_recovery": {
+        "n_targets_in_universe": 326,
+        "observed_target_neg_frac": 0.8681,
+        "B03_R5_target_neg_frac": 0.4632,
+        "B05_Ridge_target_neg_frac": 0.4417,
+        "CellGemma_R5_target_emitted_frac": 0.273,
+        "CellGemma_R5_target_neg_frac": 0.1319,
+        "CellGemma_R5_median_emitted_rank_when_present": 948.0
+      },
+      "PIE_target_excluded_sensitivity": {
+        "PIE_mpc_r_full": 0.00581,
+        "PIE_mpc_r_target_excluded": 0.00443,
+        "PIE_p_de_auprc_target_excluded": 0.00551,
+        "PIE_abs_delta_p_auprc_target_excluded": 0.00853,
+        "PIE_cond_DE_spearman_full": 0.67312,
+        "PIE_cond_DE_spearman_target_excluded": 0.63909,
+        "PIE_cond_DE_dir_match_full": 0.9494,
+        "PIE_cond_DE_dir_match_target_excluded": 0.9502,
+        "PIE_on_target_delta_p_neg_frac": 0.8405
+      }
+    }
+  }
+}

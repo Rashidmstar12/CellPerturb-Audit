@@ -1,0 +1,44 @@
+{
+  "locked_utc": "2026-12-03T20:13:17.829700+00:00",
+  "protocol_version": "v1.4_LOCKED",
+  "scenario_authorized": "S2_Full_4Donor_LODO_1592_prompts",
+  "spending_ceiling_usd": 100.0,
+  "automated_circuit_breaker_usd": 95.0,
+  "primary_endpoint_locked": "Layer 2 Decoder-Independent Signed Precision@50 vs B05_Ridge & C17 Pure 1,000-Draw Without-Replacement Null",
+  "primary_cellgemma_input_representation_locked": "pseudobulk_pool_primary",
+  "stage_c1_verified_telemetry": {
+    "cellgemma_gpu_assigned": {
+      "NVIDIA A100-SXM4-40GB": 1
+    },
+    "cellgemma_peak_allocated_gib": 22.349,
+    "cellgemma_peak_reserved_gib": 22.705,
+    "cellgemma_bs10_8192_smoke_gpu_hr": 0.197,
+    "cellgemma_bs10_8192_smoke_est_usd": 0.41,
+    "cellgemma_resume_recovery_verified": true,
+    "pie_3cohort_smoke_passed": true,
+    "state_3cohort_smoke_passed": true
+  },
+  "custodian_gt_accessed_prior_to_lock": false,
+  "locked_artifact_sha256": {
+    "00_protocol/research_protocol_v1.4.md": "8b65edf0c4700011d632a791a28ebdd464b1b721ef3ffcf00104f405e904629c",
+    "00_protocol/statistical_analysis_plan_v1.4.md": "475b0502deb191b2da7121b2a6bb1bb0ea794cebbe6cc12c8df762755a5db57f",
+    "04_splits/gse273677_locked_splits.tsv": "3de83349fb58a2a909989ad2318a44857834ab6d1e2494fbececffea608b7fa4",
+    "09_analysis/cohort_gse327644/gse327644_locked_splits.tsv": "c447a73ef4514db02245b1aeeb767460af559037d7b253b4c9bb0e486d9a7378",
+    "09_analysis/cohort_gse314342_v12/gse314342_v12_outcome_blind_splits.tsv": "96a71b2dbaf8c5eb1fbc570c14812ddb587e9ebb79d0c2d028c23b216e10fbaa",
+    "04_splits/gse314342_v13_frozen_60_blind_targets.tsv": "938efe5c009a8909006509b168a86028dc5311d75b20bd6c387e92056244b5e8",
+    "04_splits/stage_c_s2_frozen_100_stress_curve_conditions.tsv": "7cb511fa7da81f86da71088848b045c5bfe9c098d54fa5c7041778c44263f945",
+    "04_splits/stage_c_s2_executable_job_manifest_1592.tsv": "27abad1f7a70738997d64f0485056181fe040b7f46886a16e1b41f8aae2b09c0",
+    "05_references/pie_native_r0_replogle_nadig_mpc.npz": "894e1ff758844469dbfa56743fcbf39dc373a80a5e67cff95448feb2c40e23cc",
+    "09_analysis/stage_c_inputs/stage_c_gse273677_inputs_LEAKAGE_FREE.npz": "60e30331304df4b22a7975578f4b741aab1822b9cca284b3035b1f07f6a1427f",
+    "09_analysis/stage_c_inputs/stage_c_gse327644_inputs_LEAKAGE_FREE.npz": "35e6ba385116963e4e2d02725a14864956c9c2b312cf898adcc6c28475c55468",
+    "09_analysis/stage_c_inputs/stage_c_gse314342_inputs_LEAKAGE_FREE.npz": "99120aa5ae64fb80c18f19e55039aa0f0b0080ced147e4f4cec0cc62acf8c9aa",
+    "09_analysis/stage_c_inputs/stage_c_gse273677_assembly_lineage.json": "f44a73f5b4ced50251fefd3dc1c6700b4c402596585d0d8226b2203d9365f85f",
+    "09_analysis/stage_c_inputs/stage_c_gse327644_assembly_lineage.json": "94c33908210828e098cbe8cb5f7d0c22ddfd1930bd5144d551a74580be2e42d8",
+    "09_analysis/stage_c_inputs/stage_c_gse314342_assembly_lineage.json": "4831a2a12c6a5b966815ad8df02de923b80e84e54e00a7766badeec11b082dd2",
+    "07_src/evaluation/stage_c_stats.py": "1da4752a8bdbee5d0e75658c242a826f3c739e656629aa044dbf6b2c8bebd83e",
+    "07_src/evaluation/evaluate_stage_c_confirmatory.py": "bdd191e39e455ad6a6be16aaf9343cb2fbbd1ead50f98012eef4ceb5bd7a0445",
+    "07_src/cellgemma/modal_stage_c_runner.py": "002f4ffbb41e76acbceaa23ee7788d68348f3195177bdd48ab76d8ac5ecfb1c8",
+    "07_src/comparators/modal_stage_c_pie_state_runner.py": "e015ed92992afe1966f3635549e5ca581008c7b0a2d18d0483f5374047a29d10",
+    "08_predictions/raw/stage_c1_dev_smoke_verified.json": "e31038b0d8d7ff1c43740c77a7b2a68b000d0b661d80cd5b8fc1e8b3895069ac"
+  }
+}

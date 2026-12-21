@@ -1,0 +1,141 @@
+{
+  "timestamp_utc": "2026-12-04T16:09:14.947564+00:00",
+  "notebook": "NB30_frozen_prediction_integrity_audit",
+  "freeze_checksums_verified": "7/7",
+  "cellgemma_records": 1592,
+  "unique_prediction_ids": 1592,
+  "missing_manifest_ids": 0,
+  "extra_ids": 0,
+  "prompt_sha256_mismatches": 0,
+  "metadata_mismatches": 0,
+  "engine_counts": {
+    "transformers_bf16": 170,
+    "vllm_bf16": 1422
+  },
+  "pie_total_supported": 596,
+  "pie_checks": {
+    "gse273677": {
+      "n_queries": 22,
+      "expected": 22,
+      "n_supported": 22,
+      "n_genes": 23825,
+      "any_nan_supported": false
+    },
+    "gse327644": {
+      "n_queries": 334,
+      "expected": 334,
+      "n_supported": 334,
+      "n_genes": 17887,
+      "any_nan_supported": false
+    },
+    "gse314342": {
+      "n_queries": 240,
+      "expected": 240,
+      "n_supported": 240,
+      "n_genes": 17887,
+      "any_nan_supported": false
+    }
+  },
+  "state_total_supported_targets": 28,
+  "state_checks": {
+    "gse273677": {
+      "n_total_genes": 22,
+      "expected_total": 22,
+      "n_supported": 3,
+      "n_unsupported": 19,
+      "supported_genes": [
+        "HSP90B1",
+        "HSPA5",
+        "RNF14"
+      ]
+    },
+    "gse327644": {
+      "n_total_genes": 167,
+      "expected_total": 167,
+      "n_supported": 24,
+      "n_unsupported": 143,
+      "supported_genes": [
+        "ARPC4",
+        "BRD2",
+        "CTR9",
+        "HSPD1",
+        "KAT5",
+        "MAP2K7",
+        "NCAPD2",
+        "NFYC",
+        "NSF",
+        "POLR2L",
+        "RAC1",
+        "RNF31",
+        "RPN2",
+        "RPSA",
+        "SBDS",
+        "SDE2",
+        "SFPQ",
+        "TADA3",
+        "TMEM258",
+        "TUBA1C",
+        "TYK2",
+        "UBE2N",
+        "VARS2",
+        "ZC3H13"
+      ]
+    },
+    "gse314342": {
+      "n_total_genes": 60,
+      "expected_total": 60,
+      "n_supported": 1,
+      "n_unsupported": 59,
+      "supported_genes": [
+        "MZF1"
+      ]
+    }
+  },
+  "experimental_6_npz_checksums": {
+    "stage_c_gse273677_inputs_LEAKAGE_FREE.npz": {
+      "bytes": 7780682,
+      "sha256": "60e30331304df4b22a7975578f4b741aab1822b9cca284b3035b1f07f6a1427f",
+      "n_arrays": 33,
+      "n_genes": 19138
+    },
+    "CUSTODIAN_ONLY_stage_c_gse273677_sealed22_gt.npz": {
+      "bytes": 5475059,
+      "sha256": "3a3b1f37c56f72b519d440f87284de435c0d127cbd944e7d4dee01f8a3337a93",
+      "n_arrays": 8,
+      "n_genes": 19138
+    },
+    "stage_c_gse327644_inputs_LEAKAGE_FREE.npz": {
+      "bytes": 90791730,
+      "sha256": "35e6ba385116963e4e2d02725a14864956c9c2b312cf898adcc6c28475c55468",
+      "n_arrays": 47,
+      "n_genes": 17995
+    },
+    "CUSTODIAN_ONLY_stage_c_gse327644_sealed167_gt.npz": {
+      "bytes": 73572703,
+      "sha256": "295d745510bf01931113d3c39a849f4d2fb0a81fdc3cca1d0beb4e5e372940bc",
+      "n_arrays": 14,
+      "n_genes": 17995
+    },
+    "stage_c_gse314342_inputs_LEAKAGE_FREE.npz": {
+      "bytes": 475073555,
+      "sha256": "99120aa5ae64fb80c18f19e55039aa0f0b0080ced147e4f4cec0cc62acf8c9aa",
+      "n_arrays": 91,
+      "n_genes": 17995
+    },
+    "CUSTODIAN_ONLY_stage_c_gse314342_frozen60_dual_gt.npz": {
+      "bytes": 52641675,
+      "sha256": "ade2fe2f3cc6948310781ad1d1d0b20a84bfcc32178392da94d924c62c562c36",
+      "n_arrays": 26,
+      "n_genes": 17995
+    }
+  },
+  "split_disjointness_checks": {
+    "D03_dev_test_overlap": 0,
+    "D03_val_test_overlap": 0,
+    "D02_dev_test_overlap": 0,
+    "D02_val_test_overlap": 0,
+    "D01_dev_test_overlap": 0,
+    "D01_val_test_overlap": 0
+  },
+  "ALL_INTEGRITY_CHECKS_PASSED": true
+}

@@ -1,0 +1,593 @@
+{
+  "timestamp_utc": "2026-12-10T18:07:19.195370+00:00",
+  "notebook": "NB36_pie_and_state_deep_audit",
+  "pie_native_r0_source": {
+    "timestamp_utc": "2026-12-03T15:28:32.071219+00:00",
+    "source_hf_dataset": "arcinstitute/pie_replogle_nadig_essential",
+    "source_revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+    "scale_definition": "Exact PIE mean-per-cell log1p(CP10k) delta_p from Arc Institute preprocessed Replogle/Nadig essential dataset",
+    "n_genes": 6642,
+    "contexts": {
+      "hepg2": 1253,
+      "jurkat": 1439,
+      "k562": 1314,
+      "rpe1": 1453
+    },
+    "ref_R0_pie_native_mpc_sha256": "8f7b019415e37bce86fddb46eff8fa9f5ab0ef599817b7fb193dc4482e96804b",
+    "output_npz": "05_references/pie_native_r0_replogle_nadig_mpc.npz"
+  },
+  "pie_deep_audit": {
+    "D03": {
+      "n_conditions": 22,
+      "n_shared_genes": 18172,
+      "p_de_calibration_ECE": 0.31592,
+      "p_de_mean_predicted": 0.32428,
+      "empirical_de_rate": 0.00836,
+      "p_de_calibration_bins": [
+        {
+          "bin": "[0.0,0.1]",
+          "count": 102,
+          "mean_pred_p_de": 0.09877,
+          "empirical_de_rate": 0.0
+        },
+        {
+          "bin": "[0.1,0.2]",
+          "count": 126694,
+          "mean_pred_p_de": 0.16116,
+          "empirical_de_rate": 6e-05
+        },
+        {
+          "bin": "[0.2,0.3]",
+          "count": 102213,
+          "mean_pred_p_de": 0.23651,
+          "empirical_de_rate": 0.00356
+        },
+        {
+          "bin": "[0.3,0.4]",
+          "count": 27657,
+          "mean_pred_p_de": 0.34535,
+          "empirical_de_rate": 0.03251
+        },
+        {
+          "bin": "[0.4,0.5]",
+          "count": 18339,
+          "mean_pred_p_de": 0.44767,
+          "empirical_de_rate": 0.05955
+        },
+        {
+          "bin": "[0.5,0.6]",
+          "count": 18193,
+          "mean_pred_p_de": 0.55212,
+          "empirical_de_rate": 0.02336
+        },
+        {
+          "bin": "[0.6,0.7]",
+          "count": 26905,
+          "mean_pred_p_de": 0.65387,
+          "empirical_de_rate": 0.00253
+        },
+        {
+          "bin": "[0.7,0.8]",
+          "count": 30199,
+          "mean_pred_p_de": 0.73895,
+          "empirical_de_rate": 0.00281
+        },
+        {
+          "bin": "[0.8,0.9]",
+          "count": 2572,
+          "mean_pred_p_de": 0.82145,
+          "empirical_de_rate": 0.0035
+        }
+      ],
+      "expression_decile_audit": [
+        {
+          "decile": "D1",
+          "n_genes": 1818,
+          "ctrl_lin_min": 0.0,
+          "ctrl_lin_max": 5e-05,
+          "frac_abs_lfc_gt5": 1.0,
+          "de_prevalence": 0.00015,
+          "mean_PIE_delta_p_r": -0.00147,
+          "mean_p_de": 0.81719
+        },
+        {
+          "decile": "D2",
+          "n_genes": 1817,
+          "ctrl_lin_min": 5e-05,
+          "ctrl_lin_max": 0.00163,
+          "frac_abs_lfc_gt5": 0.9624,
+          "de_prevalence": 0.00098,
+          "mean_PIE_delta_p_r": 0.11706,
+          "mean_p_de": 0.75225
+        },
+        {
+          "decile": "D3",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.00163,
+          "ctrl_lin_max": 0.01039,
+          "frac_abs_lfc_gt5": 0.13679,
+          "de_prevalence": 0.00265,
+          "mean_PIE_delta_p_r": 0.02276,
+          "mean_p_de": 0.62276
+        },
+        {
+          "decile": "D4",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.01039,
+          "ctrl_lin_max": 0.04823,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.0038,
+          "mean_PIE_delta_p_r": 0.01953,
+          "mean_p_de": 0.36211
+        },
+        {
+          "decile": "D5",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.04823,
+          "ctrl_lin_max": 0.12119,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00485,
+          "mean_PIE_delta_p_r": 0.00511,
+          "mean_p_de": 0.1972
+        },
+        {
+          "decile": "D6",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.12119,
+          "ctrl_lin_max": 0.21894,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00523,
+          "mean_PIE_delta_p_r": 0.00716,
+          "mean_p_de": 0.19068
+        },
+        {
+          "decile": "D7",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.21894,
+          "ctrl_lin_max": 0.35525,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00685,
+          "mean_PIE_delta_p_r": -0.0035,
+          "mean_p_de": 0.19643
+        },
+        {
+          "decile": "D8",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.35525,
+          "ctrl_lin_max": 0.60043,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00938,
+          "mean_PIE_delta_p_r": -0.00066,
+          "mean_p_de": 0.20677
+        },
+        {
+          "decile": "D9",
+          "n_genes": 1817,
+          "ctrl_lin_min": 0.60043,
+          "ctrl_lin_max": 1.13703,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.01238,
+          "mean_PIE_delta_p_r": -0.0084,
+          "mean_p_de": 0.22172
+        },
+        {
+          "decile": "D10",
+          "n_genes": 1818,
+          "ctrl_lin_min": 1.13703,
+          "ctrl_lin_max": 353.2777,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.0275,
+          "mean_PIE_delta_p_r": 0.00862,
+          "mean_p_de": 0.25351
+        }
+      ],
+      "H4_target_class_stratification": {
+        "GWAS": {
+          "n_pairs": 13,
+          "PIE_mpc_r_mean": 0.0168,
+          "PIE_p_de_auprc": 0.00408,
+          "PIE_abs_delta_p_auprc": 0.02137,
+          "PIE_cond_DE_spearman": 0.64605,
+          "B03_R5_pb_r_mean": 0.36483,
+          "B05_Ridge_pb_r_mean": 0.36642
+        },
+        "RQC": {
+          "n_pairs": 9,
+          "PIE_mpc_r_mean": -0.02453,
+          "PIE_p_de_auprc": 0.01841,
+          "PIE_abs_delta_p_auprc": 0.20004,
+          "PIE_cond_DE_spearman": 0.48438,
+          "B03_R5_pb_r_mean": 0.18014,
+          "B05_Ridge_pb_r_mean": 0.2599
+        }
+      }
+    },
+    "D01": {
+      "n_conditions": 240,
+      "n_shared_genes": 17780,
+      "p_de_calibration_ECE": 0.32356,
+      "p_de_mean_predicted": 0.33845,
+      "empirical_de_rate": 0.01489,
+      "p_de_calibration_bins": [
+        {
+          "bin": "[0.0,0.1]",
+          "count": 12051,
+          "mean_pred_p_de": 0.09463,
+          "empirical_de_rate": 0.00191
+        },
+        {
+          "bin": "[0.1,0.2]",
+          "count": 1361933,
+          "mean_pred_p_de": 0.16194,
+          "empirical_de_rate": 0.00936
+        },
+        {
+          "bin": "[0.2,0.3]",
+          "count": 803959,
+          "mean_pred_p_de": 0.23492,
+          "empirical_de_rate": 0.02126
+        },
+        {
+          "bin": "[0.3,0.4]",
+          "count": 137299,
+          "mean_pred_p_de": 0.34187,
+          "empirical_de_rate": 0.03074
+        },
+        {
+          "bin": "[0.4,0.5]",
+          "count": 116234,
+          "mean_pred_p_de": 0.45271,
+          "empirical_de_rate": 0.0206
+        },
+        {
+          "bin": "[0.5,0.6]",
+          "count": 146847,
+          "mean_pred_p_de": 0.55107,
+          "empirical_de_rate": 0.01983
+        },
+        {
+          "bin": "[0.6,0.7]",
+          "count": 212422,
+          "mean_pred_p_de": 0.65582,
+          "empirical_de_rate": 0.01383
+        },
+        {
+          "bin": "[0.7,0.8]",
+          "count": 513985,
+          "mean_pred_p_de": 0.74756,
+          "empirical_de_rate": 0.01348
+        },
+        {
+          "bin": "[0.8,0.9]",
+          "count": 8203,
+          "mean_pred_p_de": 0.81251,
+          "empirical_de_rate": 0.00719
+        }
+      ],
+      "expression_decile_audit": [
+        {
+          "decile": "D1",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.0,
+          "ctrl_lin_max": 1e-05,
+          "frac_abs_lfc_gt5": 1.0,
+          "de_prevalence": 0.0,
+          "mean_PIE_delta_p_r": 0.35361,
+          "mean_p_de": 0.81449
+        },
+        {
+          "decile": "D2",
+          "n_genes": 1778,
+          "ctrl_lin_min": 1e-05,
+          "ctrl_lin_max": 7e-05,
+          "frac_abs_lfc_gt5": 1.0,
+          "de_prevalence": 0.00026,
+          "mean_PIE_delta_p_r": 0.07328,
+          "mean_p_de": 0.80529
+        },
+        {
+          "decile": "D3",
+          "n_genes": 1778,
+          "ctrl_lin_min": 7e-05,
+          "ctrl_lin_max": 0.00065,
+          "frac_abs_lfc_gt5": 0.99972,
+          "de_prevalence": 0.00684,
+          "mean_PIE_delta_p_r": 0.00912,
+          "mean_p_de": 0.77555
+        },
+        {
+          "decile": "D4",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.00065,
+          "ctrl_lin_max": 0.00858,
+          "frac_abs_lfc_gt5": 0.55647,
+          "de_prevalence": 0.01621,
+          "mean_PIE_delta_p_r": 0.00434,
+          "mean_p_de": 0.68283
+        },
+        {
+          "decile": "D5",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.00858,
+          "ctrl_lin_max": 0.07882,
+          "frac_abs_lfc_gt5": 0.01444,
+          "de_prevalence": 0.01298,
+          "mean_PIE_delta_p_r": -0.00213,
+          "mean_p_de": 0.38686
+        },
+        {
+          "decile": "D6",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.07882,
+          "ctrl_lin_max": 0.24719,
+          "frac_abs_lfc_gt5": 0.00125,
+          "de_prevalence": 0.01348,
+          "mean_PIE_delta_p_r": 0.00038,
+          "mean_p_de": 0.18353
+        },
+        {
+          "decile": "D7",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.24719,
+          "ctrl_lin_max": 0.47109,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.01339,
+          "mean_PIE_delta_p_r": -0.00082,
+          "mean_p_de": 0.18004
+        },
+        {
+          "decile": "D8",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.47109,
+          "ctrl_lin_max": 0.78884,
+          "frac_abs_lfc_gt5": 0.00036,
+          "de_prevalence": 0.01258,
+          "mean_PIE_delta_p_r": -9e-05,
+          "mean_p_de": 0.18876
+        },
+        {
+          "decile": "D9",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.78884,
+          "ctrl_lin_max": 1.41193,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.01285,
+          "mean_PIE_delta_p_r": 0.00121,
+          "mean_p_de": 0.19982
+        },
+        {
+          "decile": "D10",
+          "n_genes": 1778,
+          "ctrl_lin_min": 1.41193,
+          "ctrl_lin_max": 142.88839,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.02701,
+          "mean_PIE_delta_p_r": 0.00328,
+          "mean_p_de": 0.22952
+        }
+      ],
+      "H4_target_class_stratification": {
+        "Essential_STATE_Overlap": {
+          "n_pairs": 4,
+          "PIE_mpc_r_mean": 0.00197,
+          "PIE_p_de_auprc": 0.01528,
+          "PIE_abs_delta_p_auprc": 0.01433,
+          "PIE_cond_DE_spearman": 0.65676,
+          "B03_R5_pb_r_mean": 0.15281,
+          "B05_Ridge_pb_r_mean": 0.15383
+        },
+        "Lineage_NonOverlap": {
+          "n_pairs": 236,
+          "PIE_mpc_r_mean": -0.00188,
+          "PIE_p_de_auprc": 0.01794,
+          "PIE_abs_delta_p_auprc": 0.02469,
+          "PIE_cond_DE_spearman": 0.71829,
+          "B03_R5_pb_r_mean": 0.04207,
+          "B05_Ridge_pb_r_mean": 0.03988
+        }
+      }
+    },
+    "D02_Pooled": {
+      "n_conditions": 334,
+      "n_shared_genes": 17780,
+      "p_de_calibration_ECE": 0.36018,
+      "p_de_mean_predicted": 0.36283,
+      "empirical_de_rate": 0.00265,
+      "p_de_calibration_bins": [
+        {
+          "bin": "[0.0,0.1]",
+          "count": 6633,
+          "mean_pred_p_de": 0.09675,
+          "empirical_de_rate": 0.0003
+        },
+        {
+          "bin": "[0.1,0.2]",
+          "count": 1635519,
+          "mean_pred_p_de": 0.15983,
+          "empirical_de_rate": 0.00056
+        },
+        {
+          "bin": "[0.2,0.3]",
+          "count": 1151574,
+          "mean_pred_p_de": 0.23826,
+          "empirical_de_rate": 0.00166
+        },
+        {
+          "bin": "[0.3,0.4]",
+          "count": 362803,
+          "mean_pred_p_de": 0.34575,
+          "empirical_de_rate": 0.00434
+        },
+        {
+          "bin": "[0.4,0.5]",
+          "count": 268410,
+          "mean_pred_p_de": 0.44798,
+          "empirical_de_rate": 0.00557
+        },
+        {
+          "bin": "[0.5,0.6]",
+          "count": 228593,
+          "mean_pred_p_de": 0.54978,
+          "empirical_de_rate": 0.00787
+        },
+        {
+          "bin": "[0.6,0.7]",
+          "count": 296725,
+          "mean_pred_p_de": 0.65544,
+          "empirical_de_rate": 0.00363
+        },
+        {
+          "bin": "[0.7,0.8]",
+          "count": 813295,
+          "mean_pred_p_de": 0.74989,
+          "empirical_de_rate": 0.00426
+        },
+        {
+          "bin": "[0.8,0.9]",
+          "count": 36326,
+          "mean_pred_p_de": 0.80928,
+          "empirical_de_rate": 0.01349
+        }
+      ],
+      "expression_decile_audit": [
+        {
+          "decile": "D2",
+          "n_genes": 3556,
+          "ctrl_lin_min": 0.0,
+          "ctrl_lin_max": 6e-05,
+          "frac_abs_lfc_gt5": 1.0,
+          "de_prevalence": 9e-05,
+          "mean_PIE_delta_p_r": 0.02954,
+          "mean_p_de": 0.81244
+        },
+        {
+          "decile": "D3",
+          "n_genes": 1778,
+          "ctrl_lin_min": 6e-05,
+          "ctrl_lin_max": 0.00075,
+          "frac_abs_lfc_gt5": 0.99996,
+          "de_prevalence": 0.00437,
+          "mean_PIE_delta_p_r": 0.00673,
+          "mean_p_de": 0.76429
+        },
+        {
+          "decile": "D4",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.00075,
+          "ctrl_lin_max": 0.01043,
+          "frac_abs_lfc_gt5": 0.43537,
+          "de_prevalence": 0.00304,
+          "mean_PIE_delta_p_r": 0.00105,
+          "mean_p_de": 0.66226
+        },
+        {
+          "decile": "D5",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.01043,
+          "ctrl_lin_max": 0.06471,
+          "frac_abs_lfc_gt5": 0.0056,
+          "de_prevalence": 0.00093,
+          "mean_PIE_delta_p_r": 0.00597,
+          "mean_p_de": 0.36043
+        },
+        {
+          "decile": "D6",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.06471,
+          "ctrl_lin_max": 0.1731,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00066,
+          "mean_PIE_delta_p_r": 0.00245,
+          "mean_p_de": 0.20088
+        },
+        {
+          "decile": "D7",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.1731,
+          "ctrl_lin_max": 0.32445,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00101,
+          "mean_PIE_delta_p_r": 0.00382,
+          "mean_p_de": 0.19641
+        },
+        {
+          "decile": "D8",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.32445,
+          "ctrl_lin_max": 0.57803,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00146,
+          "mean_PIE_delta_p_r": 0.00922,
+          "mean_p_de": 0.20536
+        },
+        {
+          "decile": "D9",
+          "n_genes": 1778,
+          "ctrl_lin_min": 0.57803,
+          "ctrl_lin_max": 1.10832,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00246,
+          "mean_PIE_delta_p_r": 0.00706,
+          "mean_p_de": 0.22162
+        },
+        {
+          "decile": "D10",
+          "n_genes": 1778,
+          "ctrl_lin_min": 1.10832,
+          "ctrl_lin_max": 148.61626,
+          "frac_abs_lfc_gt5": 0.0,
+          "de_prevalence": 0.00735,
+          "mean_PIE_delta_p_r": 0.00384,
+          "mean_p_de": 0.26447
+        }
+      ],
+      "H4_target_class_stratification": {
+        "Essential_STATE_Overlap": {
+          "n_pairs": 48,
+          "PIE_mpc_r_mean": 0.04734,
+          "PIE_p_de_auprc": 0.01009,
+          "PIE_abs_delta_p_auprc": 0.03572,
+          "PIE_cond_DE_spearman": 0.7172,
+          "B03_R5_pb_r_mean": 0.10804,
+          "B05_Ridge_pb_r_mean": 0.09452
+        },
+        "Lineage_NonOverlap": {
+          "n_pairs": 286,
+          "PIE_mpc_r_mean": -0.00116,
+          "PIE_p_de_auprc": 0.00492,
+          "PIE_abs_delta_p_auprc": 0.00922,
+          "PIE_cond_DE_spearman": 0.66531,
+          "B03_R5_pb_r_mean": 0.10903,
+          "B05_Ridge_pb_r_mean": 0.10028
+        }
+      }
+    }
+  },
+  "state_deep_audit": {
+    "D03": {
+      "n_supported_genes": 3,
+      "n_unsupported_genes": 19,
+      "coverage_frac": 0.1364,
+      "selection_bias_obs_L2_supported_mean": 6.00291,
+      "selection_bias_obs_L2_unsupported_mean": 3.53882,
+      "selection_bias_mann_whitney_p": 0.71818
+    },
+    "D01": {
+      "n_supported_genes": 1,
+      "n_unsupported_genes": 59,
+      "coverage_frac": 0.0167,
+      "selection_bias_obs_L2_supported_mean": 6.14177,
+      "selection_bias_obs_L2_unsupported_mean": 6.80009,
+      "selection_bias_mann_whitney_p": 0.52068
+    },
+    "D02_Pooled": {
+      "n_supported_genes": 24,
+      "n_unsupported_genes": 143,
+      "coverage_frac": 0.1437,
+      "selection_bias_obs_L2_supported_mean": 3.36194,
+      "selection_bias_obs_L2_unsupported_mean": 2.9374,
+      "selection_bias_mann_whitney_p": 6e-05
+    }
+  },
+  "state_n_evaluated_rows": 55
+}

@@ -1,0 +1,53 @@
+{
+  "timestamp_utc": "2026-12-04T22:19:38.440767+00:00",
+  "verification_id": "NB44_V18_FINAL_ZENODO_CLEAN_EXTRACTION_CPU_REPRODUCTION",
+  "scope_clarification": "Offline CPU evaluation reproduction from finalized frozen predictions and derived experimental summary NPZs inside the exact unmodified v1.8 release archives (not independent GPU re-inference).",
+  "execution_environment": {
+    "os": "Windows 11",
+    "python_version": "3.12.4",
+    "architecture": "AMD64",
+    "hardware_mode": "CPU-only (USD 0.00)"
+  },
+  "verified_v18_public_archives": {
+    "code_and_data_archive": {
+      "filename": "CellPerturb-Audit-Zenodo-Code-and-Data-v1.8.zip",
+      "bytes": 94905952,
+      "sha256": "8806b20b9ed3892b346a5a5f70e856ca503b78f12f2eff46df8f92605300ae94",
+      "verified_members_sha256": 188,
+      "contains_manuscript_or_figures": false
+    },
+    "companion_npz_archive": {
+      "filename": "CellPerturb-Audit-Experimental-Data-NPZ-v1.8.zip",
+      "bytes": 705337290,
+      "sha256": "9bc200e1afea830bef2569b6dc126bce6bc79a93d13ab3bcd00e7665949307f0",
+      "verified_members_sha256": 6
+    },
+    "anonymous_reviewer_code_archive_twin": {
+      "filename": "CellPerturb-Audit-Anonymous-Reviewer-Code-and-Data-v1.8.zip",
+      "bytes": 94901217,
+      "sha256": "3cb9b403bebcccea2e3ceca20e0a3a60d28b299bd2895af146e769068ec04e49",
+      "zero_identifying_leaks_verified": true,
+      "clean_extract_pytest_passed": 46
+    }
+  },
+  "clean_extracted_pytest": {
+    "n_passed": 46,
+    "summary_line": "============================= 46 passed in 17.11s =============================",
+    "test_count_reconciliation": {
+      "v1_8_pure_archive_tests": 46,
+      "v1_8_local_development_workspace_tests": 50,
+      "superseded_v1_6_release_tests": 47,
+      "explanation": "Pure v1.8 code-and-data archives run 46 scientific provenance, checksum, leakage, and audit tests (excluding 4 local manuscript-draft/figure-asset tests present in the 50-test local workspace and superseding the earlier 47-test v1.6 release)."
+    }
+  },
+  "clean_extracted_confirmatory_reproduction": {
+    "command": "python 07_src/evaluation/evaluate_stage_c_portable.py --data-root . --out-dir repro-out-v18 --reference-v14-json 09_analysis/stage_c_confirmatory_results/stage_c_confirmatory_results_v1_4.json",
+    "evaluation_seconds": 1987.24,
+    "n_numeric_leaves_compared": 4145,
+    "max_abs_diff_primary_and_comparators": 0.0,
+    "max_abs_diff_all_leaves_incl_mlp": 0.0,
+    "exact_reproduction_primary_pass": true
+  },
+  "total_verification_seconds": 2038.48,
+  "hash_integrity_guarantee": "This receipt is saved as an external sidecar and in the reviewer verification package AFTER finalizing both v1.8 Zenodo ZIPs, ensuring zero circular hash mutation."
+}

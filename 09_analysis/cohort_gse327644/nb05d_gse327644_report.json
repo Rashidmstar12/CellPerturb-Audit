@@ -1,0 +1,23 @@
+{
+  "timestamp_utc": "2026-12-03T08:59:51.141098+00:00",
+  "dataset_id": "D02_GSE327644",
+  "single_donor_caveat": "All 4 lanes derive from a single donor (RG5581). Suitable for state-dependent (Ctrl vs LPS) evaluation; NO S4 unseen-donor inference.",
+  "elapsed_seconds": 590.87,
+  "guide_role_counts": {
+    "Targeting a Gene": 2332,
+    "Control": 593
+  },
+  "n_shared_genes_kg": 17995,
+  "n_eligible_ctrl": 554,
+  "n_eligible_lps": 554,
+  "n_shared_eligible_both_states": 554,
+  "split_sizes": {
+    "development": 277,
+    "validation_benchmark": 110,
+    "sealed_final_test": 167
+  },
+  "b09_ctrl_top500_median": 0.539,
+  "b09_lps_top500_median": 0.5189,
+  "target_delta_ctrl_median": -0.0822,
+  "target_delta_lps_median": -0.0899
+}

@@ -1,0 +1,32 @@
+{
+  "timestamp_utc": "2026-12-04T18:50:14.482121+00:00",
+  "companion_zip": "CellPerturb-Audit_StageC_Experimental_NPZ_Bundle_v1.6.zip",
+  "companion_zip_sha256": "fc3f81471e1a5b67011cde7d8aece9f79b3010f4d860798d739d9e3601166e52",
+  "companion_zip_bytes": 705337290,
+  "files": {
+    "stage_c_gse273677_inputs_LEAKAGE_FREE.npz": {
+      "sha256": "60e30331304df4b22a7975578f4b741aab1822b9cca284b3035b1f07f6a1427f",
+      "bytes": 7780682
+    },
+    "CUSTODIAN_ONLY_stage_c_gse273677_sealed22_gt.npz": {
+      "sha256": "3a3b1f37c56f72b519d440f87284de435c0d127cbd944e7d4dee01f8a3337a93",
+      "bytes": 5475059
+    },
+    "stage_c_gse327644_inputs_LEAKAGE_FREE.npz": {
+      "sha256": "35e6ba385116963e4e2d02725a14864956c9c2b312cf898adcc6c28475c55468",
+      "bytes": 90791730
+    },
+    "CUSTODIAN_ONLY_stage_c_gse327644_sealed167_gt.npz": {
+      "sha256": "295d745510bf01931113d3c39a849f4d2fb0a81fdc3cca1d0beb4e5e372940bc",
+      "bytes": 73572703
+    },
+    "stage_c_gse314342_inputs_LEAKAGE_FREE.npz": {
+      "sha256": "99120aa5ae64fb80c18f19e55039aa0f0b0080ced147e4f4cec0cc62acf8c9aa",
+      "bytes": 475073555
+    },
+    "CUSTODIAN_ONLY_stage_c_gse314342_frozen60_dual_gt.npz": {
+      "sha256": "ade2fe2f3cc6948310781ad1d1d0b20a84bfcc32178392da94d924c62c562c36",
+      "bytes": 52641675
+    }
+  }
+}

@@ -1,0 +1,13 @@
+model	metric	v1_1_before	v1_2_after	change_note
+B01_zero_shift	Pearson Delta	0.0		C10: NaN instead of silent 0.0
+B02_external_R0	Pearson Delta	0.06335	0.06383	C06: Clipped effective baseline
+B03_context_R5	Pearson Delta	0.29999	0.29998	C06: Clipped effective baseline
+B05_ridge_R5	Pearson Delta	0.3623	0.3623	C06: Fit on clipped dev residuals
+CellGemma_R0_k562	Pearson Delta	0.03431	0.03439	C03: Canonical emission-order parser
+CellGemma_R5_k562	Pearson Delta	0.06514	0.06519	C03: Canonical emission-order parser
+CellGemma_R5_devcal	Pearson Delta	0.15451	0.15433	C03+C06+C07: Canonical + clipped R5 dev
+CellGemma_R0_devcal	Pearson Delta	0.05452	0.04292	C07: R0-specific dev res (Track B ablation)
+CellGemma_R5	E04A DirAcc@50 vs v1.1 All-Genes	0.47585	0.4936	C04: Matched top-50 denominator + null
+CellGemma_R5	E04A SignedPrec@50	0.0152	0.0152	C03+C05+C06: hits/50 on clipped obs_res
+B05_ridge_R5	E04A SignedPrec@50	0.1264	0.1264	C06: Clipped obs_res
+B05_ridge_R5	E04A DirAcc@50	0.6808	0.6808	C04+C06: Clipped obs_res + null

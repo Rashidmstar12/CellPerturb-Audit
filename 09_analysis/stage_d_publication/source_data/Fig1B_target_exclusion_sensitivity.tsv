@@ -1,0 +1,4 @@
+Cohort	B05_Ridge_Full	B05_Ridge_ExclTarget	CellGemma_Full	CellGemma_ExclTarget	Excl_Diff_CG_minus_Ridge	Excl_CI95_low	Excl_CI95_high
+D03	0.10636	0.10727	0.00909	0.00636	-0.10091	-0.12545	-0.08
+D01	0.061	0.06142	0.00317	0.00308	-0.05833	-0.06342	-0.05317
+D02_Pooled	0.08754	0.0876	0.01665	0.01659	-0.07102	-0.07701	-0.06515

@@ -1,0 +1,74 @@
+{
+  "timestamp_utc": "2026-12-04T18:07:28.971021+00:00",
+  "notebook": "NB41_A6_operational_target_stratification",
+  "analysis_tier": "post_confirmatory_exploratory",
+  "naming_policy": "Groups are named strictly by their operational experimental or model-support definitions rather than biological labels such as 'conserved/essential' vs 'lineage-specific'.",
+  "strata": {
+    "D03_RQC_library_targets": {
+      "cohort": "D03_GSE273677",
+      "operational_definition": "Targets belonging to the GSE273677 ribosome quality control (RQC) sub-library",
+      "n_pairs": 9,
+      "PIE_mpc_r_mean": -0.02453,
+      "PIE_p_de_auprc": 0.01841,
+      "PIE_abs_delta_p_auprc": 0.20004,
+      "PIE_cond_DE_spearman": 0.48438,
+      "B03_R5_pb_r_mean": 0.18014,
+      "B05_Ridge_pb_r_mean": 0.2599
+    },
+    "D03_GWAS_library_targets": {
+      "cohort": "D03_GSE273677",
+      "operational_definition": "Targets belonging to the GSE273677 T2D GWAS coding-variant sub-library",
+      "n_pairs": 13,
+      "PIE_mpc_r_mean": 0.0168,
+      "PIE_p_de_auprc": 0.00408,
+      "PIE_abs_delta_p_auprc": 0.02137,
+      "PIE_cond_DE_spearman": 0.64605,
+      "B03_R5_pb_r_mean": 0.36483,
+      "B05_Ridge_pb_r_mean": 0.36642
+    },
+    "D02_STATE_supported_targets": {
+      "cohort": "D02_GSE327644_Pooled",
+      "operational_definition": "Macrophage targets present in the STATE ST-SE-Replogle closed perturbation vocabulary (24 targets x 2 states = 48 pairs)",
+      "n_pairs": 48,
+      "PIE_mpc_r_mean": 0.04734,
+      "PIE_p_de_auprc": 0.01009,
+      "PIE_abs_delta_p_auprc": 0.03572,
+      "PIE_cond_DE_spearman": 0.7172,
+      "B03_R5_pb_r_mean": 0.10804,
+      "B05_Ridge_pb_r_mean": 0.09452
+    },
+    "D02_STATE_unsupported_targets": {
+      "cohort": "D02_GSE327644_Pooled",
+      "operational_definition": "Macrophage targets absent from the STATE ST-SE-Replogle closed perturbation vocabulary (143 targets x 2 states = 286 pairs)",
+      "n_pairs": 286,
+      "PIE_mpc_r_mean": -0.00116,
+      "PIE_p_de_auprc": 0.00492,
+      "PIE_abs_delta_p_auprc": 0.00922,
+      "PIE_cond_DE_spearman": 0.66531,
+      "B03_R5_pb_r_mean": 0.10903,
+      "B05_Ridge_pb_r_mean": 0.10028
+    },
+    "D01_STATE_supported_targets": {
+      "cohort": "D01_GSE314342_TrackS4b",
+      "operational_definition": "T-cell targets present in the STATE ST-SE-Replogle closed perturbation vocabulary (1 target [MZF1] x 4 donors = 4 pairs)",
+      "n_pairs": 4,
+      "PIE_mpc_r_mean": 0.00197,
+      "PIE_p_de_auprc": 0.01528,
+      "PIE_abs_delta_p_auprc": 0.01433,
+      "PIE_cond_DE_spearman": 0.65676,
+      "B03_R5_pb_r_mean": 0.15281,
+      "B05_Ridge_pb_r_mean": 0.15383
+    },
+    "D01_STATE_unsupported_targets": {
+      "cohort": "D01_GSE314342_TrackS4b",
+      "operational_definition": "T-cell targets absent from the STATE ST-SE-Replogle closed perturbation vocabulary (59 targets x 4 donors = 236 pairs)",
+      "n_pairs": 236,
+      "PIE_mpc_r_mean": -0.00188,
+      "PIE_p_de_auprc": 0.01794,
+      "PIE_abs_delta_p_auprc": 0.02469,
+      "PIE_cond_DE_spearman": 0.71829,
+      "B03_R5_pb_r_mean": 0.04207,
+      "B05_Ridge_pb_r_mean": 0.03988
+    }
+  }
+}

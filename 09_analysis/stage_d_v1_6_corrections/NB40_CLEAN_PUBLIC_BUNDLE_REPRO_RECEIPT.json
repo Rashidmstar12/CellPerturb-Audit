@@ -1,0 +1,26 @@
+{
+  "timestamp_utc": "2026-12-04T18:50:13.394258+00:00",
+  "test_scope": "Section_C8_Clean_Public_Zenodo_Bundle_Extraction_and_CPU_Reproduction",
+  "pre_receipt_main_zip_tested": {
+    "filename": "CellPerturb-Audit_Zenodo_Release_v1.6.zip",
+    "bytes": 101816460,
+    "sha256": "52dd97de0071d765b16bc19c921fddc024785432043c695d842b8c942b015626",
+    "verified_members": 243
+  },
+  "companion_npz_zip": {
+    "filename": "CellPerturb-Audit_StageC_Experimental_NPZ_Bundle_v1.6.zip",
+    "bytes": 705337290,
+    "sha256": "fc3f81471e1a5b67011cde7d8aece9f79b3010f4d860798d739d9e3601166e52",
+    "verified_members": 6
+  },
+  "clean_extracted_pytest_summary": "============================= 47 passed in 7.79s ==============================",
+  "clean_extracted_nb31_readme_cmd_verified": true,
+  "clean_extracted_nb31_diff_summary": {
+    "n_numeric_leaves_compared": 4145,
+    "max_abs_diff_primary_and_comparators": 0.0,
+    "max_abs_diff_all_leaves_incl_mlp": 0.0,
+    "exact_reproduction_primary_pass": true
+  },
+  "total_verification_seconds": 1525.14,
+  "archive_hash_note": "The final public Zenodo main ZIP embeds this receipt and is subsequently re-verified for 100% member SHA256 integrity and full pytest pass; final outer archive SHA256s are published in CellPerturb-Audit_Zenodo_Release_v1.6_SHA256SUMS.txt."
+}

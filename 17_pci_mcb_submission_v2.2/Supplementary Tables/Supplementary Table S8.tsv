@@ -1,0 +1,36 @@
+Analysis_Tier	Section	Cohort	Stratum_Label	decile	n_genes	ctrl_lin_min	ctrl_lin_max	frac_abs_lfc_gt5	de_prevalence	mean_PIE_delta_p_r	mean_p_de	PIE_p_de_auprc	PIE_abs_delta_p_auprc	PIE_cond_DE_spearman	Operational_Definition	frac_lfc_gt_pos5	frac_lfc_lt_neg5
+PostConfirmatory_Exploratory	Expression_Decile	D03	D1	D1	1818	0.0	5e-05	1.0	0.00015	-0.00147	0.81719					1.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D2	D2	1817	5e-05	0.00163	0.9624	0.00098	0.11706	0.75225					0.9624	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D3	D3	1817	0.00163	0.01039	0.13679	0.00265	0.02276	0.62276					0.13679	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D4	D4	1817	0.01039	0.04823	0.0	0.0038	0.01953	0.36211					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D5	D5	1817	0.04823	0.12119	0.0	0.00485	0.00511	0.1972					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D6	D6	1817	0.12119	0.21894	0.0	0.00523	0.00716	0.19068					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D7	D7	1817	0.21894	0.35525	0.0	0.00685	-0.0035	0.19643					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D8	D8	1817	0.35525	0.60043	0.0	0.00938	-0.00066	0.20677					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D9	D9	1817	0.60043	1.13703	0.0	0.01238	-0.0084	0.22172					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D03	D10	D10	1818	1.13703	353.2777	0.0	0.0275	0.00862	0.25351					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D1	D1	1778	0.0	1e-05	1.0	0.0	0.35361	0.81449					1.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D2	D2	1778	1e-05	7e-05	1.0	0.00026	0.07328	0.80529					1.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D3	D3	1778	7e-05	0.00065	0.99972	0.00684	0.00912	0.77555					0.99972	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D4	D4	1778	0.00065	0.00858	0.55647	0.01621	0.00434	0.68283					0.55647	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D5	D5	1778	0.00858	0.07882	0.01444	0.01298	-0.00213	0.38686					0.01444	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D6	D6	1778	0.07882	0.24719	0.00125	0.01348	0.00038	0.18353					0.00125	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D7	D7	1778	0.24719	0.47109	0.0	0.01339	-0.00082	0.18004					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D8	D8	1778	0.47109	0.78884	0.00036	0.01258	-9e-05	0.18876					0.00036	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D9	D9	1778	0.78884	1.41193	0.0	0.01285	0.00121	0.19982					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D01	D10	D10	1778	1.41193	142.88839	0.0	0.02701	0.00328	0.22952					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D2	D2	3556	0.0	6e-05	1.0	9e-05	0.02954	0.81244					1.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D3	D3	1778	6e-05	0.00075	0.99996	0.00437	0.00673	0.76429					0.99996	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D4	D4	1778	0.00075	0.01043	0.43537	0.00304	0.00105	0.66226					0.43537	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D5	D5	1778	0.01043	0.06471	0.0056	0.00093	0.00597	0.36043					0.0056	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D6	D6	1778	0.06471	0.1731	0.0	0.00066	0.00245	0.20088					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D7	D7	1778	0.1731	0.32445	0.0	0.00101	0.00382	0.19641					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D8	D8	1778	0.32445	0.57803	0.0	0.00146	0.00922	0.20536					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D9	D9	1778	0.57803	1.10832	0.0	0.00246	0.00706	0.22162					0.0	0.0
+PostConfirmatory_Exploratory	Expression_Decile	D02_Pooled	D10	D10	1778	1.10832	148.61626	0.0	0.00735	0.00384	0.26447					0.0	0.0
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D03_GSE273677	D03_RQC_library_targets		9					-0.02453		0.01841	0.20004	0.48438	Targets belonging to the GSE273677 ribosome quality control (RQC) sub-library		
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D03_GSE273677	D03_GWAS_library_targets		13					0.0168		0.00408	0.02137	0.64605	Targets belonging to the GSE273677 T2D GWAS coding-variant sub-library		
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D02_GSE327644_Pooled	D02_STATE_supported_targets		48					0.04734		0.01009	0.03572	0.7172	Macrophage targets present in the STATE ST-SE-Replogle closed perturbation vocabulary (24 targets x 2 states = 48 pairs)		
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D02_GSE327644_Pooled	D02_STATE_unsupported_targets		286					-0.00116		0.00492	0.00922	0.66531	Macrophage targets absent from the STATE ST-SE-Replogle closed perturbation vocabulary (143 targets x 2 states = 286 pairs)		
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D01_GSE314342_TrackS4b	D01_STATE_supported_targets		4					0.00197		0.01528	0.01433	0.65676	T-cell targets present in the STATE ST-SE-Replogle closed perturbation vocabulary (1 target [MZF1] x 4 donors = 4 pairs)		
+PostConfirmatory_Exploratory	Operational_Target_Stratum	D01_GSE314342_TrackS4b	D01_STATE_unsupported_targets		236					-0.00188		0.01794	0.02469	0.71829	T-cell targets absent from the STATE ST-SE-Replogle closed perturbation vocabulary (59 targets x 4 donors = 236 pairs)		

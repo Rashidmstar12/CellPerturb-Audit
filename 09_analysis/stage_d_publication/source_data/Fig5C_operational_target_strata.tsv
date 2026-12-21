@@ -1,0 +1,5 @@
+Operational_Stratum	Cohort	n_pairs	PIE_abs_delta_p_auprc	PIE_p_de_auprc	PIE_cond_DE_spearman	Operational_Definition
+D03_RQC_library_targets	D03_GSE273677	9	0.20004	0.01841	0.48438	Targets belonging to the GSE273677 ribosome quality control (RQC) sub-library
+D03_GWAS_library_targets	D03_GSE273677	13	0.02137	0.00408	0.64605	Targets belonging to the GSE273677 T2D GWAS coding-variant sub-library
+D02_STATE_supported_targets	D02_GSE327644_Pooled	48	0.03572	0.01009	0.7172	Macrophage targets present in the STATE ST-SE-Replogle closed perturbation vocabulary (24 targets x 2 states = 48 pairs)
+D02_STATE_unsupported_targets	D02_GSE327644_Pooled	286	0.00922	0.00492	0.66531	Macrophage targets absent from the STATE ST-SE-Replogle closed perturbation vocabulary (143 targets x 2 states = 286 pairs)

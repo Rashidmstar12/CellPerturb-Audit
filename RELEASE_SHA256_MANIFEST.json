@@ -1,0 +1,1270 @@
+{
+  "package": "CellPerturb-Audit-v2.2.1-GitHub-Clean-Release.zip",
+  "version": "2.2.1",
+  "generated_utc": "2026-12-21T10:38:39.479451+00:00",
+  "description": "Clean minimal CellPerturb-Audit v2.2.1 GitHub source release (toolkit, CLI, evaluation pipelines, tests, tables, manuscript markdown & figures; large predictions and binary NPZs archived on Zenodo).",
+  "companion_data_note": "Complete offline CPU reproduction of confirmatory and post-confirmatory tables also requires the companion derived experimental summary matrices archive (CellPerturb-Audit-Experimental-Data-NPZ-v2.1.1.zip; 6 byte-identical NPZ matrices across v1.6-v2.2.1) placed into 09_analysis/stage_c_inputs/.",
+  "n_files": 315,
+  "files": {
+    "CellPerturb-Audit/pyproject.toml": {
+      "sha256": "45d7847def0f0408b5feecbef370bb8b9b0925967d80d89ed9d12df1a0d64053",
+      "bytes": 1453
+    },
+    "CellPerturb-Audit/README.md": {
+      "sha256": "bfcbf4c5768d323467e34361f4325415a359ba940c880891708c598101f4a7e2",
+      "bytes": 6432
+    },
+    "CellPerturb-Audit/CHANGELOG.md": {
+      "sha256": "a24e9ee9f7e9cfe6afd25ef2697608bed67a6b3faa929b6f429fc3014e105605",
+      "bytes": 5180
+    },
+    "CellPerturb-Audit/CITATION.cff": {
+      "sha256": "ac8d94df1cad0e0f098e0aa149fb7d2bf45d5f3e1f6417c8e705127feb186045",
+      "bytes": 2085
+    },
+    "CellPerturb-Audit/LICENSE": {
+      "sha256": "51a8ef260ff75582a19f3b0685aaf19f247eb3c69b9d16db496ce11f0101cab4",
+      "bytes": 1639
+    },
+    "CellPerturb-Audit/THIRD_PARTY_NOTICES.md": {
+      "sha256": "3d55258f911de19829f4aa2bb23872163949ecccbaa43c908620ce08b3e357c1",
+      "bytes": 7291
+    },
+    "CellPerturb-Audit/THIRD-PARTY-LICENSES/APACHE-2.0.txt": {
+      "sha256": "b909d2afd48c242193a006439053228d28a8ab37002a36b2c1d0b20662c35861",
+      "bytes": 10118
+    },
+    "CellPerturb-Audit/THIRD-PARTY-LICENSES/CC-BY-4.0-NOTICE.txt": {
+      "sha256": "5eac45394154cff51706df190b442edaea177f9990ca041622b5fc3e8e9abe09",
+      "bytes": 1772
+    },
+    "CellPerturb-Audit/DATA_DICTIONARY.md": {
+      "sha256": "bdab11cdf975fe0d200afed62febbd463e905a3a0af4ce57f44ce14b4a1526de",
+      "bytes": 13286
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/__init__.py": {
+      "sha256": "b507cc5dec07a528a9a750767b2f8d286597e2fb5cf356da66f1ad30a710db1e",
+      "bytes": 2590
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/autoregressive.py": {
+      "sha256": "0b1423afe93b41a3c122a8c791a9ca2c9087ebf8e9c71674b2ba816282a311d4",
+      "bytes": 8981
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/calibrated.py": {
+      "sha256": "cf782f201139451a4c8a0f4e0145fbc2bf1f695f6197df08c41d4b8f88d59e0e",
+      "bytes": 11704
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/cli.py": {
+      "sha256": "259059f83a9431e9194a69a87e99da9a70612203dea30fbf58df5cbc5ec6d5ba",
+      "bytes": 13943
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/controls.py": {
+      "sha256": "1104d3dadba232ca90e13e917799ddabe2776d8a73c0e21325ace6a93987b69d",
+      "bytes": 6211
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/core.py": {
+      "sha256": "b29c794a68a152130a2492fe91cd3f2ef3894f1286933e0690667be004ed4ad4",
+      "bytes": 20022
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/replicate_de.py": {
+      "sha256": "a641e35746b8ec4dd97fbd3e8b9793759243b22e6d7e645782562eed874d75c3",
+      "bytes": 3698
+    },
+    "CellPerturb-Audit/src/cellperturb_audit/reporting.py": {
+      "sha256": "83ef97c7bb016ce942ac0ac345f9e4965f0d92c3b6b849d555ee60dbd669ff39",
+      "bytes": 4887
+    },
+    "CellPerturb-Audit/00_protocol/phase0_tracker.json": {
+      "sha256": "979ded1e9aae9d5a105ef176aa8f04e803f7e7cf2ef95dfa139e80b7aab4e6f7",
+      "bytes": 3323
+    },
+    "CellPerturb-Audit/00_protocol/PROTOCOL_LOCK_PROVENANCE_AND_TRANSITION_NOTE.md": {
+      "sha256": "04108a18067e3702cf861cf76e6f504e261d0c7397943999bc3f0ef1295cf2e8",
+      "bytes": 6498
+    },
+    "CellPerturb-Audit/00_protocol/PROTOCOL_V1_4_LOCK_MANIFEST.json": {
+      "sha256": "60f2a1a6639c9ecc1b0320ed2e917458ded24d70554d4d250be5c472e68126be",
+      "bytes": 3595
+    },
+    "CellPerturb-Audit/00_protocol/research_protocol_v1.0.md": {
+      "sha256": "933fa5f9be413fe4a17c5d7f4b13071fa99c6d705a108236c5e2e34952b5eb7e",
+      "bytes": 8059
+    },
+    "CellPerturb-Audit/00_protocol/research_protocol_v1.1.md": {
+      "sha256": "d2b63651c35d159052ebdacc74d15af043a54278f9e8ca5348b51ce2e53efa19",
+      "bytes": 11319
+    },
+    "CellPerturb-Audit/00_protocol/research_protocol_v1.2.md": {
+      "sha256": "efa4368b36f5d4d797bd34d9b3b8649ee3eac138b6362694e17d88170d0bf197",
+      "bytes": 12318
+    },
+    "CellPerturb-Audit/00_protocol/research_protocol_v1.3.md": {
+      "sha256": "0cce00e070253f48384eb6b9f449035041ad0402e5bc6c5017535ef71abb4a17",
+      "bytes": 9712
+    },
+    "CellPerturb-Audit/00_protocol/research_protocol_v1.4.md": {
+      "sha256": "8b65edf0c4700011d632a791a28ebdd464b1b721ef3ffcf00104f405e904629c",
+      "bytes": 9225
+    },
+    "CellPerturb-Audit/00_protocol/statistical_analysis_plan_v1.0.md": {
+      "sha256": "8552d6d5b6ee3daa10ee885c8ff1b532dd49cbe93c829b4dbfe38039807ffa17",
+      "bytes": 4521
+    },
+    "CellPerturb-Audit/00_protocol/statistical_analysis_plan_v1.1.md": {
+      "sha256": "dcbd22e76017e8317d4b4d6a471208efc9a8cd8580984f2a7f027385d288bdab",
+      "bytes": 9734
+    },
+    "CellPerturb-Audit/00_protocol/statistical_analysis_plan_v1.2.md": {
+      "sha256": "8308330c67d93f34a819a516e7b9cfcb378a9945fb683b08441d8826edba2689",
+      "bytes": 12028
+    },
+    "CellPerturb-Audit/00_protocol/statistical_analysis_plan_v1.3.md": {
+      "sha256": "1fa6c6b53ca2f1d25345bf7955bbc43081da94607543a4ac5f2fda50c3a807f0",
+      "bytes": 10505
+    },
+    "CellPerturb-Audit/00_protocol/statistical_analysis_plan_v1.4.md": {
+      "sha256": "475b0502deb191b2da7121b2a6bb1bb0ea794cebbe6cc12c8df762755a5db57f",
+      "bytes": 7351
+    },
+    "CellPerturb-Audit/01_environment/requirements_v1.6_pinned.txt": {
+      "sha256": "4ce93f2a58b78d04aaeedeb73c42e78b344bfebfdaa2904da14f6ad571cd206e",
+      "bytes": 410
+    },
+    "CellPerturb-Audit/01_environment/environment_cpu_v1.6.yml": {
+      "sha256": "bb07aa09d34a52952b07f926e7813f45a5a31af3361cbd561dd505a15ff5dcfe",
+      "bytes": 361
+    },
+    "CellPerturb-Audit/02_manifests/nb01_out/raw_docs/cellgemma_space/engine.py": {
+      "sha256": "3bc6cb059d7aacdde6b52d7f385fa4d92f5e94680f6fb1fcfd5f50b61589486a",
+      "bytes": 63184
+    },
+    "CellPerturb-Audit/04_splits/gse273677_locked_splits.tsv": {
+      "sha256": "3de83349fb58a2a909989ad2318a44857834ab6d1e2494fbececffea608b7fa4",
+      "bytes": 7720
+    },
+    "CellPerturb-Audit/04_splits/gse314342_v13_frozen_60_blind_targets.tsv": {
+      "sha256": "938efe5c009a8909006509b168a86028dc5311d75b20bd6c387e92056244b5e8",
+      "bytes": 8814
+    },
+    "CellPerturb-Audit/04_splits/stage_c1_dev_smoke_manifest_10.tsv": {
+      "sha256": "8c2bc079ab9835021eb7b4db402656d6a8c72eb9f9b4669e9a0c851b29604200",
+      "bytes": 5628
+    },
+    "CellPerturb-Audit/04_splits/stage_c_frozen_confirmatory_manifest_v13.json": {
+      "sha256": "f5e84b9b8e166a211b14bdb903bc6b88516de0e8f4ba024dc023b514f97a9177",
+      "bytes": 5077
+    },
+    "CellPerturb-Audit/04_splits/stage_c_s2_executable_job_manifest_1592.tsv": {
+      "sha256": "27abad1f7a70738997d64f0485056181fe040b7f46886a16e1b41f8aae2b09c0",
+      "bytes": 838404
+    },
+    "CellPerturb-Audit/04_splits/stage_c_s2_frozen_100_stress_curve_conditions.tsv": {
+      "sha256": "7cb511fa7da81f86da71088848b045c5bfe9c098d54fa5c7041778c44263f945",
+      "bytes": 7103
+    },
+    "CellPerturb-Audit/04_splits/stage_c_s2_manifest_summary.json": {
+      "sha256": "3c8df7840e2772db601b46d5377d678177d4c2f649d6e70b4895acfcad03ffaf",
+      "bytes": 632
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/DECODERS_MANIFEST_SHA256.json": {
+      "sha256": "9fb4818003e130a0d03a5242e068747f9e00f9c2f3b936f5bd96a512ea42ffd2",
+      "bytes": 4273
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/dong/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/dong/model.safetensors": {
+      "sha256": "40ea2ae7fd5a2598386fe935b124a4d0326098c98738c62978d5898bf5de81db",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/emeraldbay/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/emeraldbay/model.safetensors": {
+      "sha256": "a0b673936327e943931473394024264aff1897c113602ed591d37bd54bd058a3",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/hepg2/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/hepg2/model.safetensors": {
+      "sha256": "7ff107be9436426fe3ccd0c30aa08a8964ae292b5043cb00d63ac17e8426a7ae",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/jurkat/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/jurkat/model.safetensors": {
+      "sha256": "864dcab3d313cba95322fcf98a1f3f08b1e661ffdb894a7770edfc2ec74034ae",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/k562/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/k562/model.safetensors": {
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/l1000/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/l1000/model.safetensors": {
+      "sha256": "994b4c6140f1e324636dfee0023c3025ae4508652c7a858e4791df81cf0e8043",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/norman/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/norman/model.safetensors": {
+      "sha256": "62db24f80bdbce448273bd8d7bde81b95b4b26db0e37c8e40189379bb253146c",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/parse/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/parse/model.safetensors": {
+      "sha256": "21a9658494ba5dc48093015bfd5d9c074d3f593dc20f2e4d4559370f8a27b038",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/rpe1/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/rpe1/model.safetensors": {
+      "sha256": "6c04c412989662fe90b385107e3dc8e949a7f21e42d9c7f8be5abb7d51686061",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/sciplex/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/sciplex/model.safetensors": {
+      "sha256": "ee744bc76720881152a96589cf89534bb09563c1ce48a9dc6b66e046dbf50397",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/tahoe/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/tahoe/model.safetensors": {
+      "sha256": "69715e94f9bb6b8f730ead78c64cd1236086784f7f8572ce6aa0fa6e0f6754a0",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/tisch/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/tisch/model.safetensors": {
+      "sha256": "7a4424015b8121f428ba449e96d7f794dbc72f0499b848c67d25c76df7d4e3ae",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/vcc/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/all_13_official_decoders/vcc/model.safetensors": {
+      "sha256": "932aa16f3afadb9a5498d41fb8b4b87f398cfa9750488df62916e4657bfc4036",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/k562_official_decoder/config.json": {
+      "sha256": "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce",
+      "bytes": 68
+    },
+    "CellPerturb-Audit/05_references/k562_official_decoder/model.safetensors": {
+      "sha256": "1e1b1eb065444018a47fad38250bac63d53dce702c07e5893fd8bd10d2791b67",
+      "bytes": 12100
+    },
+    "CellPerturb-Audit/05_references/pie_native_r0_lineage.json": {
+      "sha256": "a0962184cb9304eb1143c8abd2047b3f502388bdfb452f6d8179d92a961b9d2c",
+      "bytes": 625
+    },
+    "CellPerturb-Audit/05_references/pilot_prompts_gse273677.json": {
+      "sha256": "e897b558521b1e2dc7093d339fe716fbc8347e720c8e88027b0c5866d05a1727",
+      "bytes": 1289886
+    },
+    "CellPerturb-Audit/07_src/baselines/statistical_baselines.py": {
+      "sha256": "cc6e4247a0a2b8438864a46821d880687368268b7fa10e838a3bea93a8bdf205",
+      "bytes": 4781
+    },
+    "CellPerturb-Audit/07_src/build_stage_c_s2_manifest_1592.py": {
+      "sha256": "1ceff4d4b2de0657d779d136d0b52fe57e4b3855a94aa82b7163c4f1ade35ea1",
+      "bytes": 16405
+    },
+    "CellPerturb-Audit/07_src/cellgemma/modal_cellgemma_bs10_bench.py": {
+      "sha256": "d0bf8817e44f8594c31515e0e4dd8d17a35d92c02cde918ab2afd61e3eabcb91",
+      "bytes": 8189
+    },
+    "CellPerturb-Audit/07_src/cellgemma/modal_cellgemma_pilot.py": {
+      "sha256": "2cdf6870fe5e40000a5a4a22f5038722c692d2ce057aeede00dabe5dd9b09904",
+      "bytes": 27884
+    },
+    "CellPerturb-Audit/07_src/cellgemma/modal_cellgemma_stage_b2_diag.py": {
+      "sha256": "d8894b8735ca9ba512d4943295b2211852812d0d9231a5cbcdcd3f77130e5890",
+      "bytes": 41344
+    },
+    "CellPerturb-Audit/07_src/cellgemma/modal_stage_c_runner.py": {
+      "sha256": "002f4ffbb41e76acbceaa23ee7788d68348f3195177bdd48ab76d8ac5ecfb1c8",
+      "bytes": 17354
+    },
+    "CellPerturb-Audit/07_src/cellgemma/modal_stage_c_vllm_runner.py": {
+      "sha256": "c69db144ce722941aea01788f26101f519e8d95ff5113f4990fcff74fd6f3fb4",
+      "bytes": 19828
+    },
+    "CellPerturb-Audit/07_src/comparators/modal_pie_state_pilot.py": {
+      "sha256": "bf41a1b6ae89adf75fd114b22a8a05f711ded4843528800a99efde856d8b8f5b",
+      "bytes": 38240
+    },
+    "CellPerturb-Audit/07_src/comparators/modal_stage_c_pie_state_runner.py": {
+      "sha256": "e015ed92992afe1966f3635549e5ca581008c7b0a2d18d0483f5374047a29d10",
+      "bytes": 25197
+    },
+    "CellPerturb-Audit/07_src/evaluation/canonical_parser.py": {
+      "sha256": "e9683742e80fbcf12f5061b0b06487b9fd793d644c0d6f0e2edc5e07eec89183",
+      "bytes": 7964
+    },
+    "CellPerturb-Audit/07_src/evaluation/compute_stage_c_budget_v12.py": {
+      "sha256": "f62b6a58eb9212506974c2c8d75641ef8987bc4e996fde02aaf232a04853551e",
+      "bytes": 11251
+    },
+    "CellPerturb-Audit/07_src/evaluation/compute_stage_c_budget_v13.py": {
+      "sha256": "35f3110d65ed20645d2dac52002828c07768bd655e8169371b4dfe8a9f549635",
+      "bytes": 14351
+    },
+    "CellPerturb-Audit/07_src/evaluation/evaluate_stage_b2.py": {
+      "sha256": "8ad01d337bd54502d8a1ac322356efa4d84ed4239613728adae170949eecfdc1",
+      "bytes": 73270
+    },
+    "CellPerturb-Audit/07_src/evaluation/evaluate_stage_b3.py": {
+      "sha256": "524545d65fccdfc8f1e91e42d6ff229f0683bd1d64698862dcb8973a8908fec7",
+      "bytes": 96157
+    },
+    "CellPerturb-Audit/07_src/evaluation/evaluate_stage_b_pilot.py": {
+      "sha256": "fb160fe4106f5ee1a56926bb445a0be580d825d460926aa092796f4037ca15e1",
+      "bytes": 57601
+    },
+    "CellPerturb-Audit/07_src/evaluation/evaluate_stage_c_confirmatory.py": {
+      "sha256": "f2507c1f32c9088b89f52a81201e9a3df70be979a9b816d6854b0af887c96283",
+      "bytes": 60420
+    },
+    "CellPerturb-Audit/07_src/evaluation/evaluate_stage_c_portable.py": {
+      "sha256": "9cc273b179878b72510565a8d2dafd85b0dba7af096d49b3c01aeb9fa5c876b8",
+      "bytes": 34904
+    },
+    "CellPerturb-Audit/07_src/evaluation/metrics.py": {
+      "sha256": "4df402c6f5414de23ce0cccdb256f4625a81b01c2bcafb2f473d286761d866e2",
+      "bytes": 6933
+    },
+    "CellPerturb-Audit/07_src/evaluation/run_stage_c0_amendments.py": {
+      "sha256": "b2d39117bdd7bd516d4f2e8649c29f908a0999751c211927eb1fa31bc6892bdb",
+      "bytes": 9610
+    },
+    "CellPerturb-Audit/07_src/evaluation/schema.py": {
+      "sha256": "d9e5420861ba5f756e6b174657caefa70bc7832d05dc30946c2927831a593431",
+      "bytes": 2905
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_c_stats.py": {
+      "sha256": "1da4752a8bdbee5d0e75658c242a826f3c739e656629aa044dbf6b2c8bebd83e",
+      "bytes": 20051
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb39_pub_figures_tables.py": {
+      "sha256": "e6b93e58834f56e2a8a7f702b0674626b5dcd2cf106ef7f9b9156931521bacb6",
+      "bytes": 34340
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb39_pub_figures_tables_v16.py": {
+      "sha256": "64182c21b4bdca5d9ae504344926375daae15440d8a871829dd0e3394d7779b9",
+      "bytes": 51109
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb41_final_publication_corrections.py": {
+      "sha256": "192b1e7aef963b87c962bc51c1bf015cea2439a86385c8b7a338984f1c23123e",
+      "bytes": 44123
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb42_c32_c33_audit.py": {
+      "sha256": "3f49c8e366dce8975df143d205a9d30c86f4d9a11e4076270a72c58364ecafc5",
+      "bytes": 19152
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb43_final_presubmission_checks.py": {
+      "sha256": "329e862aa2188fda6eda2ae7d1472a32ea4890ecb87362cbad6127ae3c6f9687",
+      "bytes": 8561
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb45_v19_second_depth_remediation.py": {
+      "sha256": "57cdf1296cd996a80f2d2a1abcc78f54df18c0af1e65b7a7fdf4b13456c637e2",
+      "bytes": 43530
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb47_gpu_greedy_and_geo_sensitivity.py": {
+      "sha256": "93523e29cf2c561d6f07eaee9d3223fed8af6d6573d8e92d7d05c106f4fa666b",
+      "bytes": 13475
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_nb48_all13_decoders_and_zscore_null.py": {
+      "sha256": "dabfc4e236cc4d53e4b4f728b411ec111bae95f2b8dd2eba179d2d56bec43ee7",
+      "bytes": 35811
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_part1_integrity_engine_stats.py": {
+      "sha256": "330c9d30a89e51abd10bcd02208693d5c0a7303d1f08f4f45abbaaa617344258",
+      "bytes": 59067
+    },
+    "CellPerturb-Audit/07_src/evaluation/stage_d_part2_robustness_comparators_atlas.py": {
+      "sha256": "62fdd03650246362be1e9be4a07b2f4e27facac610a864bf2adc018cab49e00d",
+      "bytes": 34556
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/gse314342_4donor_eligible_inventory.tsv": {
+      "sha256": "38fbbb8f7dc5d0fe28ee216b7d281b278112f9455cb6c995f85c595a3737ffc4",
+      "bytes": 3199
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/gse314342_donor_holdout_baselines.tsv": {
+      "sha256": "398b6b61e4d20cbf044c0ebd7bacad1786ab5f04ecf78decdfa4a52cd84ed7ad",
+      "bytes": 492
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/gse314342_locked_splits.tsv": {
+      "sha256": "d188e3b0697faacb9f8b7fbe0081aaa2633049bb7666520d80690dbfeee05de3",
+      "bytes": 2794
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/gse314342_reference_lineage.json": {
+      "sha256": "38154cfb4fc896ef8653f482a5a4d5fd7d73d814bfc96fd14a4c97875b0904c6",
+      "bytes": 3408
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/gse314342_streamed_lanes_qc.tsv": {
+      "sha256": "c4514f72702ec425ff612ce34cc7bbd1efb2c63ae90bb34457495d99e6e431db",
+      "bytes": 5196
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342/nb05c_gse314342_report.json": {
+      "sha256": "3f2cf34f5979826b526e75cccc6b7dcb6c476d0a9e75d31e53e3ea5c26b8a5ee",
+      "bytes": 2873
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/gse314342_32lane_qc.tsv": {
+      "sha256": "cc6f8a6161383ced2976ef37578616d1dc191f12daeed163bf29ebdc0254870e",
+      "bytes": 5457
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/gse314342_v12_dev_val_ONLY_qc.tsv": {
+      "sha256": "ddb991b6bf611a12fc7b017fc42e19c8a64eb0691c48f3fed061dd3448db21a5",
+      "bytes": 31032
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/gse314342_v12_lodo_4donor_val_baselines.tsv": {
+      "sha256": "5b9f4a45efa71277dd18d8dab6ea62adcc357eb09d6390809256699059d987a4",
+      "bytes": 970
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/gse314342_v12_outcome_blind_splits.tsv": {
+      "sha256": "96a71b2dbaf8c5eb1fbc570c14812ddb587e9ebb79d0c2d028c23b216e10fbaa",
+      "bytes": 136232
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/gse314342_v12_reference_lineage.json": {
+      "sha256": "5fa7087744c29c157f75362df7a7da68073d1beb7940a0f04ac8ecb5ccecac76",
+      "bytes": 59922
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse314342_v12/nb05e_gse314342_v12_report.json": {
+      "sha256": "b071bfcecfe798512d412dacee02ef786a58366148b078a8763c47056009857e",
+      "bytes": 4226
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/gse327644_condition_baselines.tsv": {
+      "sha256": "911b8c50fae519d3dd1d8bf5ab60108fe9317fb6e7f538df6849b409a8e00bee",
+      "bytes": 944
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/gse327644_conditions_inventory.tsv": {
+      "sha256": "de6a0fbe0565fdcd7ceff269a9e7a1fe058901bd9f7edf04265ed31068540e4a",
+      "bytes": 132880
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/gse327644_lanes_qc.tsv": {
+      "sha256": "258a13af0b972a323649db96f40c9f711f1c7e10e4e39bb986c7df6050c64a9e",
+      "bytes": 1515
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/gse327644_locked_splits.tsv": {
+      "sha256": "c447a73ef4514db02245b1aeeb767460af559037d7b253b4c9bb0e486d9a7378",
+      "bytes": 19779
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/gse327644_reference_lineage.json": {
+      "sha256": "7c7bacb2ac43627b235b966e398822a1e1d26aadae7f64557e043bab37361fb0",
+      "bytes": 19889
+    },
+    "CellPerturb-Audit/09_analysis/cohort_gse327644/nb05d_gse327644_report.json": {
+      "sha256": "7388a293afe37ecaa1f2fc187ed063f19d77421e37078a55f201d5a11a051e0a",
+      "bytes": 738
+    },
+    "CellPerturb-Audit/09_analysis/nb07b_corrections/gse273677_multimetric_control_convergence.tsv": {
+      "sha256": "31c4a7166cb2739e0fa9bd806e17aa126200bd16a999ce4cca0eb292a520a6bd",
+      "bytes": 913
+    },
+    "CellPerturb-Audit/09_analysis/nb07b_corrections/gse273677_partition_reconciliation.tsv": {
+      "sha256": "fc06054fe23a9016147f07552d263043de45164fcac3411fc40a7a3435ba7389",
+      "bytes": 12045
+    },
+    "CellPerturb-Audit/09_analysis/nb07b_corrections/gse273677_reference_lineage.json": {
+      "sha256": "b0f7717fbe3db7c9bd3df61103d6b95ef6b23c25ed2cb3a24eb72bd70a1eacd8",
+      "bytes": 6680
+    },
+    "CellPerturb-Audit/09_analysis/nb07b_corrections/nb07b_corrections_report.json": {
+      "sha256": "790101b07270c276681747caca54d393f4c3b969124ee43ec03bffc08a73d531",
+      "bytes": 4599
+    },
+    "CellPerturb-Audit/09_analysis/nb07c_dual_scale/msigdb_hallmark_versioned.json": {
+      "sha256": "5186e79253da0d21e1056e38c62f34147578b08a41e55532783ea479f3b8fad1",
+      "bytes": 111524
+    },
+    "CellPerturb-Audit/09_analysis/nb07c_dual_scale/nb07c_dual_scale_summary.json": {
+      "sha256": "cd965a5512a0ad3e53559aafda3a67c72c29a28546593e94e3d4efaf3ca07b26",
+      "bytes": 508
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/control_convergence_analysis.tsv": {
+      "sha256": "be5a89824f97ab47660517eebb23926b1dc92875d8831e9adb0a6c35b6b29445",
+      "bytes": 433
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/gse273677_conditions_inventory.tsv": {
+      "sha256": "6733753c7ed9921d3bec5015ef92d15f776a9c23cc46537b3703cc8d64c7d216",
+      "bytes": 17001
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/gse273677_locked_splits.tsv": {
+      "sha256": "3de83349fb58a2a909989ad2318a44857834ab6d1e2494fbececffea608b7fa4",
+      "bytes": 7720
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/gse273677_sample_qc.tsv": {
+      "sha256": "b281e0a35c73bf1f36701e3b173dc60da2d1cb51b2a50a2e2fd132619e1c1445",
+      "bytes": 920
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/pilot_baseline_condition_metrics.tsv": {
+      "sha256": "444a3621c5e9f8edc8276273ceaf95aa3526362529d68b51a943593bd7474182",
+      "bytes": 66251
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/pilot_baseline_summary.tsv": {
+      "sha256": "67180d408b62b7ccd8ce177b32e26b52ea210b7cb3bf780343c613104d7c80b9",
+      "bytes": 2165
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/pilot_gse273677_report.json": {
+      "sha256": "2533411c840d2426141affd094322f1e7e6857aae4fd6c1fb76e29933005bfef",
+      "bytes": 3083
+    },
+    "CellPerturb-Audit/09_analysis/pilot_gse273677/pilot_prompts_gse273677.json": {
+      "sha256": "e897b558521b1e2dc7093d339fe716fbc8347e720c8e88027b0c5866d05a1727",
+      "bytes": 1289886
+    },
+    "CellPerturb-Audit/09_analysis/pilot_power_grade_a/gse285092_grade_a_baseline_eval.tsv": {
+      "sha256": "551f4a12eb9dd887efd8d3937fd408bed4bd81c4bd8605123d6eef914ff204ad",
+      "bytes": 1874
+    },
+    "CellPerturb-Audit/09_analysis/pilot_power_grade_a/gse285092_grade_a_inventory.tsv": {
+      "sha256": "cc9c94fdab39e0b86d5fd9251a625ab831ed92bf3f93dd0d82cfffeaa6134ab5",
+      "bytes": 1816
+    },
+    "CellPerturb-Audit/09_analysis/pilot_power_grade_a/phase0_diagnostic_summary.png": {
+      "sha256": "6774f3457379caa813d4ef93cbcc3c9dbe94c634a476fc3d778f9090c0dae12d",
+      "bytes": 302111
+    },
+    "CellPerturb-Audit/09_analysis/pilot_power_grade_a/section32_power_precision_table.tsv": {
+      "sha256": "926670e32dbd2deab2059a86878614156d79ab2f99b45d6d4fee5ab4dc901a83",
+      "bytes": 1925
+    },
+    "CellPerturb-Audit/09_analysis/stage_b2_eval/before_vs_after_v11_vs_v12.tsv": {
+      "sha256": "e1d5e2d0f8e2cc3decba0ee447c3cb1cde2825c3a59361bbf1d25b528d642012",
+      "bytes": 1037
+    },
+    "CellPerturb-Audit/09_analysis/stage_b2_eval/endpoint_specific_power_table_v12.tsv": {
+      "sha256": "17380f836b374f8b93a83b14e9fda697ba2386b7ae668d41137ef4a7efa612c8",
+      "bytes": 29678
+    },
+    "CellPerturb-Audit/09_analysis/stage_b2_eval/phase0_v1_2_diagnostic_summary.png": {
+      "sha256": "bc7e073b0ba0a61e90ab02c7e77cf737915cbd1e092994c3f7677a19f60dc072",
+      "bytes": 521701
+    },
+    "CellPerturb-Audit/09_analysis/stage_b2_eval/stage_b2_repaired_evaluation.json": {
+      "sha256": "b3fe4929cb43d91304d6049c9ebff1045e369d6d127aa1055cad3cfcb77703d6",
+      "bytes": 264183
+    },
+    "CellPerturb-Audit/09_analysis/stage_b2_eval/stage_c_revised_budget_v12.json": {
+      "sha256": "2930ac707e7cdff281118010acf47b6a2122256b1ee225a989b25356cae77dfe",
+      "bytes": 5293
+    },
+    "CellPerturb-Audit/09_analysis/stage_b3_eval/before_vs_after_v12_vs_v13.tsv": {
+      "sha256": "78167b41610b9af6b2817e31798438e0f8aef9e5671789040ab3d6d0a9f0342b",
+      "bytes": 1031
+    },
+    "CellPerturb-Audit/09_analysis/stage_b3_eval/stage_b3_final_evaluation.json": {
+      "sha256": "ed55150c069a8b7af211ae64d9e2cd467be9748b525fd5feb14a648904a5bf0f",
+      "bytes": 178142
+    },
+    "CellPerturb-Audit/09_analysis/stage_b3_eval/stage_b3_v1_3_readiness_summary.png": {
+      "sha256": "91b54773ea578db0da6ef32c181cc3133be47805daa3229381bd7fd3ccf618c5",
+      "bytes": 531846
+    },
+    "CellPerturb-Audit/09_analysis/stage_b3_eval/stage_c_job_manifest_and_budget_v13.json": {
+      "sha256": "b21bf28a6077bfe30b42929d1c629219f52b9a2e21bc6d94df5778b97230e1d1",
+      "bytes": 12365
+    },
+    "CellPerturb-Audit/09_analysis/stage_b3_eval/validation_hyperparam_search_v13.tsv": {
+      "sha256": "eeef7924576da127f36e141e77a1e245521b009381cf6e92f732c1416cefbd96",
+      "bytes": 761
+    },
+    "CellPerturb-Audit/09_analysis/stage_b_eval/corrected_paired_power_table.tsv": {
+      "sha256": "5cfcd015405cb5c1e04fe6ea36b79e6622dedeb279e2fafe17703dcef6779645",
+      "bytes": 7920
+    },
+    "CellPerturb-Audit/09_analysis/stage_b_eval/phase0_v1_1_diagnostic_summary.png": {
+      "sha256": "803821c561ac6d030cbbac1a0aa3001738044e175b122117b4dedd0306803cdd",
+      "bytes": 783883
+    },
+    "CellPerturb-Audit/09_analysis/stage_b_eval/stage_b_multi_model_evaluation.json": {
+      "sha256": "24d133c0a752a5781358c0c5dfb7c20a914d5f759b7a05586a42f0c87aa42c7a",
+      "bytes": 187247
+    },
+    "CellPerturb-Audit/09_analysis/stage_c0_amendments/stage_c0_pilot_amendments.json": {
+      "sha256": "375e7c54eef35c10baa74378933b85c7ab8c145504f7ce1f1108fad539d3f57c",
+      "bytes": 6293
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_confirmatory_results/stage_c_confirmatory_results_v1_4.json": {
+      "sha256": "0a8b73c07623bf55f88d174dd28ea95327006da0657265f0cb4a826e85045682",
+      "bytes": 266434
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_confirmatory_results/stage_c_confirmatory_summary_v1_4.png": {
+      "sha256": "509d536b966341fdcd4115c36c078d013c96c603c955841d717d3141f90b7295",
+      "bytes": 561510
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/gse273677_ntc_controls_var.tsv": {
+      "sha256": "ad920a2f7a404f6e88bafcb6bd0a6f6c08179e4efed714cd64201da809ef3800",
+      "bytes": 893333
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/gse314342_ntc_controls_var.tsv": {
+      "sha256": "36a31ec18808f62347125a2357d2ef1e76da2b5a0bb4a4799b1781a9a879c574",
+      "bytes": 406218
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/gse327644_ntc_controls_var.tsv": {
+      "sha256": "6534680f9262060ee812063b5b40e8138435631a2e4a7cf374d106702c9991a1",
+      "bytes": 406196
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/stage_c_gse273677_assembly_lineage.json": {
+      "sha256": "f44a73f5b4ced50251fefd3dc1c6700b4c402596585d0d8226b2203d9365f85f",
+      "bytes": 5114
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/stage_c_gse314342_assembly_lineage.json": {
+      "sha256": "4831a2a12c6a5b966815ad8df02de923b80e84e54e00a7766badeec11b082dd2",
+      "bytes": 4242
+    },
+    "CellPerturb-Audit/09_analysis/stage_c_inputs/stage_c_gse327644_assembly_lineage.json": {
+      "sha256": "94c33908210828e098cbe8cb5f7d0c22ddfd1930bd5144d551a74580be2e42d8",
+      "bytes": 10529
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb30_integrity_audit.json": {
+      "sha256": "fa2cbcd30c2c345f0d7afb638f8fc33ce5b2b4f4a6934ec4163f9c0bc0457f9a",
+      "bytes": 3691
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb31_kaggle_linux_out/nb31_reproduced_summary.png": {
+      "sha256": "48f9da2fd64cd967c42beee6b17df80af97eb69e6dc87e70e1e45c15090db135",
+      "bytes": 561510
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb31_kaggle_linux_out/nb31_reproduction_diff_vs_v14.json": {
+      "sha256": "c322c8fb3ab933d4f750ac64d21f46216c151c6cd0e5132a605a8b691490f913",
+      "bytes": 3759
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb32_engine_confounding_audit.json": {
+      "sha256": "ce4ee10ac9e97f6389085d4f830f267b3c7c68297825bda0d830f91024363b2d",
+      "bytes": 28070
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb32_engine_stratified_table.tsv": {
+      "sha256": "07ea070ba31ac194d82d0a828901b90f6ff5153cfb6776f2b7e526b19c131245",
+      "bytes": 3009
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb33_statistical_multiplicity_audit.json": {
+      "sha256": "f0476cf9a51dbc981c1515b03354690bf7b268dc1a37b9d85a230ed69c10a80b",
+      "bytes": 28727
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb34_direct_target_exclusion.json": {
+      "sha256": "0bfeedf7906e6f2e33f00cffe9e54ac8c068c95948d6e44b1a1b71470aed702c",
+      "bytes": 16407
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb35_disaggregated_stress_curve.tsv": {
+      "sha256": "6895976fa5443ebaf1338118382d1b34d9087639be7160dc0dbce26ca7811d6a",
+      "bytes": 1867
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb35_reference_robustness.json": {
+      "sha256": "df7687e93bc979a188ebfab8811b490e6cd3d7c334b0dc01cb02baf25133cbd4",
+      "bytes": 12811
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb36_pie_state_deep_audit.json": {
+      "sha256": "6cd2e19ecacabae9139aeff4851eee880b5973e88fcd9d5ea7a2cb9893d47580",
+      "bytes": 17556
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb36_state_supported_per_gene_table.tsv": {
+      "sha256": "4a2ce3f64aeb02639e28e279bb44329bee45169b910945a39dd9679bebbc2345",
+      "bytes": 5643
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb37_failure_mode_atlas_1592.tsv": {
+      "sha256": "ea74f2388dc6d63880e6bd1f2ba944ab256fa47eb6048c72da7ab0ef433f27a5",
+      "bytes": 2456
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb37_pathways_and_failure_atlas.json": {
+      "sha256": "5e42665c9ac4919f2b4be1376df1310b4437dc9b877a4465058025ec294ac766",
+      "bytes": 18538
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_audit/nb38a2_out/nb38a2_default_gpu_probe.json": {
+      "sha256": "8ab87ad8bdee96c1875acfadda45767448efaa461ae4d7415bd781a6288c74bf",
+      "bytes": 687
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/CHANGE_LOG_v1_5_to_v1_6.md": {
+      "sha256": "e3172c6eb93c7e9151b23d783eabadee21f7c621cda41bb3dfcf7187cbdc5e04",
+      "bytes": 3424
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig1_Primary_Layer2_SP50_and_TargetExclusion.pdf": {
+      "sha256": "e41878a06df9cee18af414046b503e6f1593e0efe2c4098e74bf260c41c57a78",
+      "bytes": 45519
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig1_Primary_Layer2_SP50_and_TargetExclusion.png": {
+      "sha256": "ba2408ec59619b4499eab6e0605b9f04dded323e3738269e5390f6288a6f77ac",
+      "bytes": 469931
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig2_Engine_Confounding_and_Failure_Atlas.pdf": {
+      "sha256": "899bf3b892d7a0d2b893e5b57c22320f0e79ceedada0e54fab8931440b305da4",
+      "bytes": 41292
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig2_Engine_Confounding_and_Failure_Atlas.png": {
+      "sha256": "75c52928815031fad21cea82536c233ba28c47f0a902a4e40c70cab05c29a78c",
+      "bytes": 338625
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig3_Reference_Dependence_and_Robustness.pdf": {
+      "sha256": "4c50bcadac88f307155d072fe42c6d42bfa097d333ea07ccfcd8ae4b12ac935f",
+      "bytes": 42220
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig3_Reference_Dependence_and_Robustness.png": {
+      "sha256": "2e1d0808c7a71d0d3d2b7ee4dfd60dacf354803c6785b0b439e0dea3cd07e16b",
+      "bytes": 600130
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig4_PIE_NativeScale_and_STATE_Audit.pdf": {
+      "sha256": "543f1fbc0c75ca2d5cb51c9a87cd0e6ee994b123b2e98ceddef104bb4f36366d",
+      "bytes": 41955
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig4_PIE_NativeScale_and_STATE_Audit.png": {
+      "sha256": "02c181f3bb63731c15693062e8191259a8a0318fb2798fefd43f9cdad615e36c",
+      "bytes": 427704
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig5_Biological_Pathways_and_H4_Stratification.pdf": {
+      "sha256": "08198bb196383a271b2ebc752cdd922afed1ac2f99029e02dc6a16ae4ecdd20d",
+      "bytes": 41581
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/figures/Fig5_Biological_Pathways_and_H4_Stratification.png": {
+      "sha256": "8ca67e22ed50acd653ad5cf51f5cba08f5d253cfe1627de240577421801716f0",
+      "bytes": 356864
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/nb39_publication_assets_manifest.json": {
+      "sha256": "ad063ba8ecf00dd9274cbcf6fc9e256842970b4158539a8901ae8981b50641c8",
+      "bytes": 2043
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig1A_primary_SP50_and_CIs.tsv": {
+      "sha256": "31afa9e7d19bc673251e9261dffb1edc024e272cc12d89f64f88744d4cdf3149",
+      "bytes": 754
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig1B_target_exclusion_sensitivity.tsv": {
+      "sha256": "b64ff2ae088150f9eae19d3f7ae6424b9b24a47e27dd608e9f933c6c51ce8ca1",
+      "bytes": 327
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig1C_4donor_lodo_replication.tsv": {
+      "sha256": "79102252e771c0b48974b4f70036e56569c16cbb218e4d8b1c5b106ea9d23d6b",
+      "bytes": 157
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig2A_within_stratum_observational_engine.tsv": {
+      "sha256": "532b1d54918c22866117e785c5854da2b5eba28ce927c24b46f81b8c2cb118e9",
+      "bytes": 2108
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig2B_failure_mode_atlas.tsv": {
+      "sha256": "fdfc84763bd720e6115b27173c48a98f382a4b4fd57ab2c9d09c38344b112336",
+      "bytes": 888
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig2C_matched_dev_parity_n10.tsv": {
+      "sha256": "51ecba914325b28f9691eccf28b3693b18c203d635ff9ab036ecd05986c1878d",
+      "bytes": 2010
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig3A_disaggregated_gpu_stress_curves.tsv": {
+      "sha256": "6895976fa5443ebaf1338118382d1b34d9087639be7160dc0dbce26ca7811d6a",
+      "bytes": 1867
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig3B_nested_cpu_reference_curves.tsv": {
+      "sha256": "f14aa11a8c5813b58f3873604690070f843e9873ed063e87fde14cbe2752f666",
+      "bytes": 3050
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig3C_contradiction_and_floor_sensitivity.tsv": {
+      "sha256": "d59bc40315c79b2a3786430a98f353877e17d2fd575067320a003ce37e88155e",
+      "bytes": 1209
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig4A_pie_de_auprc_fold_enrichment.tsv": {
+      "sha256": "1e8934140478c40a12f89d1894794eab4f920809d7a54bdea5c509935544d768",
+      "bytes": 819
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig4B_pie_expression_decile_audit.tsv": {
+      "sha256": "d1cbf8f76ad57b799a99cc37227144c5ff4d165cf1ebab457ce01545dc52c9f2",
+      "bytes": 1835
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig4C_state_closed_vocab_audit.tsv": {
+      "sha256": "ac0a4437ba40b1274ea0d6de4677ab320bc38e9fe3b698c10dfe58593b097a4c",
+      "bytes": 257
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig5A_cluster_aware_hallmark_pathways.tsv": {
+      "sha256": "d82c8208a00fb711d8cc9f47f89acdf87bb0973e575a56a2f8b92b21f5c19644",
+      "bytes": 2291
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig5B_dev_calibrated_vs_shuffled_control.tsv": {
+      "sha256": "f8cd4877b4b80e44e17e041040c01917aec5a96c67ce18b65a43e4f9fad3d00b",
+      "bytes": 198
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/source_data/Fig5C_operational_target_strata.tsv": {
+      "sha256": "095da03a7d12df3fe8a35112fe3d9f87d82d53ed8098a6e751c24d67e6c1ebb4",
+      "bytes": 799
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S10_FailureMode_Atlas_1592.tsv": {
+      "sha256": "4641bd7387b3d70e0d8baf5162c7aae4e0ffba587dd64716ade5d8474dfd5cda",
+      "bytes": 3192
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S11_ClusterAware_Hallmark_Pathways_Exploratory.tsv": {
+      "sha256": "d82c8208a00fb711d8cc9f47f89acdf87bb0973e575a56a2f8b92b21f5c19644",
+      "bytes": 2291
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S11b_Top10_Individual_Hallmark_Pathways_ClusterAware.tsv": {
+      "sha256": "2285345c8ec7efac4ae32c543ebe2c58228cbbd30378d16955a6a16e58ac28f8",
+      "bytes": 25901
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S11c_PIE_Macrophage_Hallmark_LOTO_and_Spearman_Audit.tsv": {
+      "sha256": "eed078d18afbe375f8de3d25279ec4c35bfbc2cde95c29e4da0a820edeca7af2",
+      "bytes": 5006
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S12_SecondDepth_Ridge_Decoders_and_STATE_Audit.tsv": {
+      "sha256": "7d72a3139da3fd89dafce18ead563c6e44026ad1e934b4969ac8c11bfdde36bd",
+      "bytes": 14658
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S13_Kaggle_GPU_Greedy_Decoding_and_GEO_Audit.tsv": {
+      "sha256": "0fd658a1db7408d5253cb307925899109ad74c075ec242ba79ba80e104268b04",
+      "bytes": 3928
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S1_Primary_Layer2_SP50_and_ClusterStats.tsv": {
+      "sha256": "358009649d80be83b42e43e1e96f7a6d76870659afc02df5e83105734ab86bf5",
+      "bytes": 2531
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S2_InferenceEngine_Stratification_1592.tsv": {
+      "sha256": "4f81e54a3a1ce72977b60373e4c0f90943df8d6c42472650391a436cd3aaeb02",
+      "bytes": 4049
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S3_WithinStratum_Observational_EngineComparison.tsv": {
+      "sha256": "532b1d54918c22866117e785c5854da2b5eba28ce927c24b46f81b8c2cb118e9",
+      "bytes": 2108
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S4_C1SMOKE_Matched_Dev_Parity_n10.tsv": {
+      "sha256": "51ecba914325b28f9691eccf28b3693b18c203d635ff9ab036ecd05986c1878d",
+      "bytes": 2010
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S5_DirectTarget_Exclusion_and_Separated_OnTarget.tsv": {
+      "sha256": "dee6f2ef2d3d8197c074d12354f249692bc4a82e5b6581127b05905165216e33",
+      "bytes": 3046
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S6_Disaggregated_StressCurve_R0_R5.tsv": {
+      "sha256": "6b67b16ee4e96f0d1d6aab152e4786ac452cbed70b94d155f575fe71c3156d2a",
+      "bytes": 2697
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S7_Clipping_550Floor_Conflict_Sensitivity.tsv": {
+      "sha256": "d59bc40315c79b2a3786430a98f353877e17d2fd575067320a003ce37e88155e",
+      "bytes": 1209
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S8_PIE_ExpressionDecile_and_OperationalStrata.tsv": {
+      "sha256": "b9ae201dffeb39dc24fb656ac6814a32adb16bd4237f9c087ca81dcfe03a36f7",
+      "bytes": 5341
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_publication/tables/Table_S9_STATE_Supported_PerGene_Audit.tsv": {
+      "sha256": "becde4f8e641f417387e00e9845f58fb90af5effdc5772934f20167122fa7feb",
+      "bytes": 7362
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB40_CLEAN_PUBLIC_BUNDLE_REPRO_RECEIPT.json": {
+      "sha256": "5b5a64680f191868cd6f19050ca70d0235ddfc2d741e84a1f6d0a3ef0f8117e0",
+      "bytes": 1345
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb40_v16_companion_npz_checksums.json": {
+      "sha256": "e0adf11e696dc394275392ff781747fd8b6ba77315b021e3d232e6935bc2b102",
+      "bytes": 1337
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a10_exact_pvalues_audit.json": {
+      "sha256": "8a8675b33a75b934268fff9900aadd71398965de55e4b74279a0f46c7ef7a307",
+      "bytes": 1657
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a1_within_stratum_engine_comparison.json": {
+      "sha256": "ac0c298826f6ed0aeb2f6bbb46ed4aad102aa6aca2a9f9ffe94a94390aa43a47",
+      "bytes": 5660
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a3_cluster_aware_pathway_inference.json": {
+      "sha256": "84a0cb4d126fbe3fc025439648b3f009b1dd7d8b2a31bba27cdf3a73ed88fa92",
+      "bytes": 90382
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a3_cluster_aware_pathway_summary.tsv": {
+      "sha256": "d82c8208a00fb711d8cc9f47f89acdf87bb0973e575a56a2f8b92b21f5c19644",
+      "bytes": 2291
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a5_ontarget_separated_total_vs_residual.json": {
+      "sha256": "26fe9a966c7547a0ac0f48039941f4d3109b9aa27dd36eeabfa961d1ba138876",
+      "bytes": 7891
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a6_operational_target_stratification.json": {
+      "sha256": "1f1e6ea9036495f25df6d510e09d91abb63b5efc952950947e909ca7dc43a0db",
+      "bytes": 3216
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb41_a7_ridge_baseline_specification.json": {
+      "sha256": "9909ceca21298433cc7ab6ff9c20283ace243e507daa5a65bc9c2fcfd95a5eef",
+      "bytes": 3236
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb42_c32_ontarget_directional_agreement.json": {
+      "sha256": "73a58fab214baca5aa2f13033e1fa1d6119f27b218552557baf7fceacde06852",
+      "bytes": 49024
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb42_c32_ontarget_directional_agreement.tsv": {
+      "sha256": "9fa049a055b2ed2a8b8345c65b9366cfbf87c1d25366317a97cebbeb9e0357bb",
+      "bytes": 10240
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb42_c33_wilcoxon_method_audit.json": {
+      "sha256": "bce2931c1ecb4c2587bb62e9d703cf6259a297040379bc2aa12dfbf05ae5cb03",
+      "bytes": 6973
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb43_v18_final_presubmission_verification.json": {
+      "sha256": "4d3a8e1b7a8dd6832ac8ca08ed4d8b55a98fd0cd2c772458196bd85c4878acbd",
+      "bytes": 3992
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB44_V18_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "255599fe887ffebc95704d49b334732423febdb2770118eb8a796e1ed1c41a1c",
+      "bytes": 2808
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb45_v19_second_depth_remediation.json": {
+      "sha256": "66fc5336cb5efabbc536d4e6bd7c6ca2243b387681a3714a965c5c45d7752a90",
+      "bytes": 46774
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB46_V19_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "d1fe03782fb084495cd1ef96ca0fb9fa730915ded310569ac8b470c25efa4e44",
+      "bytes": 2361
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB47_V201_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "0b35d6eb0679fe047640bc30c0b8be9b1f0f230adf5d7b453c58a178aa13ae0d",
+      "bytes": 2590
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB47_V202_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "3ab1f19443f89238caccb9470fd21e74c2735e6cc30c48b0ff62e6c669b90013",
+      "bytes": 2590
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB47_V20_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "c66e09022ebe892a3e1323e3a1565645d2fe7192104b0810a34ac4e6bc44ab78",
+      "bytes": 2428
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb47_v20_kaggle_gpu_greedy_and_geo_verification.json": {
+      "sha256": "868714cf1d6994bfd374d02e4a95a3e1e3d4e99c4dbb2b68debb32b5ec466454",
+      "bytes": 32217
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB48_V211_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "ee55fcda8b7f55ee91a956f1dad3bf4a4e986eb8579e7fa1d79d357999a5e00d",
+      "bytes": 2747
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/NB48_V21_CLEAN_ARCHIVE_REPRO_RECEIPT.json": {
+      "sha256": "279e3c2493c6a28f12e55b8df34a826e7ff90a004267c7dbb9173c84eb61a4e6",
+      "bytes": 2737
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/nb48_v21_offline_13decoders_zscorenull_and_pwci.json": {
+      "sha256": "f9908d605e4d765e3985ed77b6fb201b6182bbb4a5ed87d4e20c3bb47c86a965",
+      "bytes": 30801
+    },
+    "CellPerturb-Audit/09_analysis/stage_d_v1_6_corrections/v21_linux_cpu_4175_reproduction_receipt.json": {
+      "sha256": "b7c3f8a7e5ef63c1f8df9e03c76c5f0436747cd99dbbdd4946a4a2656c334bea",
+      "bytes": 3759
+    },
+    "CellPerturb-Audit/12_tests/test_cellperturb_audit_package.py": {
+      "sha256": "1c8070ed18c7acd67b13202e25452129375297c6abeb53e94d33cf5c1e4929ae",
+      "bytes": 8150
+    },
+    "CellPerturb-Audit/12_tests/test_leakage_injection.py": {
+      "sha256": "fb5ac96892ba1fd0b0827c55eb6a20a2ef38bf37c287bbb6766f1069c4bb4c5c",
+      "bytes": 5986
+    },
+    "CellPerturb-Audit/12_tests/test_metrics_and_baselines.py": {
+      "sha256": "521b5cf09cd1505783014a027b6e71bd60da1fef1f7078c84ff19d42848317ed",
+      "bytes": 1995
+    },
+    "CellPerturb-Audit/12_tests/test_prediction_schema.py": {
+      "sha256": "5a244adf8387fb73e5815f4ad730f9d04e379c909a9cc84aa710115890c2e2c5",
+      "bytes": 1849
+    },
+    "CellPerturb-Audit/12_tests/test_reference_leakage.py": {
+      "sha256": "49b4cca131d4c83e3e7be199e03c407d95a7e08f2e28a7bdd971c0807ae6e59e",
+      "bytes": 1617
+    },
+    "CellPerturb-Audit/12_tests/test_split_leakage.py": {
+      "sha256": "259bf23deb1d0f6906939efa7838b01c35ad168e4646f4765e55f9061d21bbf4",
+      "bytes": 2292
+    },
+    "CellPerturb-Audit/12_tests/test_stage_b2_production_and_real_data.py": {
+      "sha256": "a5487c44dbf80f05755e2cfbf37ef8e0aec300513a9ce8935a9ba4802ff6d08a",
+      "bytes": 8783
+    },
+    "CellPerturb-Audit/12_tests/test_stage_b3_fidelity_and_stats.py": {
+      "sha256": "a06f81207248c5a16d01bbcaa5ae690e43ca0c3789172bbb2e01cc712bc02b54",
+      "bytes": 14754
+    },
+    "CellPerturb-Audit/12_tests/test_stage_c0_amendments.py": {
+      "sha256": "8d1f46077a45d653b53cc343ec93e23252987a994c6eaf11dd9694c1ca43574b",
+      "bytes": 5631
+    },
+    "CellPerturb-Audit/12_tests/test_stage_d_publication_audits.py": {
+      "sha256": "7e69797086c2a2e79275ac5836d171ad3fc3f5b761fc4d8fb01e86e2d880f702",
+      "bytes": 7088
+    },
+    "CellPerturb-Audit/12_tests/test_stage_d_v1_6_publication_release.py": {
+      "sha256": "9693e4c1fddcc6e69555ea5ce3fe18580d2106dbddfcb72060b5d5970d9db4a0",
+      "bytes": 8689
+    },
+    "CellPerturb-Audit/12_tests/test_stage_d_v1_9_remediation.py": {
+      "sha256": "90cd9ac0dac4ec8b265afb6808ab33da18787d3e4d368fd4e86a31b5f9e96eaf",
+      "bytes": 13945
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A2_framework_validation/run_a2_framework_validation.py": {
+      "sha256": "761ca8facd93c31788e42b9803f389d2015ab6e97486aef335a2e8f8de06b5dc",
+      "bytes": 23399
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A2_framework_validation/stage_a2_framework_validation_results.json": {
+      "sha256": "160f0682bd7f84bcba9c54c4f12aa7ae21e3c4ee96ba2f72eecb1e18b5d8a067",
+      "bytes": 26706
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A2_framework_validation/Table_S14_A2_Framework_Validation_Controls.tsv": {
+      "sha256": "2d545167b37cb0abd03d3000cac450ec46ede0d314462065391ac6557ea3bb8b",
+      "bytes": 7824
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A2_framework_validation/test_a2_framework_controls.py": {
+      "sha256": "113652b4cfc9c95f21557fe84e2795079b072eb9b20a5c9af378261ca607f078",
+      "bytes": 3757
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/run_a3_cpu_robustness.py": {
+      "sha256": "bc6deef3cf2d213b63336b8ced10b6c0a9408d1b48f22faf6805578175bc0179",
+      "bytes": 25676
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/run_a3_pie_replicate_de_dissection.py": {
+      "sha256": "a86b040bc6b8d84e816af30abf9374ea9dd1102e2569ff3d951feb5e87669067",
+      "bytes": 13835
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/stage_a3_cpu_fair_addendum.json": {
+      "sha256": "644cc7f36362ff612c97ef510adfb0cf90a87125b957ccb998a5a312c1c1d4de",
+      "bytes": 2074
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/stage_a3_cpu_robustness_results.json": {
+      "sha256": "783720e3139a5ae936cddfc19043f92fbd992abb6f46b0f131f5e371aa61b5f7",
+      "bytes": 20039
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/stage_a3_pie_dissection_results.json": {
+      "sha256": "67f5a9ccb20644a4060a8e8a055c9276a29264d12c2d74c63f71efbf013e10d8",
+      "bytes": 27274
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/supplement_a3_fair_fixes.py": {
+      "sha256": "e6f838ca6a2366d23f703b7cd6f9cdbb34912a92cb0e6a428566077b395544e2",
+      "bytes": 10849
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/Table_S15_A3_InfoAccess_Matched_Controls.tsv": {
+      "sha256": "6c2a5f9292c7744e15f3a3314f3af73bf465d3e982a4e8badeda17feee0af78e",
+      "bytes": 778
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/Table_S16_A3_ReplicateAware_DE_D01.tsv": {
+      "sha256": "fc621399d4d18ac2d6885d628f5b91ed875b8de9e96fd41c5111ba5ecc3e7095",
+      "bytes": 986
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_cpu_robustness/Table_S19_A3_PIE_ReplicateDE_Mechanistic_Dissection.tsv": {
+      "sha256": "3530d92e942b5dbd566479ee0694a6d7c365ce6750ee006fb25482a48fefc5dd",
+      "bytes": 5851
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_calibrated_bridge/run_a3_calibrated_and_systema_bridge.py": {
+      "sha256": "5e136a1d0768c8352415fa6db1a5f66c3bc0a0e9f98fa8d14cada1eba92a831a",
+      "bytes": 31423
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_calibrated_bridge/stage_a3_calibrated_bridge_results.json": {
+      "sha256": "4a90597a853c609f66bb36e971911092c5de3a9344e02285525245bd48e02306",
+      "bytes": 161675
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_calibrated_bridge/Table_S18_A3_Calibrated_Metrics_and_Systema_Bridge.tsv": {
+      "sha256": "0e66a8534e01cec2e3f0814eb35fd716f16ed2a027b85bd3a6885a1db433423e",
+      "bytes": 27743
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_calibrated_bridge/test_a3_calibrated_bridge.py": {
+      "sha256": "462ee49d8a1bd74df16f733e58e5f2b46a2798a7d5ba39397d8df614118b1eb5",
+      "bytes": 3417
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A4_verification/V2_2_ARTIFACTS_SHA256.json": {
+      "sha256": "ba045405808574b6dd13b57427d498ae373dc8fdf6543e9e4cd5c39f201deaa2",
+      "bytes": 3924
+    },
+    "CellPerturb-Audit/16_v2.2_revision/B1_figures/build_v22_figure6_and_ga.py": {
+      "sha256": "93e60f1161b2d2aa30593ca563833dc7d55c0d121f254648aebb4a3284bf2991",
+      "bytes": 21934
+    },
+    "CellPerturb-Audit/16_v2.2_revision/B1_manuscript/render_v22_docx_pdf.py": {
+      "sha256": "72f1e1c184e3ae50df6aee2949541505f65b20654efafd450751708a0478755f",
+      "bytes": 13894
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/analyze_a3_gpu_results.py": {
+      "sha256": "b8440bbbb9f0a2cd277e39505888b15ce88f4107c928985c3250c2eb5c70b6e1",
+      "bytes": 14023
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/run_a3_gpu_kernel_template.py": {
+      "sha256": "e28f27143e6d066aa5e3064c1ba6af82134a45876b054f54b2f8238f3f4b0de2",
+      "bytes": 20313
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/results/stage_a3_gpu_matched_summary.json": {
+      "sha256": "de00de61889ffc8a952798832f3c1cb95550ae9eab89f4a97fcdad6adf970579",
+      "bytes": 3693
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/results/Table_S17_A3_Matched_Full8192_Greedy_vs_Temp07.tsv": {
+      "sha256": "f5faa23920aa9e1e4255f8310ae6f161b5a57c775cb24c5527c1ebc805f9a6d2",
+      "bytes": 5063
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/kaggle_dataset/STAGE_A3_LOCK_MANIFEST.json": {
+      "sha256": "9e078278e05a0a6b3b24824e97cccf4046de8a7c508db54b141201d51addf6c6",
+      "bytes": 1610
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/kaggle_dataset/stage_a3_matched_36_r5_plus_10_dev_LEAKAGE_FREE.json": {
+      "sha256": "9d10cdfc2184a05e6eca1d7c3db9d1984eafcfeacbe13265e223a23c98a6b9c2",
+      "bytes": 722955
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/kaggle_dataset/canonical_parser.py": {
+      "sha256": "e9683742e80fbcf12f5061b0b06487b9fd793d644c0d6f0e2edc5e07eec89183",
+      "bytes": 7964
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/outputs_greedy_t00/greedy_t00_predictions.json": {
+      "sha256": "2459f583071e2352ff0cee1d394a1d5cbcb9a1c9fea03d1a7c924d56a2afed5e",
+      "bytes": 439007
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/outputs_greedy_t00/greedy_t00_receipt.json": {
+      "sha256": "c50a7e94888f10d7d3404c7a40d0d8d48c130abb8ae801931998eb59984a8f46",
+      "bytes": 5534
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/outputs_temp07_s42/temp07_s42_predictions.json": {
+      "sha256": "999acd0c7c5e82817084bbefcf1a4e44cb1ae5f501d46f81a03d7d616fbd0854",
+      "bytes": 408580
+    },
+    "CellPerturb-Audit/16_v2.2_revision/A3_gpu_matched/outputs_temp07_s42/temp07_s42_receipt.json": {
+      "sha256": "dacdac94d97da72ae9f604514797959f09689593bba998142f96d700c4d95850",
+      "bytes": 5860
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 1.png": {
+      "sha256": "57b59017101420a9dbcc95a01771373a2f708340760e83f4268151127b38787c",
+      "bytes": 316359
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 2.png": {
+      "sha256": "a8896c60ffb9e6dfee761f724b62d1d4cf53d53334381fc86934b8669796e652",
+      "bytes": 320023
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 3.png": {
+      "sha256": "b30a6fe8a6fa105161b699ab7f1c38a88c09235fb1b4b00559aa3de34706e565",
+      "bytes": 576971
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 4.png": {
+      "sha256": "0783f5696909de894324d09e850d47768d08ab7b17836a9043335603acce90b9",
+      "bytes": 405639
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 5.png": {
+      "sha256": "7488ba6495d644b389ef4fc9dbd1997fd842ac735823d68ea6f22a2872732855",
+      "bytes": 352735
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Figures/Figure 6.png": {
+      "sha256": "04ff0e25695e6c0892877ede4e6749db5abf4c78353b677d0556addb01b35670",
+      "bytes": 464210
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Graphic Abstract.png": {
+      "sha256": "7284cc61389977e541abaeed8bdc024d5f64a85c524bb5fe7a3783789bdb29cc",
+      "bytes": 571284
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Graphic Abstract.svg": {
+      "sha256": "4073cba4c4e38af4cc2aedd7d062750dd269a0595c9586c246e7ed5bee937cc2",
+      "bytes": 256065
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Manuscript.md": {
+      "sha256": "a1eb8b9d753f6d5e94a8956161d8eb23254a0c02cc8f78c0995be1f3ee2dcbd6",
+      "bytes": 59644
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/References.bib": {
+      "sha256": "cb0e2a06e388090fc9701941d0ad340772e82dde8e66f9d1756295eaa5279b42",
+      "bytes": 20131
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Material.md": {
+      "sha256": "176903929a01cb9bcc7c0d499acc9e046e097418f5c2d4f47d41ba3e825f6c3d",
+      "bytes": 30004
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S1.tsv": {
+      "sha256": "358009649d80be83b42e43e1e96f7a6d76870659afc02df5e83105734ab86bf5",
+      "bytes": 2531
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S10.tsv": {
+      "sha256": "4641bd7387b3d70e0d8baf5162c7aae4e0ffba587dd64716ade5d8474dfd5cda",
+      "bytes": 3192
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S11.tsv": {
+      "sha256": "d82c8208a00fb711d8cc9f47f89acdf87bb0973e575a56a2f8b92b21f5c19644",
+      "bytes": 2291
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S11b.tsv": {
+      "sha256": "2285345c8ec7efac4ae32c543ebe2c58228cbbd30378d16955a6a16e58ac28f8",
+      "bytes": 25901
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S11c.tsv": {
+      "sha256": "eed078d18afbe375f8de3d25279ec4c35bfbc2cde95c29e4da0a820edeca7af2",
+      "bytes": 5006
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S12.tsv": {
+      "sha256": "7d72a3139da3fd89dafce18ead563c6e44026ad1e934b4969ac8c11bfdde36bd",
+      "bytes": 14658
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S13.tsv": {
+      "sha256": "0fd658a1db7408d5253cb307925899109ad74c075ec242ba79ba80e104268b04",
+      "bytes": 3928
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S14.tsv": {
+      "sha256": "2d545167b37cb0abd03d3000cac450ec46ede0d314462065391ac6557ea3bb8b",
+      "bytes": 7824
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S15.tsv": {
+      "sha256": "6c2a5f9292c7744e15f3a3314f3af73bf465d3e982a4e8badeda17feee0af78e",
+      "bytes": 778
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S16.tsv": {
+      "sha256": "fc621399d4d18ac2d6885d628f5b91ed875b8de9e96fd41c5111ba5ecc3e7095",
+      "bytes": 986
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S17.tsv": {
+      "sha256": "f5faa23920aa9e1e4255f8310ae6f161b5a57c775cb24c5527c1ebc805f9a6d2",
+      "bytes": 5063
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S18.tsv": {
+      "sha256": "0e66a8534e01cec2e3f0814eb35fd716f16ed2a027b85bd3a6885a1db433423e",
+      "bytes": 27743
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S19.tsv": {
+      "sha256": "3530d92e942b5dbd566479ee0694a6d7c365ce6750ee006fb25482a48fefc5dd",
+      "bytes": 5851
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S2.tsv": {
+      "sha256": "4f81e54a3a1ce72977b60373e4c0f90943df8d6c42472650391a436cd3aaeb02",
+      "bytes": 4049
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S3.tsv": {
+      "sha256": "532b1d54918c22866117e785c5854da2b5eba28ce927c24b46f81b8c2cb118e9",
+      "bytes": 2108
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S4.tsv": {
+      "sha256": "51ecba914325b28f9691eccf28b3693b18c203d635ff9ab036ecd05986c1878d",
+      "bytes": 2010
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S5.tsv": {
+      "sha256": "dee6f2ef2d3d8197c074d12354f249692bc4a82e5b6581127b05905165216e33",
+      "bytes": 3046
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S6.tsv": {
+      "sha256": "6b67b16ee4e96f0d1d6aab152e4786ac452cbed70b94d155f575fe71c3156d2a",
+      "bytes": 2697
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S7.tsv": {
+      "sha256": "d59bc40315c79b2a3786430a98f353877e17d2fd575067320a003ce37e88155e",
+      "bytes": 1209
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S8.tsv": {
+      "sha256": "b9ae201dffeb39dc24fb656ac6814a32adb16bd4237f9c087ca81dcfe03a36f7",
+      "bytes": 5341
+    },
+    "CellPerturb-Audit/17_pci_mcb_submission_v2.2/Supplementary Tables/Supplementary Table S9.tsv": {
+      "sha256": "becde4f8e641f417387e00e9845f58fb90af5effdc5772934f20167122fa7feb",
+      "bytes": 7362
+    }
+  }
+}

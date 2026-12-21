@@ -1,0 +1,48 @@
+{
+  "version": "1.6",
+  "v1_5_archive_preserved": true,
+  "figures_png": [
+    "Fig1_Primary_Layer2_SP50_and_TargetExclusion.png",
+    "Fig2_Engine_Confounding_and_Failure_Atlas.png",
+    "Fig3_Reference_Dependence_and_Robustness.png",
+    "Fig4_PIE_NativeScale_and_STATE_Audit.png",
+    "Fig5_Biological_Pathways_and_H4_Stratification.png"
+  ],
+  "figures_pdf": [
+    "Fig1_Primary_Layer2_SP50_and_TargetExclusion.pdf",
+    "Fig2_Engine_Confounding_and_Failure_Atlas.pdf",
+    "Fig3_Reference_Dependence_and_Robustness.pdf",
+    "Fig4_PIE_NativeScale_and_STATE_Audit.pdf",
+    "Fig5_Biological_Pathways_and_H4_Stratification.pdf"
+  ],
+  "supplementary_tables": [
+    "Table_S10_FailureMode_Atlas_1592.tsv",
+    "Table_S11_ClusterAware_Hallmark_Pathways_Exploratory.tsv",
+    "Table_S1_Primary_Layer2_SP50_and_ClusterStats.tsv",
+    "Table_S2_InferenceEngine_Stratification_1592.tsv",
+    "Table_S3_WithinStratum_Observational_EngineComparison.tsv",
+    "Table_S4_C1SMOKE_Matched_Dev_Parity_n10.tsv",
+    "Table_S5_DirectTarget_Exclusion_and_Separated_OnTarget.tsv",
+    "Table_S6_Disaggregated_StressCurve_R0_R5.tsv",
+    "Table_S7_Clipping_550Floor_Conflict_Sensitivity.tsv",
+    "Table_S8_PIE_ExpressionDecile_and_OperationalStrata.tsv",
+    "Table_S9_STATE_Supported_PerGene_Audit.tsv"
+  ],
+  "source_data": [
+    "Fig1A_primary_SP50_and_CIs.tsv",
+    "Fig1B_target_exclusion_sensitivity.tsv",
+    "Fig1C_4donor_lodo_replication.tsv",
+    "Fig2A_within_stratum_observational_engine.tsv",
+    "Fig2B_failure_mode_atlas.tsv",
+    "Fig2C_matched_dev_parity_n10.tsv",
+    "Fig3A_disaggregated_gpu_stress_curves.tsv",
+    "Fig3B_nested_cpu_reference_curves.tsv",
+    "Fig3C_contradiction_and_floor_sensitivity.tsv",
+    "Fig4A_pie_de_auprc_fold_enrichment.tsv",
+    "Fig4B_pie_expression_decile_audit.tsv",
+    "Fig4C_state_closed_vocab_audit.tsv",
+    "Fig5A_cluster_aware_hallmark_pathways.tsv",
+    "Fig5B_dev_calibrated_vs_shuffled_control.tsv",
+    "Fig5C_operational_target_strata.tsv"
+  ]
+}

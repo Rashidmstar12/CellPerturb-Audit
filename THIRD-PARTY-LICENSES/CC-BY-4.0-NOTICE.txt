@@ -1,0 +1,30 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Third-Party Attribution & Copyright Notice
+
+Applicable Redistributed Asset:
+  - 09_analysis/nb07c_dual_scale/msigdb_hallmark_versioned.json
+    (Compactly reformatted pathway-to-gene-symbol extract derived from Broad Institute GSEA
+     Molecular Signatures Database [MSigDB] Hallmark Collection, release v2024.1.Hs)
+
+Upstream Copyright Notice (Retained per CC BY 4.0):
+  Copyright (c) 2004-2024 Broad Institute, Inc., Massachusetts Institute of Technology,
+  and Regents of the University of California. All rights reserved under CC BY 4.0.
+
+Upstream Source:
+  https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2024.1.Hs/h.all.v2024.1.Hs.json
+
+Required Citation / Attribution:
+  Liberzon A, Birger C, Thorvaldsdottir H, Ghandi M, Mesirov JP, Tamayo P.
+  "The Molecular Signatures Database (MSigDB) hallmark gene set collection."
+  Cell Systems, 2015; 1(6):417-425. https://doi.org/10.1016/j.cels.2015.12.004
+
+License Summary & Full Legal Code:
+  Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+  Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Modification Disclosure (Required by CC BY 4.0 Section 3(a)(1)(B)):
+  The included JSON file (`msigdb_hallmark_versioned.json`) is a compactly reformatted extract
+  retaining the 50 Hallmark pathway names, provenance metadata, and HGNC gene-symbol lists from
+  Broad Institute's upstream `h.all.v2024.1.Hs.json` solely for offline reproducibility of
+  exploratory pathway evaluations; the underlying Hallmark gene-set memberships were not altered.
+  The repository's MIT License applies exclusively to investigator-authored code and does not
+  supersede CC BY 4.0 for this third-party asset.

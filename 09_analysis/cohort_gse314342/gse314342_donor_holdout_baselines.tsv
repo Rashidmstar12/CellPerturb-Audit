@@ -1,0 +1,8 @@
+model_name	reference_level	n_val_conds_D4	pearson_mean	pearson_sd	rmse_mean
+B02_external_R0_crispri_mean	R0	10	-0.01845	0.10373	0.06772
+B03_D123_context_mean_R1	R1	10	0.01197	0.11439	0.07261
+B03_D123_context_mean_R2	R2	10	-0.00416	0.05692	0.06113
+B03_D123_context_mean_R3	R3	10	-0.00566	0.10157	0.06059
+B03_D123_context_mean_R4	R4	10	-0.00301	0.13714	0.0592
+B03_D123_context_mean_R5	R5	10	0.00967	0.11424	0.05826
+B04_same_pert_D123_to_D4_unseen_donor	S4_known_pert	10	0.04171	0.05986	0.06676

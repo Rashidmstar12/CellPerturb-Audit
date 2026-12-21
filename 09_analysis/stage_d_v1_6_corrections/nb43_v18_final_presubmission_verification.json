@@ -1,0 +1,133 @@
+{
+  "timestamp_utc": "2026-12-10T17:37:19.112897+00:00",
+  "state_selection_bias_target_level_audit": {
+    "D03": {
+      "observation_level": {
+        "n_supported_obs": 3,
+        "n_unsupported_obs": 19,
+        "mean_l2_supported": 6.0029,
+        "mean_l2_unsupported": 3.5388,
+        "mannwhitney_p": 0.7181818181818184,
+        "mannwhitney_p_fmt": "0.71818"
+      },
+      "target_level_independent": {
+        "n_supported_targets": 3,
+        "n_unsupported_targets": 19,
+        "mean_l2_supported": 6.0029,
+        "median_l2_supported": 3.3083,
+        "mean_l2_unsupported": 3.5388,
+        "median_l2_unsupported": 3.4051,
+        "mannwhitney_U": 33.0,
+        "mannwhitney_p": 0.7181818181818184,
+        "mannwhitney_p_fmt": "0.71818"
+      }
+    },
+    "D02_Ctrl": {
+      "observation_level": {
+        "n_supported_obs": 24,
+        "n_unsupported_obs": 143,
+        "mean_l2_supported": 3.4509,
+        "mean_l2_unsupported": 3.0241,
+        "mannwhitney_p": 0.001683788898750889,
+        "mannwhitney_p_fmt": "0.00168"
+      },
+      "target_level_independent": {
+        "n_supported_targets": 24,
+        "n_unsupported_targets": 143,
+        "mean_l2_supported": 3.4509,
+        "median_l2_supported": 3.2166,
+        "mean_l2_unsupported": 3.0241,
+        "median_l2_unsupported": 2.8834,
+        "mannwhitney_U": 2405.0,
+        "mannwhitney_p": 0.001683788898750889,
+        "mannwhitney_p_fmt": "0.00168"
+      }
+    },
+    "D02_LPS": {
+      "observation_level": {
+        "n_supported_obs": 24,
+        "n_unsupported_obs": 143,
+        "mean_l2_supported": 3.2729,
+        "mean_l2_unsupported": 2.8507,
+        "mannwhitney_p": 0.006413821271023404,
+        "mannwhitney_p_fmt": "0.00641"
+      },
+      "target_level_independent": {
+        "n_supported_targets": 24,
+        "n_unsupported_targets": 143,
+        "mean_l2_supported": 3.2729,
+        "median_l2_supported": 3.0498,
+        "mean_l2_unsupported": 2.8507,
+        "median_l2_unsupported": 2.7292,
+        "mannwhitney_U": 2314.0,
+        "mannwhitney_p": 0.006413821271023404,
+        "mannwhitney_p_fmt": "0.00641"
+      }
+    },
+    "D02_Pooled": {
+      "observation_level": {
+        "n_supported_obs": 48,
+        "n_unsupported_obs": 286,
+        "mean_l2_supported": 3.3619,
+        "mean_l2_unsupported": 2.9374,
+        "mannwhitney_p": 6.498595827927892e-05,
+        "mannwhitney_p_fmt": "6.50e-05"
+      },
+      "target_level_independent": {
+        "n_supported_targets": 24,
+        "n_unsupported_targets": 143,
+        "mean_l2_supported": 3.3619,
+        "median_l2_supported": 3.106,
+        "mean_l2_unsupported": 2.9374,
+        "median_l2_unsupported": 2.8243,
+        "mannwhitney_U": 2363.0,
+        "mannwhitney_p": 0.0031841121476949333,
+        "mannwhitney_p_fmt": "0.00318"
+      }
+    }
+  },
+  "d01_pie_exact_zero_and_obs_pos_detail": {
+    "n_in_universe_pairs": 228,
+    "n_unique_in_universe_targets": 57,
+    "n_obs_neg": 212,
+    "n_obs_pos": 4,
+    "n_unique_targets_with_obs_pos": 4,
+    "obs_pos_pairs_detail": [
+      [
+        "TMCC2",
+        "D1",
+        0.02489,
+        -0.00979
+      ],
+      [
+        "KIAA0408",
+        "D3",
+        0.0039,
+        0.04896
+      ],
+      [
+        "DRICH1",
+        "D4",
+        0.00118,
+        -0.0
+      ],
+      [
+        "MBP",
+        "D4",
+        0.03782,
+        0.03917
+      ]
+    ],
+    "n_obs_zero": 12,
+    "n_unique_targets_with_obs_zero": 5,
+    "n_exact_zero_matches_pred0_and_obs0": 12,
+    "overall_dir_agree_incl_zeros": 0.7851,
+    "nonzero_only_dir_agree": 0.7731,
+    "nonzero_only_agree_count": 167,
+    "nonzero_only_total_count": 216
+  },
+  "table_s1_updates": {
+    "bh_fdr_scope": "Within-family BH-FDR (m=4 in Primary In-Modality CRISPRi family; m=6 in Cross-Modality KO arm)",
+    "d03_pure_null_wilcoxon_tie_corrected_approx_p": 0.11521
+  }
+}

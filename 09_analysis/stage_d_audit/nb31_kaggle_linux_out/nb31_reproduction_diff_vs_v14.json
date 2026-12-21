@@ -1,0 +1,102 @@
+{
+  "timestamp_utc": "2026-12-04T16:47:14.088595+00:00",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "elapsed_sec": 1127.61,
+  "n_numeric_leaves_compared": 4145,
+  "n_primary_and_comparator_leaves": 1375,
+  "max_abs_diff_primary_and_comparators": 0.0,
+  "max_abs_diff_all_leaves_incl_mlp": 0.0,
+  "exact_reproduction_primary_pass": true,
+  "top_15_largest_diffs": [
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[0].B03_R5_3donor_val_pearson",
+      "reproduced": 0.08732,
+      "reference_v14": 0.08732,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[0].B04_same_pert_3donor_val_pearson",
+      "reproduced": 0.112,
+      "reference_v14": 0.112,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[0].n_val_targets",
+      "reproduced": 10.0,
+      "reference_v14": 10.0,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[1].B03_R5_3donor_val_pearson",
+      "reproduced": -0.04416,
+      "reference_v14": -0.04416,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[1].B04_same_pert_3donor_val_pearson",
+      "reproduced": 0.03335,
+      "reference_v14": 0.03335,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[1].n_val_targets",
+      "reproduced": 10.0,
+      "reference_v14": 10.0,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[2].B03_R5_3donor_val_pearson",
+      "reproduced": 0.05629,
+      "reference_v14": 0.05629,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[2].B04_same_pert_3donor_val_pearson",
+      "reproduced": 0.03213,
+      "reference_v14": 0.03213,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[2].n_val_targets",
+      "reproduced": 10.0,
+      "reference_v14": 10.0,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[3].B03_R5_3donor_val_pearson",
+      "reproduced": -0.01304,
+      "reference_v14": -0.01304,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[3].B04_same_pert_3donor_val_pearson",
+      "reproduced": 0.04673,
+      "reference_v14": 0.04673,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.Track_S4a_known_pert_unseen_donor_validation_B04_eligible[3].n_val_targets",
+      "reproduced": 10.0,
+      "reference_v14": 10.0,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.layer2_primary_e04a.B05_Ridge_R5.by_K.100.conditional_dir_acc_excess_over_null",
+      "reproduced": 0.03905,
+      "reference_v14": 0.03905,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.layer2_primary_e04a.B05_Ridge_R5.by_K.100.conditional_directional_accuracy",
+      "reproduced": 0.49308,
+      "reference_v14": 0.49308,
+      "abs_diff": 0.0
+    },
+    {
+      "key": "cohorts.D01_GSE314342_TrackS4b.layer2_primary_e04a.B05_Ridge_R5.by_K.100.conditional_directional_accuracy_sd",
+      "reproduced": 0.09158,
+      "reference_v14": 0.09158,
+      "abs_diff": 0.0
+    }
+  ]
+}

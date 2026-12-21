@@ -1,0 +1,9 @@
+{
+  "timestamp_utc": "2026-12-03T19:42:32.584344+00:00",
+  "total_s2_prompts": 1592,
+  "total_s2_batches_bs10": 160,
+  "by_dataset_and_track": "{('D01_GSE314342', 'core_R0_R5'): 480, ('D01_GSE314342', 'stress_curve_R1_R4'): 112, ('D02_GSE327644', 'core_R0_R5'): 668, ('D02_GSE327644', 'stress_curve_R1_R4'): 200, ('D03_GSE273677', 'core_R0_R5'): 44, ('D03_GSE273677', 'stress_curve_R1_R4'): 88}",
+  "s2_manifest_tsv_sha256": "27abad1f7a70738997d64f0485056181fe040b7f46886a16e1b41f8aae2b09c0",
+  "s2_prompts_json_sha256": "db762fa209d9767ef8f1208ca72451fde1f24e3012a0a5a9cc1c12faeeae767a",
+  "c1_smoke_dev_only_prompts": 10
+}

@@ -1,0 +1,5 @@
+Cohort	Cell_System	Modality_Arm	n_clusters_C	B05_Ridge_SP50	CellGemma_R5_SP50	PureNull1000_SP50	Diff_CG_minus_Ridge	CI95_low_ClusterBoot	CI95_high_ClusterBoot	Global_BH_FDR_q
+D03_GSE273677	EndoC-betaH1 (Immortalized Beta Line)	Primary In-Modality CRISPRi	22	0.10636	0.00909	0.001301	-0.09727	-0.11909	-0.07636	0.0004
+D01_GSE314342_S4b	Primary Human CD4+ T Cells (4-Donor LODO)	Primary In-Modality CRISPRi	60	0.061	0.00317	0.00083	-0.05783	-0.06258	-0.05283	0.0004
+D02_GSE327644_Ctrl	Primary Human Macrophages (Ctrl)	Cross-Modality CRISPR KO Arm	167	0.08024	0.01593	0.001385	-0.06431	-0.0709	-0.05749	0.0002
+D02_GSE327644_LPS	Primary Human Macrophages (LPS)	Cross-Modality CRISPR KO Arm	167	0.09485	0.01737	0.001367	-0.07749	-0.08671	-0.06814	0.0002

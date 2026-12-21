@@ -1,0 +1,31 @@
+{
+  "probe_type": "kaggle_default_free_gpu",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "cuda_version": "13.0",
+  "cuda_available": true,
+  "device_count": 2,
+  "devices": [
+    {
+      "index": 0,
+      "GPU": "Tesla T4",
+      "VRAM_GiB": 14.56,
+      "Compute_capability": [
+        7,
+        5
+      ]
+    },
+    {
+      "index": 1,
+      "GPU": "Tesla T4",
+      "VRAM_GiB": 14.56,
+      "Compute_capability": [
+        7,
+        5
+      ]
+    }
+  ],
+  "bf16_native_supported": false,
+  "bf16_emulated_supported": true,
+  "nvidia_smi": "name, memory.total [MiB], compute_cap, driver_version\nTesla T4, 15360 MiB, 7.5, 580.178.04\nTesla T4, 15360 MiB, 7.5, 580.178.04\n"
+}

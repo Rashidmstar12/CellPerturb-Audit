@@ -1,0 +1,13 @@
+held_out_donor	train_donors	model_name	n_val_genes	n_dev_genes	pearson_mean	pearson_sd	rmse_mean
+D1	D2,D3,D4	B02_R0_external_clipped	10	935	0.08172	0.19248	0.04936
+D1	D2,D3,D4	B03_R5_train3donors_clipped	10	935	0.08732	0.14964	0.0388
+D1	D2,D3,D4	B04_same_pert_train3donors_to_heldout	10	935	0.112	0.15085	0.0442
+D2	D1,D3,D4	B02_R0_external_clipped	10	935	0.01133	0.15786	0.05819
+D2	D1,D3,D4	B03_R5_train3donors_clipped	10	935	-0.04416	0.15241	0.04822
+D2	D1,D3,D4	B04_same_pert_train3donors_to_heldout	10	935	0.03335	0.1056	0.0537
+D3	D1,D2,D4	B02_R0_external_clipped	10	935	0.12032	0.27141	0.05507
+D3	D1,D2,D4	B03_R5_train3donors_clipped	10	935	0.05629	0.10954	0.04778
+D3	D1,D2,D4	B04_same_pert_train3donors_to_heldout	10	935	0.03213	0.16377	0.05357
+D4	D1,D2,D3	B02_R0_external_clipped	10	935	-0.03737	0.21588	0.05329
+D4	D1,D2,D3	B03_R5_train3donors_clipped	10	935	-0.01304	0.19473	0.04069
+D4	D1,D2,D3	B04_same_pert_train3donors_to_heldout	10	935	0.04673	0.12213	0.04775

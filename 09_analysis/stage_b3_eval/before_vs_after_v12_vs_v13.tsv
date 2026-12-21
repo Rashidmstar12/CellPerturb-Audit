@@ -1,0 +1,9 @@
+model	metric	v1_2_before	v1_3_after	change_note
+CellGemma_R0_k562 (n=25)	Pearson Delta	0.03439	0.03484	C11: Official 550-gene truncation floor (6/25 affected)
+CellGemma_R5_k562 (n=25)	Pearson Delta	0.06519	0.06486	C11: Official 550-gene truncation floor (10/25 affected)
+SC#0 8,192 R0 (n=5)	Pearson Delta	0.05307	0.04126	C11+C12: Official 550 floor + exact Cell #0 ctrl vector
+SC#0 8,192 R5 (n=5)	Pearson Delta	0.03604	0.04579	C11+C12: Official 550 floor + exact Cell #0 ctrl vector
+SC#0 8,192 R5 Greedy (n=5)	Pearson Delta	0.06469	0.05832	C11+C12: Official 550 floor + exact Cell #0 ctrl vector
+Arm 4 5-Cell Agg R0 (n=5)	Pearson Delta vs Matched 5-Cell Ref	0.06175	0.06269	C11+C13: Official floor (14/25); matched 5-cell ref=0.05627
+Arm 4 5-Cell Agg R5 (n=5)	Pearson Delta vs Matched 5-Cell Ref	0.0704	0.07646	C11+C13: Official floor (6/25); matched 5-cell ref=0.27273
+PIE delta_p (n=25, 18172g)	Pearson Delta (pb19 -> exact mpc36)	-0.0151	-0.00721	C14: Evaluated on exact PIE mean-per-cell log1p(CP10k) scale + clipping

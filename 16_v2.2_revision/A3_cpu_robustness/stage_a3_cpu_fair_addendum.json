@@ -1,0 +1,81 @@
+{
+  "fair_cross_cohort_transfers": [
+    {
+      "transfer": "D02_Ctrl->D01_D1",
+      "n_shared_genes": 17995,
+      "fair_testSD_z_sp50": 0.001,
+      "row_shuf_z_sp50_mean": 0.00157,
+      "diff_vs_shuf_pp": -0.057,
+      "perm_p_vs_shuf": 0.33233,
+      "ci95_pp": [
+        -0.155,
+        0.067
+      ]
+    },
+    {
+      "transfer": "D01_D1->D02_Ctrl",
+      "n_shared_genes": 17995,
+      "fair_testSD_z_sp50": 0.00347,
+      "row_shuf_z_sp50_mean": 0.00235,
+      "diff_vs_shuf_pp": 0.112,
+      "perm_p_vs_shuf": 0.07096,
+      "ci95_pp": [
+        -0.012,
+        0.243
+      ]
+    },
+    {
+      "transfer": "D01_D1->D02_LPS",
+      "n_shared_genes": 17995,
+      "fair_testSD_z_sp50": 0.00168,
+      "row_shuf_z_sp50_mean": 0.00187,
+      "diff_vs_shuf_pp": -0.019,
+      "perm_p_vs_shuf": 0.67316,
+      "ci95_pp": [
+        -0.104,
+        0.07
+      ]
+    },
+    {
+      "transfer": "D02_Ctrl->D03",
+      "n_shared_genes": 17683,
+      "fair_testSD_z_sp50": 0.00545,
+      "row_shuf_z_sp50_mean": 0.00242,
+      "diff_vs_shuf_pp": 0.303,
+      "perm_p_vs_shuf": 0.16642,
+      "ci95_pp": [
+        -0.044,
+        0.731
+      ]
+    },
+    {
+      "transfer": "D01_D1->D03",
+      "n_shared_genes": 17683,
+      "fair_testSD_z_sp50": 0.00545,
+      "row_shuf_z_sp50_mean": 0.00398,
+      "diff_vs_shuf_pp": 0.147,
+      "perm_p_vs_shuf": 0.49425,
+      "ci95_pp": [
+        -0.211,
+        0.558
+      ]
+    }
+  ],
+  "de_overlap": {
+    "n_mod_sig": 3177,
+    "n_wilc_4of4": 197,
+    "mod_vs_w4_intersection": 164,
+    "mod_vs_w4_jaccard": 0.0511,
+    "mod_vs_wany_intersection": 1917,
+    "mod_vs_wany_jaccard": 0.0421
+  },
+  "direct_target_excluded_d01": {
+    "mod_t_fdr05_nontarget_n_pos": 3132,
+    "mod_t_fdr05_nontarget_prev_pct": 0.2936,
+    "mod_t_fdr05_nontarget_PIE_abs_dp_AUPRC": 0.01017,
+    "mod_t_fdr05_nontarget_PIE_abs_dp_fold_enr": 3.46,
+    "wilc_4of4_direct_targets": 24,
+    "wilc_4of4_cond_rho_full": 0.384,
+    "wilc_4of4_cond_rho_nontarget": 0.3403
+  }
+}

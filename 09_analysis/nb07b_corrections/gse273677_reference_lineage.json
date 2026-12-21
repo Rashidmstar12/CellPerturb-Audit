@@ -1,0 +1,199 @@
+[
+  {
+    "reference_id": "R0_external_crispri_mean",
+    "reference_level": "R0",
+    "source_studies": [
+      "Replogle2022_K562",
+      "Replogle2022_RPE1",
+      "Nadig2024_HepG2",
+      "Nadig2024_Jurkat"
+    ],
+    "source_donors": [
+      "cell_lines_external"
+    ],
+    "source_condition_ids": [
+      "external_cellgemma_decoders_mean_delta_global"
+    ],
+    "n_source_conditions": 4,
+    "split_membership": [
+      "EXTERNAL_ONLY"
+    ],
+    "target_dataset_included": false,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "7f10a0f330778d9e12f011e7d613be8c61848ff6fbe66b0d4f37630e3bd078c5"
+  },
+  {
+    "reference_id": "R1_target_dev_mean",
+    "reference_level": "R1",
+    "source_studies": [
+      "D03_GSE273677"
+    ],
+    "source_donors": [
+      "EndoC-betaH1_line"
+    ],
+    "source_condition_ids": [
+      "D03_GSE273677::RQC::XRN1::CRISPRi",
+      "D03_GSE273677::GWAS::CILP2::CRISPRi"
+    ],
+    "n_source_conditions": 2,
+    "split_membership": [
+      "development"
+    ],
+    "target_dataset_included": true,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "d9122b9e8117ceaa6b066b76a15d6fcd04d9e7fcffc31a7f22e4d0f67fb3f0b7"
+  },
+  {
+    "reference_id": "R2_target_dev_mean",
+    "reference_level": "R2",
+    "source_studies": [
+      "D03_GSE273677"
+    ],
+    "source_donors": [
+      "EndoC-betaH1_line"
+    ],
+    "source_condition_ids": [
+      "D03_GSE273677::RQC::XRN1::CRISPRi",
+      "D03_GSE273677::GWAS::CILP2::CRISPRi",
+      "D03_GSE273677::RQC::HSPA9::CRISPRi",
+      "D03_GSE273677::GWAS::PAX4::CRISPRi"
+    ],
+    "n_source_conditions": 4,
+    "split_membership": [
+      "development"
+    ],
+    "target_dataset_included": true,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "bcf25ba6512cd22460bb56305cc0c70f78613e38756d3de6c2548330d6fe8729"
+  },
+  {
+    "reference_id": "R3_target_dev_mean",
+    "reference_level": "R3",
+    "source_studies": [
+      "D03_GSE273677"
+    ],
+    "source_donors": [
+      "EndoC-betaH1_line"
+    ],
+    "source_condition_ids": [
+      "D03_GSE273677::RQC::XRN1::CRISPRi",
+      "D03_GSE273677::GWAS::CILP2::CRISPRi",
+      "D03_GSE273677::RQC::HSPA9::CRISPRi",
+      "D03_GSE273677::GWAS::PAX4::CRISPRi",
+      "D03_GSE273677::RQC::RACK1::CRISPRi",
+      "D03_GSE273677::RQC::VCP::CRISPRi",
+      "D03_GSE273677::GWAS::CEP68::CRISPRi",
+      "D03_GSE273677::GWAS::THADA::CRISPRi",
+      "D03_GSE273677::GWAS::CPA1::CRISPRi",
+      "D03_GSE273677::GWAS::TBC1D30::CRISPRi"
+    ],
+    "n_source_conditions": 10,
+    "split_membership": [
+      "development"
+    ],
+    "target_dataset_included": true,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "814499bdff7d81eadde0e14e2696549c67f015664141bc33b5997a897691800e"
+  },
+  {
+    "reference_id": "R4_target_dev_mean",
+    "reference_level": "R4",
+    "source_studies": [
+      "D03_GSE273677"
+    ],
+    "source_donors": [
+      "EndoC-betaH1_line"
+    ],
+    "source_condition_ids": [
+      "D03_GSE273677::RQC::XRN1::CRISPRi",
+      "D03_GSE273677::GWAS::CILP2::CRISPRi",
+      "D03_GSE273677::RQC::HSPA9::CRISPRi",
+      "D03_GSE273677::GWAS::PAX4::CRISPRi",
+      "D03_GSE273677::RQC::RACK1::CRISPRi",
+      "D03_GSE273677::RQC::VCP::CRISPRi",
+      "D03_GSE273677::GWAS::CEP68::CRISPRi",
+      "D03_GSE273677::GWAS::THADA::CRISPRi",
+      "D03_GSE273677::GWAS::CPA1::CRISPRi",
+      "D03_GSE273677::GWAS::TBC1D30::CRISPRi",
+      "D03_GSE273677::GWAS::SFI1::CRISPRi",
+      "D03_GSE273677::RQC::RNF25::CRISPRi",
+      "D03_GSE273677::GWAS::SLC16A11::CRISPRi",
+      "D03_GSE273677::RQC::ZNF598::CRISPRi",
+      "D03_GSE273677::RQC::GTPBP2::CRISPRi",
+      "D03_GSE273677::GWAS::ZNF257::CRISPRi",
+      "D03_GSE273677::GWAS::GPSM1::CRISPRi",
+      "D03_GSE273677::RQC::ASCC2::CRISPRi",
+      "D03_GSE273677::RQC::PTRH1::CRISPRi",
+      "D03_GSE273677::GWAS::ANKH::CRISPRi",
+      "D03_GSE273677::GWAS::KCNJ11::CRISPRi"
+    ],
+    "n_source_conditions": 21,
+    "split_membership": [
+      "development"
+    ],
+    "target_dataset_included": true,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "6ac6d2a4587f08d6f383e40d50ca78f76150319c336e4c5aff43b10d6eeb0669"
+  },
+  {
+    "reference_id": "R5_target_dev_mean",
+    "reference_level": "R5",
+    "source_studies": [
+      "D03_GSE273677"
+    ],
+    "source_donors": [
+      "EndoC-betaH1_line"
+    ],
+    "source_condition_ids": [
+      "D03_GSE273677::RQC::XRN1::CRISPRi",
+      "D03_GSE273677::GWAS::CILP2::CRISPRi",
+      "D03_GSE273677::RQC::HSPA9::CRISPRi",
+      "D03_GSE273677::GWAS::PAX4::CRISPRi",
+      "D03_GSE273677::RQC::RACK1::CRISPRi",
+      "D03_GSE273677::RQC::VCP::CRISPRi",
+      "D03_GSE273677::GWAS::CEP68::CRISPRi",
+      "D03_GSE273677::GWAS::THADA::CRISPRi",
+      "D03_GSE273677::GWAS::CPA1::CRISPRi",
+      "D03_GSE273677::GWAS::TBC1D30::CRISPRi",
+      "D03_GSE273677::GWAS::SFI1::CRISPRi",
+      "D03_GSE273677::RQC::RNF25::CRISPRi",
+      "D03_GSE273677::GWAS::SLC16A11::CRISPRi",
+      "D03_GSE273677::RQC::ZNF598::CRISPRi",
+      "D03_GSE273677::RQC::GTPBP2::CRISPRi",
+      "D03_GSE273677::GWAS::ZNF257::CRISPRi",
+      "D03_GSE273677::GWAS::GPSM1::CRISPRi",
+      "D03_GSE273677::RQC::ASCC2::CRISPRi",
+      "D03_GSE273677::RQC::PTRH1::CRISPRi",
+      "D03_GSE273677::GWAS::ANKH::CRISPRi",
+      "D03_GSE273677::GWAS::KCNJ11::CRISPRi",
+      "D03_GSE273677::GWAS::G6PC2::CRISPRi",
+      "D03_GSE273677::RQC::ETF1::CRISPRi",
+      "D03_GSE273677::RQC::RPL26::CRISPRi",
+      "D03_GSE273677::RQC::HSPA4::CRISPRi",
+      "D03_GSE273677::GWAS::WFS1::CRISPRi",
+      "D03_GSE273677::RQC::RCHY1::CRISPRi",
+      "D03_GSE273677::GWAS::GIPR::CRISPRi",
+      "D03_GSE273677::GWAS::IGF2BP2::CRISPRi",
+      "D03_GSE273677::GWAS::GP2::CRISPRi",
+      "D03_GSE273677::RQC::EIF2AK4::CRISPRi",
+      "D03_GSE273677::GWAS::POC5::CRISPRi",
+      "D03_GSE273677::GWAS::PAM::CRISPRi",
+      "D03_GSE273677::RQC::ANKZF1::CRISPRi",
+      "D03_GSE273677::GWAS::TPCN2::CRISPRi",
+      "D03_GSE273677::RQC::PELO::CRISPRi",
+      "D03_GSE273677::GWAS::PNPLA3::CRISPRi",
+      "D03_GSE273677::GWAS::C17ORF58::CRISPRi",
+      "D03_GSE273677::GWAS::KLHL42::CRISPRi",
+      "D03_GSE273677::RQC::MAP3K20::CRISPRi",
+      "D03_GSE273677::GWAS::SND1::CRISPRi",
+      "D03_GSE273677::GWAS::SCTR::CRISPRi"
+    ],
+    "n_source_conditions": 42,
+    "split_membership": [
+      "development"
+    ],
+    "target_dataset_included": true,
+    "normalization_version": "cellgemma_v1_log1p_cp10k_19138_hgnc",
+    "vector_sha256": "e249c7a9d30dd839bdb3404ee4dbd775cf4416cc337f0d9ed3898ae84d35134e"
+  }
+]

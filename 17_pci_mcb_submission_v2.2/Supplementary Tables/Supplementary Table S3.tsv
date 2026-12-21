@@ -1,0 +1,11 @@
+Analysis_Tier	Allocation_Note	Metric	Transformers_n38_AAGAB_E2F7	vLLM_n129_EIF2AK2_ZNF79	Diff_TF_minus_vLLM	Test	p_value
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	obs_delta_L2_norm_balance	3.01394	3.10651	-0.09257	MC_Permutation_B5000	0.43531
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	EOS_rate	0.1579	0.1008	0.0571	Fisher_exact	0.38328
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	Contradiction_presence_rate	0.5	0.5891	-0.0891	Fisher_exact	0.35576
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	new_tokens	7268.31579	7563.89922	-295.58344	MC_Permutation_B5000	0.5201
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	valid_unique_genes	2064.92105	2141.17829	-76.25724	MC_Permutation_B5000	0.5037
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	same_sign_duplicates	1383.26316	1444.84496	-61.5818	MC_Permutation_B5000	0.53729
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	SP50_primary	0.01	0.01116	-0.00116	MC_Permutation_B5000	0.70746
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	CondDir50	0.52526	0.52868	-0.00342	MC_Permutation_B5000	0.84343
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	Pearson_r_official_decoder	0.00037	0.00722	-0.00685	MC_Permutation_B5000	0.29914
+PostConfirmatory_Observational_Audit	Nonrandom alphabetical batch split: TF (AAGAB-E2F7, n=38) vs vLLM (EIF2AK2-ZNF79, n=129)	RMSE_official_decoder	0.08312	0.08595	-0.00283	MC_Permutation_B5000	0.33473

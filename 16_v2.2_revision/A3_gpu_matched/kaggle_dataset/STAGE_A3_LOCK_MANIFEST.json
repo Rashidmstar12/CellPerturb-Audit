@@ -1,0 +1,85 @@
+{
+  "stage": "A3_gpu_matched_v2.2",
+  "timestamp_utc": "2026-12-18T17:02:13.608012+00:00",
+  "selection_seed": 20261218,
+  "outcome_blind": true,
+  "n_sealed_r5": 36,
+  "n_unique_sealed_targets": 36,
+  "n_c1smoke_dev": 10,
+  "n_total_prompts": 46,
+  "overlap_with_nb47_sealed6": [
+    "AKAP13",
+    "ANKRD36C"
+  ],
+  "strata_counts": {
+    "D03_GWAS": 6,
+    "D03_RQC": 6,
+    "D01_D1": 3,
+    "D01_D2": 3,
+    "D01_D3": 3,
+    "D01_D4": 3,
+    "D02_Ctrl": 6,
+    "D02_LPS": 6
+  },
+  "frozen_a100_engines_in_36": {
+    "transformers_bf16": 12,
+    "vllm_bf16": 24
+  },
+  "bundle_filename": "stage_a3_matched_36_r5_plus_10_dev_LEAKAGE_FREE.json",
+  "bundle_bytes": 722955,
+  "bundle_sha256": "9d10cdfc2184a05e6eca1d7c3db9d1984eafcfeacbe13265e223a23c98a6b9c2",
+  "selected_genes_by_stratum": {
+    "D03_GWAS": [
+      "ANKRD36C",
+      "MADD",
+      "PLCB3",
+      "RREB1",
+      "SGSM2",
+      "SLC30A8"
+    ],
+    "D03_RQC": [
+      "GCN1",
+      "HSP90B1",
+      "HSPA5",
+      "LTN1",
+      "RNF14",
+      "TRIP4"
+    ],
+    "D01_D1": [
+      "KIAA0408",
+      "MZF1",
+      "ZNF302"
+    ],
+    "D01_D2": [
+      "MBP",
+      "TBC1D2B",
+      "ZNF385B"
+    ],
+    "D01_D3": [
+      "CNNM3",
+      "PLCE1",
+      "VPS33B"
+    ],
+    "D01_D4": [
+      "AKAP13",
+      "BRMS1",
+      "GOLGA8B"
+    ],
+    "D02_Ctrl": [
+      "FUT2",
+      "JUN",
+      "MAP2K4",
+      "PDGFB",
+      "RPSA",
+      "TRAF2"
+    ],
+    "D02_LPS": [
+      "DPP10",
+      "E2F7",
+      "IKBKE",
+      "MICB",
+      "TLR10",
+      "UBE2N"
+    ]
+  }
+}

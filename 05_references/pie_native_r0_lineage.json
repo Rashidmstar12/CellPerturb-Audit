@@ -1,0 +1,15 @@
+{
+  "timestamp_utc": "2026-12-03T15:28:32.071219+00:00",
+  "source_hf_dataset": "arcinstitute/pie_replogle_nadig_essential",
+  "source_revision": "20c9faef76fc96fdc809871340bd93499413dfe7",
+  "scale_definition": "Exact PIE mean-per-cell log1p(CP10k) delta_p from Arc Institute preprocessed Replogle/Nadig essential dataset",
+  "n_genes": 6642,
+  "contexts": {
+    "hepg2": 1253,
+    "jurkat": 1439,
+    "k562": 1314,
+    "rpe1": 1453
+  },
+  "ref_R0_pie_native_mpc_sha256": "8f7b019415e37bce86fddb46eff8fa9f5ab0ef599817b7fb193dc4482e96804b",
+  "output_npz": "05_references/pie_native_r0_replogle_nadig_mpc.npz"
+}

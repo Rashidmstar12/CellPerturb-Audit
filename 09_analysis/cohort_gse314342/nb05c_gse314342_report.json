@@ -1,0 +1,109 @@
+{
+  "timestamp_utc": "2026-12-03T09:37:36.302260+00:00",
+  "dataset_id": "D01_GSE314342",
+  "elapsed_seconds": 1451.19,
+  "total_available_h5_files": 284,
+  "available_lanes_by_donor_state": {
+    "D1_Rest": 23,
+    "D1_Stim48hr": 24,
+    "D1_Stim8hr": 23,
+    "D2_Rest": 23,
+    "D2_Stim48hr": 24,
+    "D2_Stim8hr": 23,
+    "D3_Rest": 24,
+    "D3_Stim48hr": 24,
+    "D3_Stim8hr": 24,
+    "D4_Rest": 24,
+    "D4_Stim48hr": 24,
+    "D4_Stim8hr": 24
+  },
+  "n_streamed_lanes": 16,
+  "total_single_guide_cells_streamed": 1210758,
+  "n_shared_genes_kg": 17995,
+  "n_4donor_eligible_perts_ge30_each": 57,
+  "split_sizes": {
+    "development": 28,
+    "validation_benchmark": 10,
+    "sealed_final_test": 19
+  },
+  "strict_ntc_audit_passed": true,
+  "n_ntc_guides_verified": 994,
+  "axis_alignment_audit": [
+    {
+      "lane": "GSM9393851_CD4i_R2L01_D3_Rest_sample_filtered_feature_bc_matrix.h5",
+      "n_gex": 18130,
+      "same_gene_set_reordered": true,
+      "n_missing_from_initial_kg": 0,
+      "n_extra_in_kg": 0,
+      "sample_missing": [],
+      "sample_extra": []
+    },
+    {
+      "lane": "GSM9393851_CD4i_R2L01_D4_Rest_sample_filtered_feature_bc_matrix.h5",
+      "n_gex": 18130,
+      "same_gene_set_reordered": true,
+      "n_missing_from_initial_kg": 0,
+      "n_extra_in_kg": 0,
+      "sample_missing": [],
+      "sample_extra": []
+    }
+  ],
+  "baselines_D4_unseen_donor": [
+    {
+      "model_name": "B02_external_R0_crispri_mean",
+      "reference_level": "R0",
+      "n_val_conds_D4": 10,
+      "pearson_mean": -0.01845,
+      "pearson_sd": 0.10373,
+      "rmse_mean": 0.06772
+    },
+    {
+      "model_name": "B03_D123_context_mean_R1",
+      "reference_level": "R1",
+      "n_val_conds_D4": 10,
+      "pearson_mean": 0.01197,
+      "pearson_sd": 0.11439,
+      "rmse_mean": 0.07261
+    },
+    {
+      "model_name": "B03_D123_context_mean_R2",
+      "reference_level": "R2",
+      "n_val_conds_D4": 10,
+      "pearson_mean": -0.00416,
+      "pearson_sd": 0.05692,
+      "rmse_mean": 0.06113
+    },
+    {
+      "model_name": "B03_D123_context_mean_R3",
+      "reference_level": "R3",
+      "n_val_conds_D4": 10,
+      "pearson_mean": -0.00566,
+      "pearson_sd": 0.10157,
+      "rmse_mean": 0.06059
+    },
+    {
+      "model_name": "B03_D123_context_mean_R4",
+      "reference_level": "R4",
+      "n_val_conds_D4": 10,
+      "pearson_mean": -0.00301,
+      "pearson_sd": 0.13714,
+      "rmse_mean": 0.0592
+    },
+    {
+      "model_name": "B03_D123_context_mean_R5",
+      "reference_level": "R5",
+      "n_val_conds_D4": 10,
+      "pearson_mean": 0.00967,
+      "pearson_sd": 0.11424,
+      "rmse_mean": 0.05826
+    },
+    {
+      "model_name": "B04_same_pert_D123_to_D4_unseen_donor",
+      "reference_level": "S4_known_pert",
+      "n_val_conds_D4": 10,
+      "pearson_mean": 0.04171,
+      "pearson_sd": 0.05986,
+      "rmse_mean": 0.06676
+    }
+  ]
+}

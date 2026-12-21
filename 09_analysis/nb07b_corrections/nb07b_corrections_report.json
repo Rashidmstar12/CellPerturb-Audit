@@ -1,0 +1,162 @@
+{
+  "timestamp_utc": "2026-12-03T08:53:49.271744+00:00",
+  "dataset_id": "D03_GSE273677",
+  "reconciliation_counts": {
+    "development": 42,
+    "pilot_eval": 25,
+    "sealed_final_test": 22,
+    "validation": 10,
+    "EXCLUDED": 2
+  },
+  "feature_specification": [
+    "f0: target_gene_baseline_control_expr (EndoC-betaH1 NTC control expression of perturbed gene; pre-perturbation)",
+    "f1: external_k562_mean_delta_of_target_gene (from CellGemma decoders/k562; external)",
+    "f2: external_rpe1_mean_delta_of_target_gene (from CellGemma decoders/rpe1; external)",
+    "f3: external_hepg2_mean_delta_of_target_gene (from CellGemma decoders/hepg2; external)",
+    "f4: external_jurkat_mean_delta_of_target_gene (from CellGemma decoders/jurkat; external)",
+    "f5: library_indicator_GWAS (experimental assay covariate; pre-perturbation)",
+    "f6: library_indicator_RQC (experimental assay covariate; pre-perturbation)"
+  ],
+  "feature_leakage_audit": "ZERO observed post-perturbation outcomes enter features; all 7 features are strictly pre-perturbation control expression, external Replogle/Nadig decoder means, or assay library covariates.",
+  "metric_definitions": {
+    "gene_universe": "Identical 19,138 HGNC protein-coding genes shared between GSE273677 and CellGemma kg_sentences.json across ALL models and baselines.",
+    "deg_auprc_top100": "Binary labels = 1 for top-100 genes ranked by |delta_obs| per condition (chance prevalence = 100/19138 = 0.00523); prediction score = |delta_pred|.",
+    "pds_l1": "Perturbation Discrimination Score (L1): for condition i, fraction of N-1 other observed conditions j != i with strictly larger L1 distance to pred_i than obs_i (0.5 credit for ties). Constant/identical predictions across conditions yield exact chance PDS_L1 = 0.500."
+  },
+  "ridge_validation_tuning": {
+    "best_alpha": 1.0,
+    "grid": [
+      {
+        "alpha": 0.1,
+        "val_mean_pearson": 0.36638
+      },
+      {
+        "alpha": 1.0,
+        "val_mean_pearson": 0.3705
+      },
+      {
+        "alpha": 10.0,
+        "val_mean_pearson": 0.37008
+      },
+      {
+        "alpha": 50.0,
+        "val_mean_pearson": 0.34497
+      },
+      {
+        "alpha": 100.0,
+        "val_mean_pearson": 0.33107
+      },
+      {
+        "alpha": 500.0,
+        "val_mean_pearson": 0.31341
+      }
+    ]
+  },
+  "mlp_validation_tuning": {
+    "best_cfg": {
+      "hidden": [
+        32
+      ],
+      "alpha": 1.0
+    },
+    "grid": [
+      {
+        "hidden": "(32,)",
+        "alpha": 0.01,
+        "val_mean_pearson": 0.34988
+      },
+      {
+        "hidden": "(32,)",
+        "alpha": 0.1,
+        "val_mean_pearson": 0.35743
+      },
+      {
+        "hidden": "(32,)",
+        "alpha": 1.0,
+        "val_mean_pearson": 0.37304
+      },
+      {
+        "hidden": "(64, 32)",
+        "alpha": 0.01,
+        "val_mean_pearson": 0.34264
+      },
+      {
+        "hidden": "(64, 32)",
+        "alpha": 0.1,
+        "val_mean_pearson": 0.35709
+      },
+      {
+        "hidden": "(64, 32)",
+        "alpha": 1.0,
+        "val_mean_pearson": 0.34944
+      },
+      {
+        "hidden": "(128, 64)",
+        "alpha": 0.01,
+        "val_mean_pearson": 0.36704
+      },
+      {
+        "hidden": "(128, 64)",
+        "alpha": 0.1,
+        "val_mean_pearson": 0.36991
+      },
+      {
+        "hidden": "(128, 64)",
+        "alpha": 1.0,
+        "val_mean_pearson": 0.34878
+      }
+    ]
+  },
+  "pilot_mean_pearson": {
+    "B02_external_R0_crispri_mean": {
+      "mean": 0.06335,
+      "sd": 0.08764
+    },
+    "B03_context_mean_R5": {
+      "mean": 0.29999,
+      "sd": 0.14244
+    },
+    "B05_ridge_val_tuned_R5": {
+      "mean": 0.3623,
+      "sd": 0.11523
+    },
+    "B07_residual_mlp_val_tuned_R5": {
+      "mean": 0.35662,
+      "sd": 0.12135
+    }
+  },
+  "paired_bootstrap_comparisons": {
+    "B03_R5_minus_B02_R0": {
+      "n": 25,
+      "mean_diff": 0.23664,
+      "paired_sd": 0.11545,
+      "ci95_low": 0.19187,
+      "ci95_high": 0.28059,
+      "perm_p_two_sided": 0.0002
+    },
+    "B05_ridge_minus_B03_R5": {
+      "n": 25,
+      "mean_diff": 0.06231,
+      "paired_sd": 0.06626,
+      "ci95_low": 0.03591,
+      "ci95_high": 0.08678,
+      "perm_p_two_sided": 0.0004
+    },
+    "B07_mlp_minus_B03_R5": {
+      "n": 25,
+      "mean_diff": 0.05663,
+      "paired_sd": 0.06861,
+      "ci95_low": 0.03007,
+      "ci95_high": 0.08198,
+      "perm_p_two_sided": 0.0006
+    },
+    "B05_ridge_minus_B07_mlp": {
+      "n": 25,
+      "mean_diff": 0.00569,
+      "paired_sd": 0.015,
+      "ci95_low": 0.00021,
+      "ci95_high": 0.01158,
+      "perm_p_two_sided": 0.07159
+    }
+  }
+}

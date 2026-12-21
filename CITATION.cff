@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use the cellperturb-audit toolkit, four-layer evaluation framework, frozen predictions, or audit artifacts, please cite this work."
+title: "CellPerturb-Audit: A Validated Four-Layer Framework and Reliability Audit of Cellular Perturbation Models Across External Human Perturb-seq Cohorts"
+version: "2.2.1"
+date-released: "2026-12-20"
+doi: "10.5281/zenodo.25444253"
+repository-code: "https://github.com/Rashidmstar12/CellPerturb-Audit"
+type: software
+authors:
+  - family-names: "Kadayil"
+    given-names: "Rashid"
+    orcid: "https://orcid.org/0009-0009-6398-4557"
+    email: "rashidmstar@pondiuni.ac.in"
+    affiliation: "Department of Biotechnology, Pondicherry University, Puducherry, 605014, India"
+  - family-names: "Chanemougame"
+    given-names: "Sivaranjani"
+    orcid: "https://orcid.org/0009-0005-2014-5439"
+    email: "sivaranjanick4763@pondiuni.ac.in"
+    affiliation: "Department of Biotechnology, Pondicherry University, Puducherry, 605014, India"
+keywords:
+  - single-cell transcriptomics
+  - Perturb-seq
+  - CRISPRi
+  - cellular perturbation prediction
+  - CellGemma
+  - PIE
+  - STATE
+  - benchmark auditing
+  - calibrated metrics
+  - reproducibility
+license: MIT
+abstract: >
+  CellPerturb-Audit is a validated, model-agnostic four-layer reliability audit toolkit and
+  external evaluation of cellular perturbation prediction models (CellGemma-E4B, PIE, and STATE)
+  across three non-cancer human Perturb-seq cohorts: EndoC-betaH1 beta cells (GSE273677),
+  four-donor primary human CD4+ T cells under leave-one-donor-out evaluation (GSE314342), and
+  resting/LPS primary human macrophages (GSE327644). Version 2.2.1 packages the reusable
+  cellperturb-audit Python library and CLI and adds post-confirmatory framework validation controls
+  (C1-C6), supervision-asymmetry controls, four-donor replicate-aware DE dissection, matched
+  full-8,192-token greedy versus sampled runs, and Systema/calibrated-metric evaluations with
+  bracketed CIs, strict per-donor LODO C6 controls, full 52-row decoder output, and standalone verification.

@@ -1,0 +1,820 @@
+{
+  "timestamp_utc": "2026-12-04T16:12:44.604417+00:00",
+  "notebook": "NB33_statistical_and_multiplicity_audit",
+  "global_bh_fdr_primary_in_modality_CRISPRi": {
+    "D03::CG_vs_Ridge": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0004
+    },
+    "D03::CG_vs_PureNull": {
+      "perm_p": 0.0024,
+      "global_bh_fdr_q": 0.0024
+    },
+    "D01::CG_vs_Ridge": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0004
+    },
+    "D01::CG_vs_PureNull": {
+      "perm_p": 0.0004,
+      "global_bh_fdr_q": 0.00053
+    }
+  },
+  "global_bh_fdr_cross_modality_KO_arm": {
+    "D02_Ctrl::CG_vs_Ridge": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    },
+    "D02_Ctrl::CG_vs_PureNull": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    },
+    "D02_LPS::CG_vs_Ridge": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    },
+    "D02_LPS::CG_vs_PureNull": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    },
+    "D02_Pooled::CG_vs_Ridge": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    },
+    "D02_Pooled::CG_vs_PureNull": {
+      "perm_p": 0.0002,
+      "global_bh_fdr_q": 0.0002
+    }
+  },
+  "in_modality_CRISPRi_meta_summary_CG_minus_Ridge_SP50": {
+    "cohorts": [
+      "D03",
+      "D01"
+    ],
+    "fixed_effects_diff": -0.05978,
+    "fixed_effects_se": 0.00251,
+    "fixed_effects_ci95": [
+      -0.06469,
+      -0.05487
+    ],
+    "cochran_Q": 11.642,
+    "tau2_dersimonian_laird": 0.000711,
+    "random_effects_diff": -0.07602,
+    "random_effects_se": 0.01966,
+    "random_effects_ci95": [
+      -0.11456,
+      -0.03749
+    ]
+  },
+  "slices": {
+    "D03": {
+      "modality_arm": "CRISPRi_in_modality_primary",
+      "n_observations": 22,
+      "n_clusters": 22,
+      "SP50_CellGemma_minus_Ridge": {
+        "cluster_equal_weighted": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00909,
+          "mean_b": 0.10636,
+          "mean_diff": -0.09727,
+          "se_matched_to_estimand": 0.01127,
+          "approx_t_ci95_halfwidth": 0.02343,
+          "ci95_low": -0.11909,
+          "ci95_high": -0.07636,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00909,
+          "mean_b": 0.10636,
+          "mean_diff": -0.09727,
+          "se_matched_to_estimand": 0.01127,
+          "approx_t_ci95_halfwidth": 0.02343,
+          "ci95_low": -0.11909,
+          "ci95_high": -0.07636,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 22,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": -0.097273,
+          "cluster_median_diff": -0.08,
+          "cluster_se": 0.011266,
+          "paired_t_ci95": [
+            -0.120701,
+            -0.073844
+          ],
+          "cluster_skewness": -0.6581,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "SP50_CellGemma_minus_PureNull": {
+        "cluster_equal_weighted": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00909,
+          "mean_b": 0.00127,
+          "mean_diff": 0.00782,
+          "se_matched_to_estimand": 0.00217,
+          "approx_t_ci95_halfwidth": 0.00451,
+          "ci95_low": 0.00333,
+          "ci95_high": 0.01153,
+          "mc_perm_p_two_sided": 0.0024
+        },
+        "observation_weighted": {
+          "n_total": 22,
+          "n_valid_pairs": 22,
+          "n_clusters": 22,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00909,
+          "mean_b": 0.00127,
+          "mean_diff": 0.00782,
+          "se_matched_to_estimand": 0.00217,
+          "approx_t_ci95_halfwidth": 0.00451,
+          "ci95_low": 0.00333,
+          "ci95_high": 0.01153,
+          "mc_perm_p_two_sided": 0.0024
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 22,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": 0.007825,
+          "cluster_median_diff": -0.00094,
+          "cluster_se": 0.00217,
+          "paired_t_ci95": [
+            0.003311,
+            0.012338
+          ],
+          "cluster_skewness": 0.1825,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 0.120677
+        }
+      },
+      "Layer4_Pearson_CellGemma_minus_B03_R5_diagnostics": {
+        "n_clusters": 22,
+        "mean_cluster_size": 1.0,
+        "cluster_mean_diff": -0.271583,
+        "cluster_median_diff": -0.24218,
+        "cluster_se": 0.032844,
+        "paired_t_ci95": [
+          -0.339885,
+          -0.203281
+        ],
+        "cluster_skewness": -0.0085,
+        "icc_oneway_random": null,
+        "design_effect_deff": 1.0,
+        "wilcoxon_signed_rank_p": 1e-06
+      }
+    },
+    "D01": {
+      "modality_arm": "CRISPRi_in_modality_primary_TrackS4b",
+      "n_observations": 240,
+      "n_clusters": 60,
+      "SP50_CellGemma_minus_Ridge": {
+        "cluster_equal_weighted": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00317,
+          "mean_b": 0.061,
+          "mean_diff": -0.05783,
+          "se_matched_to_estimand": 0.00257,
+          "approx_t_ci95_halfwidth": 0.00514,
+          "ci95_low": -0.06258,
+          "ci95_high": -0.05283,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00317,
+          "mean_b": 0.061,
+          "mean_diff": -0.05783,
+          "se_matched_to_estimand": 0.00257,
+          "approx_t_ci95_halfwidth": 0.00514,
+          "ci95_low": -0.06258,
+          "ci95_high": -0.05283,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 60,
+          "mean_cluster_size": 4.0,
+          "cluster_mean_diff": -0.057833,
+          "cluster_median_diff": -0.06,
+          "cluster_se": 0.002569,
+          "paired_t_ci95": [
+            -0.062974,
+            -0.052692
+          ],
+          "cluster_skewness": 0.0862,
+          "icc_oneway_random": 0.01985,
+          "design_effect_deff": 1.0596,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "SP50_CellGemma_minus_PureNull": {
+        "cluster_equal_weighted": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00317,
+          "mean_b": 0.00084,
+          "mean_diff": 0.00233,
+          "se_matched_to_estimand": 0.00079,
+          "approx_t_ci95_halfwidth": 0.00157,
+          "ci95_low": 0.00095,
+          "ci95_high": 0.004,
+          "mc_perm_p_two_sided": 0.0004
+        },
+        "observation_weighted": {
+          "n_total": 240,
+          "n_valid_pairs": 240,
+          "n_clusters": 60,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            4,
+            4
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.00317,
+          "mean_b": 0.00084,
+          "mean_diff": 0.00233,
+          "se_matched_to_estimand": 0.00079,
+          "approx_t_ci95_halfwidth": 0.00157,
+          "ci95_low": 0.00095,
+          "ci95_high": 0.004,
+          "mc_perm_p_two_sided": 0.0004
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 60,
+          "mean_cluster_size": 4.0,
+          "cluster_mean_diff": 0.002326,
+          "cluster_median_diff": -0.000392,
+          "cluster_se": 0.000785,
+          "paired_t_ci95": [
+            0.000754,
+            0.003898
+          ],
+          "cluster_skewness": 3.4839,
+          "icc_oneway_random": 0.186,
+          "design_effect_deff": 1.558,
+          "wilcoxon_signed_rank_p": 0.066794
+        }
+      },
+      "Layer4_Pearson_CellGemma_minus_B03_R5_diagnostics": {
+        "n_clusters": 60,
+        "mean_cluster_size": 4.0,
+        "cluster_mean_diff": -0.003379,
+        "cluster_median_diff": -0.007049,
+        "cluster_se": 0.005328,
+        "paired_t_ci95": [
+          -0.01404,
+          0.007281
+        ],
+        "cluster_skewness": 2.1446,
+        "icc_oneway_random": 0.08171,
+        "design_effect_deff": 1.2451,
+        "wilcoxon_signed_rank_p": 0.02382
+      }
+    },
+    "D02_Ctrl": {
+      "modality_arm": "CRISPR_KO_cross_modality_stress_arm",
+      "n_observations": 167,
+      "n_clusters": 167,
+      "SP50_CellGemma_minus_Ridge": {
+        "cluster_equal_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01593,
+          "mean_b": 0.08024,
+          "mean_diff": -0.06431,
+          "se_matched_to_estimand": 0.00347,
+          "approx_t_ci95_halfwidth": 0.00685,
+          "ci95_low": -0.0709,
+          "ci95_high": -0.05749,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01593,
+          "mean_b": 0.08024,
+          "mean_diff": -0.06431,
+          "se_matched_to_estimand": 0.00347,
+          "approx_t_ci95_halfwidth": 0.00685,
+          "ci95_low": -0.0709,
+          "ci95_high": -0.05749,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": -0.064311,
+          "cluster_median_diff": -0.06,
+          "cluster_se": 0.003469,
+          "paired_t_ci95": [
+            -0.071161,
+            -0.057461
+          ],
+          "cluster_skewness": -0.1249,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "SP50_CellGemma_minus_PureNull": {
+        "cluster_equal_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01593,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01455,
+          "se_matched_to_estimand": 0.00181,
+          "approx_t_ci95_halfwidth": 0.00357,
+          "ci95_low": 0.01131,
+          "ci95_high": 0.01814,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01593,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01455,
+          "se_matched_to_estimand": 0.00181,
+          "approx_t_ci95_halfwidth": 0.00357,
+          "ci95_low": 0.01131,
+          "ci95_high": 0.01814,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": 0.014552,
+          "cluster_median_diff": -0.00112,
+          "cluster_se": 0.001808,
+          "paired_t_ci95": [
+            0.010983,
+            0.018121
+          ],
+          "cluster_skewness": 2.2878,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 6e-06
+        }
+      },
+      "Layer4_Pearson_CellGemma_minus_B03_R5_diagnostics": {
+        "n_clusters": 167,
+        "mean_cluster_size": 1.0,
+        "cluster_mean_diff": -0.099118,
+        "cluster_median_diff": -0.096037,
+        "cluster_se": 0.007705,
+        "paired_t_ci95": [
+          -0.114331,
+          -0.083905
+        ],
+        "cluster_skewness": 0.4716,
+        "icc_oneway_random": null,
+        "design_effect_deff": 1.0,
+        "wilcoxon_signed_rank_p": 0.0
+      }
+    },
+    "D02_LPS": {
+      "modality_arm": "CRISPR_KO_cross_modality_stress_arm",
+      "n_observations": 167,
+      "n_clusters": 167,
+      "SP50_CellGemma_minus_Ridge": {
+        "cluster_equal_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.09485,
+          "mean_diff": -0.07749,
+          "se_matched_to_estimand": 0.00478,
+          "approx_t_ci95_halfwidth": 0.00945,
+          "ci95_low": -0.08671,
+          "ci95_high": -0.06814,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.09485,
+          "mean_diff": -0.07749,
+          "se_matched_to_estimand": 0.00478,
+          "approx_t_ci95_halfwidth": 0.00945,
+          "ci95_low": -0.08671,
+          "ci95_high": -0.06814,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": -0.077485,
+          "cluster_median_diff": -0.06,
+          "cluster_se": 0.004784,
+          "paired_t_ci95": [
+            -0.086931,
+            -0.068039
+          ],
+          "cluster_skewness": -0.5735,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "SP50_CellGemma_minus_PureNull": {
+        "cluster_equal_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01598,
+          "se_matched_to_estimand": 0.00187,
+          "approx_t_ci95_halfwidth": 0.00369,
+          "ci95_low": 0.01251,
+          "ci95_high": 0.01981,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 167,
+          "n_valid_pairs": 167,
+          "n_clusters": 167,
+          "is_clustered": false,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            1,
+            1
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01737,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01598,
+          "se_matched_to_estimand": 0.00187,
+          "approx_t_ci95_halfwidth": 0.00369,
+          "ci95_low": 0.01251,
+          "ci95_high": 0.01981,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 1.0,
+          "cluster_mean_diff": 0.015983,
+          "cluster_median_diff": -0.00104,
+          "cluster_se": 0.00187,
+          "paired_t_ci95": [
+            0.012291,
+            0.019675
+          ],
+          "cluster_skewness": 2.0398,
+          "icc_oneway_random": null,
+          "design_effect_deff": 1.0,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "Layer4_Pearson_CellGemma_minus_B03_R5_diagnostics": {
+        "n_clusters": 167,
+        "mean_cluster_size": 1.0,
+        "cluster_mean_diff": -0.097639,
+        "cluster_median_diff": -0.108498,
+        "cluster_se": 0.00825,
+        "paired_t_ci95": [
+          -0.113927,
+          -0.08135
+        ],
+        "cluster_skewness": -0.0998,
+        "icc_oneway_random": null,
+        "design_effect_deff": 1.0,
+        "wilcoxon_signed_rank_p": 0.0
+      }
+    },
+    "D02_Pooled": {
+      "modality_arm": "CRISPR_KO_cross_modality_stress_arm",
+      "n_observations": 334,
+      "n_clusters": 167,
+      "SP50_CellGemma_minus_Ridge": {
+        "cluster_equal_weighted": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01665,
+          "mean_b": 0.08754,
+          "mean_diff": -0.0709,
+          "se_matched_to_estimand": 0.00303,
+          "approx_t_ci95_halfwidth": 0.00598,
+          "ci95_low": -0.07671,
+          "ci95_high": -0.06497,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01665,
+          "mean_b": 0.08754,
+          "mean_diff": -0.0709,
+          "se_matched_to_estimand": 0.00303,
+          "approx_t_ci95_halfwidth": 0.00598,
+          "ci95_low": -0.07671,
+          "ci95_high": -0.06497,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 2.0,
+          "cluster_mean_diff": -0.070898,
+          "cluster_median_diff": -0.07,
+          "cluster_se": 0.003028,
+          "paired_t_ci95": [
+            -0.076876,
+            -0.06492
+          ],
+          "cluster_skewness": -0.1587,
+          "icc_oneway_random": 0.03753,
+          "design_effect_deff": 1.0375,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "SP50_CellGemma_minus_PureNull": {
+        "cluster_equal_weighted": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "cluster_equal_weighted",
+          "se_method": "cluster_mean_sd_over_sqrt_C",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01665,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01526,
+          "se_matched_to_estimand": 0.00145,
+          "approx_t_ci95_halfwidth": 0.00286,
+          "ci95_low": 0.01263,
+          "ci95_high": 0.0182,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "observation_weighted": {
+          "n_total": 334,
+          "n_valid_pairs": 334,
+          "n_clusters": 167,
+          "is_clustered": true,
+          "unequal_cluster_sizes": false,
+          "cluster_size_min_max": [
+            2,
+            2
+          ],
+          "estimand": "observation_weighted",
+          "se_method": "exact_linearized_ratio_cluster_SE",
+          "test_type": "monte_carlo_cluster_sign_flip_permutation",
+          "symmetry_assumption": "Valid under exchangeability/symmetry of cluster-level paired differences around zero under H0.",
+          "n_resamples": 5000,
+          "mean_a": 0.01665,
+          "mean_b": 0.00138,
+          "mean_diff": 0.01526,
+          "se_matched_to_estimand": 0.00145,
+          "approx_t_ci95_halfwidth": 0.00286,
+          "ci95_low": 0.01263,
+          "ci95_high": 0.0182,
+          "mc_perm_p_two_sided": 0.0002
+        },
+        "diagnostics_tCI_ICC_DEFF_wilcoxon": {
+          "n_clusters": 167,
+          "mean_cluster_size": 2.0,
+          "cluster_mean_diff": 0.015262,
+          "cluster_median_diff": 0.00869,
+          "cluster_se": 0.00145,
+          "paired_t_ci95": [
+            0.0124,
+            0.018125
+          ],
+          "cluster_skewness": 2.0528,
+          "icc_oneway_random": 0.24157,
+          "design_effect_deff": 1.2416,
+          "wilcoxon_signed_rank_p": 0.0
+        }
+      },
+      "Layer4_Pearson_CellGemma_minus_B03_R5_diagnostics": {
+        "n_clusters": 167,
+        "mean_cluster_size": 2.0,
+        "cluster_mean_diff": -0.098378,
+        "cluster_median_diff": -0.095348,
+        "cluster_se": 0.006179,
+        "paired_t_ci95": [
+          -0.110577,
+          -0.086179
+        ],
+        "cluster_skewness": 0.1565,
+        "icc_oneway_random": 0.20105,
+        "design_effect_deff": 1.2011,
+        "wilcoxon_signed_rank_p": 0.0
+      }
+    }
+  }
+}

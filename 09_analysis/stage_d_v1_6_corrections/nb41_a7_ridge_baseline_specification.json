@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-12-04T18:06:31.068700+00:00",
+  "notebook": "NB41_A7_ridge_baseline_exact_specification",
+  "baseline_description": "Low-dimensional, target-context-trained linear Ridge regression baseline (sklearn Ridge, alpha=1.0, fit_intercept=True) predicting residual perturbation response relative to the clipped R5 reference vector.",
+  "information_access_disclosure": "IMPORTANT COMPARATOR DISTINCTION: B05_Ridge is trained on individual within-context development perturbation outcomes (X_dev -> dev_delta - ref_R5_eff) and therefore observes individual target-level outcome pairs from the target cell context's development split (strictly disjoint from sealed test targets and, in D01, from the held-out donor). By contrast, CellGemma R5 receives only the aggregate context mean-shift vector (R5) in its prompt without individual development target outcomes, and PIE and STATE operate zero-shot without target-context perturbation outcomes.",
+  "cohorts": {
+    "D03_GSE273677": {
+      "n_dev_training_conditions": 42,
+      "feature_matrix_columns": 7,
+      "nonconstant_features_excl_intercept": 6,
+      "feature_list": [
+        "ctrl_target_expr_pb",
+        "ext_k562_target_mean_delta",
+        "ext_rpe1_target_mean_delta",
+        "ext_hepg2_target_mean_delta",
+        "ext_jurkat_target_mean_delta",
+        "onehot_lib_GWAS",
+        "onehot_lib_RQC"
+      ],
+      "fit_scope": "Pooled across D03 development conditions (GWAS + RQC libraries) with library one-hot indicators"
+    },
+    "D02_GSE327644_Ctrl": {
+      "n_dev_training_conditions": 277,
+      "feature_matrix_columns": 6,
+      "nonconstant_features_excl_intercept": 5,
+      "feature_list": [
+        "ctrl_target_expr_pb_Ctrl",
+        "ext_k562_target_mean_delta",
+        "ext_rpe1_target_mean_delta",
+        "ext_hepg2_target_mean_delta",
+        "ext_jurkat_target_mean_delta",
+        "constant_state_Ctrl_absorbed_by_intercept"
+      ],
+      "fit_scope": "Fit separately on 277 Ctrl development targets"
+    },
+    "D02_GSE327644_LPS": {
+      "n_dev_training_conditions": 277,
+      "feature_matrix_columns": 6,
+      "nonconstant_features_excl_intercept": 5,
+      "feature_list": [
+        "ctrl_target_expr_pb_LPS",
+        "ext_k562_target_mean_delta",
+        "ext_rpe1_target_mean_delta",
+        "ext_hepg2_target_mean_delta",
+        "ext_jurkat_target_mean_delta",
+        "constant_state_LPS_absorbed_by_intercept"
+      ],
+      "fit_scope": "Fit separately on 277 LPS development targets"
+    },
+    "D01_GSE314342_TrackS4b_LODO": {
+      "n_dev_training_conditions_per_holdout_donor": 935,
+      "feature_matrix_columns": 6,
+      "nonconstant_features_excl_intercept": 5,
+      "feature_list": [
+        "ctrl_target_expr_pb_donor",
+        "ext_k562_target_mean_delta",
+        "ext_rpe1_target_mean_delta",
+        "ext_hepg2_target_mean_delta",
+        "ext_jurkat_target_mean_delta",
+        "constant_state_Rest_absorbed_by_intercept"
+      ],
+      "fit_scope": "Fit per held-out donor on 3-donor-averaged development outcomes of disjoint development targets (strictly excluding both held-out donor and frozen 60 blind targets)"
+    }
+  }
+}

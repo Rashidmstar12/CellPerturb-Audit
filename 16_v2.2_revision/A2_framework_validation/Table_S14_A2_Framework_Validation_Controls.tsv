@@ -1,0 +1,113 @@
+cohort	control	setting	metric	value	aux_zscore	aux_pearson_r
+D03	C1_Reference_Only	R5_eff_only	SP50_raw	0.0	0.0	0.28928
+D03	C2_Identity_Shuffle	Ridge_100perm	SP50_raw_vs_shuf	0.06998	0.0006	0.658
+D03	C2_Identity_Shuffle	CellGemma_100perm	SP50_raw_vs_shuf	0.00634	0.00068	
+D03	C3a_Planted_TopK	K=0	SP50_raw	0.0	0.0	0.0
+D03	C3a_Planted_TopK	K=5	SP50_raw	0.1	0.1	0.1
+D03	C3a_Planted_TopK	K=10	SP50_raw	0.2	0.2	0.2
+D03	C3a_Planted_TopK	K=25	SP50_raw	0.5	0.5	0.5
+D03	C3a_Planted_TopK	K=50	SP50_raw	1.0	1.0	1.0
+D03	C3b_Continuous_Injection	alpha=0.00	SP50_raw	0.11545	0.07091	0.11062
+D03	C3b_Continuous_Injection	alpha=0.05	SP50_raw	0.12455	0.07727	0.16436
+D03	C3b_Continuous_Injection	alpha=0.10	SP50_raw	0.13909	0.08182	0.22181
+D03	C3b_Continuous_Injection	alpha=0.25	SP50_raw	0.23545	0.16364	0.41017
+D03	C3b_Continuous_Injection	alpha=0.50	SP50_raw	0.45545	0.46182	0.72899
+D03	C3b_Continuous_Injection	alpha=1.00	SP50_raw	1.0	1.0	1.0
+D03	C4_Sign_Reversal	Oracle_orig_vs_rev	SP50_raw	1.0	0.0	1.0
+D03	C4_Sign_Reversal	Ridge_orig_vs_rev	SP50_raw	0.10636	0.03182	0.13818
+D03	C4_Sign_Reversal	CellGemma_orig_vs_rev	SP50_raw	0.00909	0.01364	0.52852
+D03	C5_Truncation	L=5	Oracle_SP50_and_CG_SP50	0.1	0.00182	0.05091
+D03	C5_Truncation	L=10	Oracle_SP50_and_CG_SP50	0.2	0.00182	0.09273
+D03	C5_Truncation	L=25	Oracle_SP50_and_CG_SP50	0.5	0.00364	0.23091
+D03	C5_Truncation	L=50	Oracle_SP50_and_CG_SP50	1.0	0.00909	0.47091
+D03	C5_Truncation	L=100	Oracle_SP50_and_CG_SP50	1.0	0.00909	0.47091
+D03	C5_Truncation	L=500	Oracle_SP50_and_CG_SP50	1.0	0.00909	0.47091
+D03	C5_Truncation	L=2000	Oracle_SP50_and_CG_SP50	1.0	0.00909	0.47091
+D03	C6_Variance_Matched_Random	uniform_random	SP50_raw	0.00111	0.00098	
+D03	C6_Variance_Matched_Random	var_proportional	SP50_raw	0.0236	0.00022	
+D03	C6_Variance_Matched_Random	top50_hvg_rand_sign	SP50_raw	0.13802	0.00038	
+D03	C6_Variance_Matched_Random	gaussian_var_matched	SP50_raw	0.06947	0.0012	
+D01	C1_Reference_Only	R5_eff_only	SP50_raw	0.0	0.0	0.04392
+D01	C2_Identity_Shuffle	Ridge_100perm	SP50_raw_vs_shuf	0.06228	0.00121	1.0209
+D01	C2_Identity_Shuffle	CellGemma_100perm	SP50_raw_vs_shuf	0.00291	0.00126	
+D01	C3a_Planted_TopK	K=0	SP50_raw	0.0	0.0	0.0
+D01	C3a_Planted_TopK	K=5	SP50_raw	0.1	0.1	0.1
+D01	C3a_Planted_TopK	K=10	SP50_raw	0.2	0.2	0.2
+D01	C3a_Planted_TopK	K=25	SP50_raw	0.5	0.5	0.5
+D01	C3a_Planted_TopK	K=50	SP50_raw	1.0	1.0	1.0
+D01	C3b_Continuous_Injection	alpha=0.00	SP50_raw	0.07592	0.02942	0.01123
+D01	C3b_Continuous_Injection	alpha=0.05	SP50_raw	0.08542	0.03567	0.06479
+D01	C3b_Continuous_Injection	alpha=0.10	SP50_raw	0.10075	0.05967	0.12354
+D01	C3b_Continuous_Injection	alpha=0.25	SP50_raw	0.17042	0.17642	0.32844
+D01	C3b_Continuous_Injection	alpha=0.50	SP50_raw	0.41833	0.50058	0.70161
+D01	C3b_Continuous_Injection	alpha=1.00	SP50_raw	1.0	1.0	1.0
+D01	C4_Sign_Reversal	Oracle_orig_vs_rev	SP50_raw	1.0	0.0	1.0
+D01	C4_Sign_Reversal	Ridge_orig_vs_rev	SP50_raw	0.061	0.05783	0.11883
+D01	C4_Sign_Reversal	CellGemma_orig_vs_rev	SP50_raw	0.00317	0.00225	0.58435
+D01	C5_Truncation	L=5	Oracle_SP50_and_CG_SP50	0.1	0.001	0.04017
+D01	C5_Truncation	L=10	Oracle_SP50_and_CG_SP50	0.2	0.0015	0.07208
+D01	C5_Truncation	L=25	Oracle_SP50_and_CG_SP50	0.5	0.00225	0.14192
+D01	C5_Truncation	L=50	Oracle_SP50_and_CG_SP50	1.0	0.00317	0.22533
+D01	C5_Truncation	L=100	Oracle_SP50_and_CG_SP50	1.0	0.00317	0.22533
+D01	C5_Truncation	L=500	Oracle_SP50_and_CG_SP50	1.0	0.00317	0.22533
+D01	C5_Truncation	L=2000	Oracle_SP50_and_CG_SP50	1.0	0.00317	0.22533
+D01	C6_Variance_Matched_Random	uniform_random	SP50_raw	0.00142	0.00146	
+D01	C6_Variance_Matched_Random	var_proportional	SP50_raw	0.01632	0.00029	
+D01	C6_Variance_Matched_Random	top50_hvg_rand_sign	SP50_raw	0.12048	0.00071	
+D01	C6_Variance_Matched_Random	gaussian_var_matched	SP50_raw	0.06232	0.00142	
+D02_Ctrl	C1_Reference_Only	R5_eff_only	SP50_raw	0.0	0.0	0.10805
+D02_Ctrl	C2_Identity_Shuffle	Ridge_100perm	SP50_raw_vs_shuf	0.08297	0.00208	1.034
+D02_Ctrl	C2_Identity_Shuffle	CellGemma_100perm	SP50_raw_vs_shuf	0.01663	0.00081	
+D02_Ctrl	C3a_Planted_TopK	K=0	SP50_raw	0.0	0.0	0.0
+D02_Ctrl	C3a_Planted_TopK	K=5	SP50_raw	0.1	0.1	0.1
+D02_Ctrl	C3a_Planted_TopK	K=10	SP50_raw	0.2	0.2	0.2
+D02_Ctrl	C3a_Planted_TopK	K=25	SP50_raw	0.5	0.5	0.5
+D02_Ctrl	C3a_Planted_TopK	K=50	SP50_raw	1.0	1.0	1.0
+D02_Ctrl	C3b_Continuous_Injection	alpha=0.00	SP50_raw	0.09749	0.02886	0.03158
+D02_Ctrl	C3b_Continuous_Injection	alpha=0.05	SP50_raw	0.10766	0.03162	0.08504
+D02_Ctrl	C3b_Continuous_Injection	alpha=0.10	SP50_raw	0.12084	0.0394	0.14352
+D02_Ctrl	C3b_Continuous_Injection	alpha=0.25	SP50_raw	0.1879	0.13569	0.34655
+D02_Ctrl	C3b_Continuous_Injection	alpha=0.50	SP50_raw	0.40311	0.48862	0.71264
+D02_Ctrl	C3b_Continuous_Injection	alpha=1.00	SP50_raw	1.0	1.0	1.0
+D02_Ctrl	C4_Sign_Reversal	Oracle_orig_vs_rev	SP50_raw	1.0	0.0	1.0
+D02_Ctrl	C4_Sign_Reversal	Ridge_orig_vs_rev	SP50_raw	0.08024	0.0788	0.15904
+D02_Ctrl	C4_Sign_Reversal	CellGemma_orig_vs_rev	SP50_raw	0.01593	0.01341	0.50923
+D02_Ctrl	C5_Truncation	L=5	Oracle_SP50_and_CG_SP50	0.1	0.00359	0.05042
+D02_Ctrl	C5_Truncation	L=10	Oracle_SP50_and_CG_SP50	0.2	0.00515	0.1012
+D02_Ctrl	C5_Truncation	L=25	Oracle_SP50_and_CG_SP50	0.5	0.01054	0.24671
+D02_Ctrl	C5_Truncation	L=50	Oracle_SP50_and_CG_SP50	1.0	0.01593	0.49066
+D02_Ctrl	C5_Truncation	L=100	Oracle_SP50_and_CG_SP50	1.0	0.01593	0.49066
+D02_Ctrl	C5_Truncation	L=500	Oracle_SP50_and_CG_SP50	1.0	0.01593	0.49066
+D02_Ctrl	C5_Truncation	L=2000	Oracle_SP50_and_CG_SP50	1.0	0.01593	0.49066
+D02_Ctrl	C6_Variance_Matched_Random	uniform_random	SP50_raw	0.00129	0.00132	
+D02_Ctrl	C6_Variance_Matched_Random	var_proportional	SP50_raw	0.02386	0.0002	
+D02_Ctrl	C6_Variance_Matched_Random	top50_hvg_rand_sign	SP50_raw	0.16152	0.00055	
+D02_Ctrl	C6_Variance_Matched_Random	gaussian_var_matched	SP50_raw	0.08221	0.00164	
+D02_LPS	C1_Reference_Only	R5_eff_only	SP50_raw	0.0	0.0	0.10972
+D02_LPS	C2_Identity_Shuffle	Ridge_100perm	SP50_raw_vs_shuf	0.09172	0.00196	0.967
+D02_LPS	C2_Identity_Shuffle	CellGemma_100perm	SP50_raw_vs_shuf	0.0187	0.00108	
+D02_LPS	C3a_Planted_TopK	K=0	SP50_raw	0.0	0.0	0.0
+D02_LPS	C3a_Planted_TopK	K=5	SP50_raw	0.1	0.1	0.1
+D02_LPS	C3a_Planted_TopK	K=10	SP50_raw	0.2	0.2	0.2
+D02_LPS	C3a_Planted_TopK	K=25	SP50_raw	0.5	0.5	0.5
+D02_LPS	C3a_Planted_TopK	K=50	SP50_raw	1.0	1.0	1.0
+D02_LPS	C3b_Continuous_Injection	alpha=0.00	SP50_raw	0.09725	0.02323	0.02069
+D02_LPS	C3b_Continuous_Injection	alpha=0.05	SP50_raw	0.10922	0.02599	0.07499
+D02_LPS	C3b_Continuous_Injection	alpha=0.10	SP50_raw	0.12371	0.0315	0.13439
+D02_LPS	C3b_Continuous_Injection	alpha=0.25	SP50_raw	0.20479	0.12826	0.34005
+D02_LPS	C3b_Continuous_Injection	alpha=0.50	SP50_raw	0.42814	0.47964	0.70794
+D02_LPS	C3b_Continuous_Injection	alpha=1.00	SP50_raw	1.0	1.0	1.0
+D02_LPS	C4_Sign_Reversal	Oracle_orig_vs_rev	SP50_raw	1.0	0.0	1.0
+D02_LPS	C4_Sign_Reversal	Ridge_orig_vs_rev	SP50_raw	0.09485	0.08707	0.18192
+D02_LPS	C4_Sign_Reversal	CellGemma_orig_vs_rev	SP50_raw	0.01737	0.01892	0.50872
+D02_LPS	C5_Truncation	L=5	Oracle_SP50_and_CG_SP50	0.1	0.00335	0.04707
+D02_LPS	C5_Truncation	L=10	Oracle_SP50_and_CG_SP50	0.2	0.00563	0.09533
+D02_LPS	C5_Truncation	L=25	Oracle_SP50_and_CG_SP50	0.5	0.01042	0.24347
+D02_LPS	C5_Truncation	L=50	Oracle_SP50_and_CG_SP50	1.0	0.01737	0.49114
+D02_LPS	C5_Truncation	L=100	Oracle_SP50_and_CG_SP50	1.0	0.01737	0.49114
+D02_LPS	C5_Truncation	L=500	Oracle_SP50_and_CG_SP50	1.0	0.01737	0.49114
+D02_LPS	C5_Truncation	L=2000	Oracle_SP50_and_CG_SP50	1.0	0.01737	0.49114
+D02_LPS	C6_Variance_Matched_Random	uniform_random	SP50_raw	0.00134	0.00127	
+D02_LPS	C6_Variance_Matched_Random	var_proportional	SP50_raw	0.02729	0.00022	
+D02_LPS	C6_Variance_Matched_Random	top50_hvg_rand_sign	SP50_raw	0.17152	0.00049	
+D02_LPS	C6_Variance_Matched_Random	gaussian_var_matched	SP50_raw	0.09206	0.00152	

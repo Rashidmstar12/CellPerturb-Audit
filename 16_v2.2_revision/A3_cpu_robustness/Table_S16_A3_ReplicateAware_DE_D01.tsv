@@ -1,0 +1,9 @@
+de_label_definition	n_positive_pairs	prevalence_pct	PIE_abs_dp_AUPRC	PIE_abs_dp_fold_enr	PIE_pDE_AUPRC	PIE_pDE_fold_enr	External_R0_abs_AUPRC	External_R0_abs_fold_enr	Ridge_R5_abs_AUPRC	Ridge_R5_abs_fold_enr	PIE_cond_log2FC_spearman_rho
+CellLevel_Wilcoxon_any1of4	43912	4.1162	0.07152	1.74	0.03329	0.81	0.05278	1.28	0.07837	1.9	0.5497
+CellLevel_Wilcoxon_2of4	4263	0.3996	0.01272	3.18	0.00326	0.81	0.00512	1.28	0.01739	4.35	0.3897
+CellLevel_Wilcoxon_3of4	950	0.0891	0.00263	2.95	0.00073	0.82	0.00125	1.4	0.00482	5.41	0.3232
+CellLevel_Wilcoxon_4of4	196	0.0184	0.00095	5.18	0.00016	0.86	0.00019	1.03	0.00087	4.74	0.384
+Donor_ModT_FDR05	3157	0.2959	0.01033	3.49	0.00226	0.76	0.00712	2.41	0.00767	2.59	-0.0529
+Donor_ModT_FDR05_sign3of4	3157	0.2959	0.01033	3.49	0.00226	0.76	0.00712	2.41	0.00767	2.59	-0.0529
+Donor_OrdT_FDR05	32	0.003	3e-05	0.98	4e-05	1.4	3e-05	0.99	2e-05	0.75	-0.5061
+Donor_ModT_p01_sign4of4	29107	2.7284	0.07136	2.62	0.01755	0.64	0.05281	1.94	0.06468	2.37	-0.0209

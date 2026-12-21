@@ -1,0 +1,91 @@
+{
+  "generated_utc": "2026-12-19T10:55:35.499298+00:00",
+  "version": "2.2.1",
+  "n_files": 21,
+  "files": {
+    "pyproject.toml": {
+      "sha256": "45d7847def0f0408b5feecbef370bb8b9b0925967d80d89ed9d12df1a0d64053",
+      "bytes": 1453
+    },
+    "src/cellperturb_audit/__init__.py": {
+      "sha256": "b507cc5dec07a528a9a750767b2f8d286597e2fb5cf356da66f1ad30a710db1e",
+      "bytes": 2590
+    },
+    "src/cellperturb_audit/core.py": {
+      "sha256": "b29c794a68a152130a2492fe91cd3f2ef3894f1286933e0690667be004ed4ad4",
+      "bytes": 20022
+    },
+    "src/cellperturb_audit/autoregressive.py": {
+      "sha256": "0b1423afe93b41a3c122a8c791a9ca2c9087ebf8e9c71674b2ba816282a311d4",
+      "bytes": 8981
+    },
+    "src/cellperturb_audit/calibrated.py": {
+      "sha256": "cf782f201139451a4c8a0f4e0145fbc2bf1f695f6197df08c41d4b8f88d59e0e",
+      "bytes": 11704
+    },
+    "src/cellperturb_audit/controls.py": {
+      "sha256": "1104d3dadba232ca90e13e917799ddabe2776d8a73c0e21325ace6a93987b69d",
+      "bytes": 6211
+    },
+    "src/cellperturb_audit/replicate_de.py": {
+      "sha256": "a641e35746b8ec4dd97fbd3e8b9793759243b22e6d7e645782562eed874d75c3",
+      "bytes": 3698
+    },
+    "src/cellperturb_audit/reporting.py": {
+      "sha256": "83ef97c7bb016ce942ac0ac345f9e4965f0d92c3b6b849d555ee60dbd669ff39",
+      "bytes": 4887
+    },
+    "src/cellperturb_audit/cli.py": {
+      "sha256": "259059f83a9431e9194a69a87e99da9a70612203dea30fbf58df5cbc5ec6d5ba",
+      "bytes": 13943
+    },
+    "12_tests/test_cellperturb_audit_package.py": {
+      "sha256": "1c8070ed18c7acd67b13202e25452129375297c6abeb53e94d33cf5c1e4929ae",
+      "bytes": 8150
+    },
+    "16_v2.2_revision/A2_framework_validation/Table_S14_A2_Framework_Validation_Controls.tsv": {
+      "sha256": "2d545167b37cb0abd03d3000cac450ec46ede0d314462065391ac6557ea3bb8b",
+      "bytes": 7824
+    },
+    "16_v2.2_revision/A3_cpu_robustness/Table_S15_A3_InfoAccess_Matched_Controls.tsv": {
+      "sha256": "6c2a5f9292c7744e15f3a3314f3af73bf465d3e982a4e8badeda17feee0af78e",
+      "bytes": 778
+    },
+    "16_v2.2_revision/A3_cpu_robustness/Table_S16_A3_ReplicateAware_DE_D01.tsv": {
+      "sha256": "fc621399d4d18ac2d6885d628f5b91ed875b8de9e96fd41c5111ba5ecc3e7095",
+      "bytes": 986
+    },
+    "16_v2.2_revision/A3_gpu_matched/results/Table_S17_A3_Matched_Full8192_Greedy_vs_Temp07.tsv": {
+      "sha256": "f5faa23920aa9e1e4255f8310ae6f161b5a57c775cb24c5527c1ebc805f9a6d2",
+      "bytes": 5063
+    },
+    "16_v2.2_revision/A3_calibrated_bridge/Table_S18_A3_Calibrated_Metrics_and_Systema_Bridge.tsv": {
+      "sha256": "0e66a8534e01cec2e3f0814eb35fd716f16ed2a027b85bd3a6885a1db433423e",
+      "bytes": 27743
+    },
+    "16_v2.2_revision/A3_cpu_robustness/Table_S19_A3_PIE_ReplicateDE_Mechanistic_Dissection.tsv": {
+      "sha256": "3530d92e942b5dbd566479ee0694a6d7c365ce6750ee006fb25482a48fefc5dd",
+      "bytes": 5851
+    },
+    "16_v2.2_revision/A2_framework_validation/run_a2_framework_validation.py": {
+      "sha256": "761ca8facd93c31788e42b9803f389d2015ab6e97486aef335a2e8f8de06b5dc",
+      "bytes": 23399
+    },
+    "16_v2.2_revision/A3_cpu_robustness/run_a3_cpu_robustness.py": {
+      "sha256": "bc6deef3cf2d213b63336b8ced10b6c0a9408d1b48f22faf6805578175bc0179",
+      "bytes": 25676
+    },
+    "16_v2.2_revision/A3_cpu_robustness/run_a3_pie_replicate_de_dissection.py": {
+      "sha256": "a86b040bc6b8d84e816af30abf9374ea9dd1102e2569ff3d951feb5e87669067",
+      "bytes": 13835
+    },
+    "16_v2.2_revision/A3_calibrated_bridge/run_a3_calibrated_and_systema_bridge.py": {
+      "sha256": "5e136a1d0768c8352415fa6db1a5f66c3bc0a0e9f98fa8d14cada1eba92a831a",
+      "bytes": 31423
+    },
+    "16_v2.2_revision/A3_gpu_matched/analyze_a3_gpu_results.py": {
+      "sha256": "b8440bbbb9f0a2cd277e39505888b15ce88f4107c928985c3250c2eb5c70b6e1",
+      "bytes": 14023
+    }
+  }
+}

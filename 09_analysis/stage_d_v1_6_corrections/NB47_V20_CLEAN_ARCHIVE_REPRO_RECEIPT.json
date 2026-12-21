@@ -1,0 +1,49 @@
+{
+  "timestamp_utc": "2026-12-11T10:35:21.910119+00:00",
+  "verification_id": "NB47_V20_FINAL_ZENODO_CLEAN_EXTRACTION_VERIFICATION",
+  "scope_clarification": "Clean-extraction SHA256 & pytest verification of unmodified v2.0 release archives plus cryptographic SHA256 continuity proof against NB46 full 4,175/4,175 Stage C CPU reproduction (zero changes to evaluator, frozen predictions, NPZs, or Stage C JSON).",
+  "execution_environment": {
+    "os": "Windows 11",
+    "python_version": "3.12.4",
+    "architecture": "AMD64",
+    "hardware_mode": "CPU-only (USD 0.00)"
+  },
+  "verified_v20_public_archives": {
+    "code_and_data_archive": {
+      "filename": "CellPerturb-Audit-Zenodo-Code-and-Data-v2.0.zip",
+      "bytes": 94942804,
+      "sha256": "e50cb0c0eb6dfa6ab84ffd62f926cdc129369eabcaf1fe280ff97ab4a5defcdd",
+      "verified_members_sha256": 195,
+      "contains_manuscript_or_figures": false
+    },
+    "companion_npz_archive": {
+      "filename": "CellPerturb-Audit-Experimental-Data-NPZ-v2.0.zip",
+      "bytes": 705337290,
+      "sha256": "9bc200e1afea830bef2569b6dc126bce6bc79a93d13ab3bcd00e7665949307f0",
+      "verified_members_sha256": 6
+    },
+    "anonymous_reviewer_code_archive_twin": {
+      "filename": "CellPerturb-Audit-Anonymous-Reviewer-Code-and-Data-v2.0.zip",
+      "bytes": 94937488,
+      "sha256": "380a5b712d51e96d5b2b21f68feba64e9fc3d466da368dec40b311b9e9f6cf6b",
+      "zero_identifying_leaks_verified": true,
+      "clean_extract_pytest_passed": 51
+    }
+  },
+  "clean_extracted_pytest": {
+    "n_passed": 51,
+    "summary_line": "============================= 51 passed in 11.27s ============================="
+  },
+  "stage_c_confirmatory_reproduction_continuity": {
+    "source_receipt": "NB46_V19_CLEAN_ARCHIVE_REPRO_RECEIPT.json",
+    "n_numeric_leaves_compared": 4175,
+    "max_abs_diff_primary_and_comparators": 0.0,
+    "max_abs_diff_all_leaves_incl_mlp": 0.0,
+    "exact_reproduction_primary_pass": true,
+    "verified_bit_identical_critical_files": 11,
+    "stage_c_json_sha256": "0a8b73c07623bf55f88d174dd28ea95327006da0657265f0cb4a826e85045682",
+    "portable_evaluator_sha256": "9cc273b179878b72510565a8d2dafd85b0dba7af096d49b3c01aeb9fa5c876b8"
+  },
+  "total_verification_seconds": 77.67,
+  "hash_integrity_guarantee": "Saved as an external sidecar AFTER finalizing both v2.0 Zenodo ZIPs, ensuring zero circular hash mutation."
+}

@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cellperturb-audit"
+version = "2.2.1"
+description = "A validated four-layer reliability audit framework for cellular perturbation prediction models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Rashid Kadayil", email = "rashidmstar@pondiuni.ac.in" },
+  { name = "Sivaranjani Chanemougame", email = "sivaranjanick4763@pondiuni.ac.in" },
+]
+keywords = [
+  "single-cell transcriptomics",
+  "Perturb-seq",
+  "CRISPRi",
+  "perturbation prediction",
+  "benchmark auditing",
+  "reproducibility",
+  "foundation models",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+decoders = [
+  "torch>=2.0",
+  "safetensors>=0.4",
+]
+dev = [
+  "pytest>=7.4",
+]
+
+[project.scripts]
+cellperturb-audit = "cellperturb_audit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Rashidmstar12/CellPerturb-Audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]

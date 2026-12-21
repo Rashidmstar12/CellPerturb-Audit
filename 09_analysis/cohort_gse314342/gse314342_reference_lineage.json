@@ -1,0 +1,165 @@
+[
+  {
+    "reference_id": "R0_external_crispri_mean",
+    "source_studies": [
+      "Replogle2022_K562",
+      "Replogle2022_RPE1",
+      "Nadig2024_HepG2",
+      "Nadig2024_Jurkat"
+    ],
+    "source_donors": [
+      "external_cell_lines"
+    ],
+    "source_condition_ids": [
+      "external_decoders"
+    ],
+    "split_membership": [
+      "EXTERNAL_ONLY"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "e74ed40da290d02f42129fe5133d435712f5ef4fa27c390edea1cb4a78c80723"
+  },
+  {
+    "reference_id": "R1_D123_dev_mean",
+    "source_studies": [
+      "D01_GSE314342"
+    ],
+    "source_donors": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "source_condition_ids": [
+      "SHLD1"
+    ],
+    "split_membership": [
+      "development"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "5a05f16664cb9a998c7621c98d06ed84d153786a804a0d12766e779738aaa5c9"
+  },
+  {
+    "reference_id": "R2_D123_dev_mean",
+    "source_studies": [
+      "D01_GSE314342"
+    ],
+    "source_donors": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "source_condition_ids": [
+      "SHLD1",
+      "IFIT5",
+      "NDUFV3"
+    ],
+    "split_membership": [
+      "development"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "f04dde62c7a3bb323a37f6bb61af061a47d8fe7ce1bc66f68a8d713b8e86df45"
+  },
+  {
+    "reference_id": "R3_D123_dev_mean",
+    "source_studies": [
+      "D01_GSE314342"
+    ],
+    "source_donors": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "source_condition_ids": [
+      "SHLD1",
+      "IFIT5",
+      "NDUFV3",
+      "TRIP12",
+      "CCNC",
+      "LRRC37A3",
+      "CTBP1"
+    ],
+    "split_membership": [
+      "development"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "9c3b01d25f5ae05281f356c4386ab6003dc6b2f01d86f491366e583e41c4461a"
+  },
+  {
+    "reference_id": "R4_D123_dev_mean",
+    "source_studies": [
+      "D01_GSE314342"
+    ],
+    "source_donors": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "source_condition_ids": [
+      "SHLD1",
+      "IFIT5",
+      "NDUFV3",
+      "TRIP12",
+      "CCNC",
+      "LRRC37A3",
+      "CTBP1",
+      "ZNF3",
+      "RYK",
+      "XPNPEP1",
+      "IFT122",
+      "SAR1B",
+      "BRI3BP",
+      "TRAF3"
+    ],
+    "split_membership": [
+      "development"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "851a3d77ea373c762b05ca50d5b346ca9ebbfe10909ecfc26b099c5f10015393"
+  },
+  {
+    "reference_id": "R5_D123_dev_mean",
+    "source_studies": [
+      "D01_GSE314342"
+    ],
+    "source_donors": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "source_condition_ids": [
+      "SHLD1",
+      "IFIT5",
+      "NDUFV3",
+      "TRIP12",
+      "CCNC",
+      "LRRC37A3",
+      "CTBP1",
+      "ZNF3",
+      "RYK",
+      "XPNPEP1",
+      "IFT122",
+      "SAR1B",
+      "BRI3BP",
+      "TRAF3",
+      "PLAUR",
+      "KDELR2",
+      "CYP20A1",
+      "SYNJ2BP",
+      "RFX5",
+      "CCSER2",
+      "HSD17B4",
+      "ZNF283",
+      "PTK2B",
+      "ELOF1",
+      "USF2",
+      "RXYLT1",
+      "ALS2CL",
+      "MAP3K7CL"
+    ],
+    "split_membership": [
+      "development"
+    ],
+    "normalization_version": "cellgemma_v1_log1p_cp10k_17995_hgnc",
+    "vector_sha256": "8f3be119423997598ea08eaaa5cb1788622d647657e430e67c60ba106a19aef1"
+  }
+]

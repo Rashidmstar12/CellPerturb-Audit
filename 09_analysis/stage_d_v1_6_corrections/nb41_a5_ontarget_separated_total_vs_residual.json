@@ -1,0 +1,176 @@
+{
+  "timestamp_utc": "2026-12-04T18:07:28.971021+00:00",
+  "cohorts": {
+    "D03": {
+      "n_conditions": 22,
+      "n_targets_in_pb_universe": 22,
+      "total_expression_knockdown_pb_scale": {
+        "definition": "Fraction of in-universe perturbations with predicted total-expression delta_pred[g_target] < 0 (apples-to-apples across models).",
+        "observed_neg_frac": 0.9545,
+        "B03_R5_neg_frac": 0.3636,
+        "B05_Ridge_R5_neg_frac": 0.4091,
+        "CellGemma_R5_official_reconstructed_neg_frac": 0.6364,
+        "CellGemma_R5_dev_calibrated_TrackB_neg_frac": 0.5455,
+        "median_target_delta": {
+          "observed": -0.3292,
+          "B03_R5": 0.0028,
+          "B05_Ridge_R5": 0.0047,
+          "CellGemma_R5_official": -0.0177,
+          "CellGemma_R5_dev_calibrated": -0.0019
+        }
+      },
+      "residual_level_ontarget_pb_scale": {
+        "definition": "Residual sign relative to clipped R5 mean shift (distinct from total-expression knockdown!).",
+        "observed_residual_neg_frac": 0.9545,
+        "B05_Ridge_residual_neg_frac": 0.5,
+        "CellGemma_R5_emitted_any_sign_frac": 0.4545,
+        "CellGemma_R5_emitted_neg_frac": 0.2727,
+        "CellGemma_R5_emitted_pos_frac": 0.1818,
+        "CellGemma_R5_not_emitted_frac": 0.5455,
+        "CellGemma_R5_conditional_neg_given_emitted": 0.6,
+        "CellGemma_R5_median_emitted_rank_when_present": 894.5
+      },
+      "total_expression_knockdown_mpc_scale_shared_PIE_genes": {
+        "n_targets_in_shared_mpc_universe": 22,
+        "observed_mpc_neg_frac": 0.9545,
+        "B03_R5_mpc_neg_frac": 0.5909,
+        "B05_Ridge_R5_mpc_neg_frac": 0.5,
+        "PIE_delta_p_clipped_mpc_neg_frac": 0.7727
+      }
+    },
+    "D01": {
+      "n_conditions": 240,
+      "n_targets_in_pb_universe": 228,
+      "total_expression_knockdown_pb_scale": {
+        "definition": "Fraction of in-universe perturbations with predicted total-expression delta_pred[g_target] < 0 (apples-to-apples across models).",
+        "observed_neg_frac": 0.9254,
+        "B03_R5_neg_frac": 0.6053,
+        "B05_Ridge_R5_neg_frac": 0.5877,
+        "CellGemma_R5_official_reconstructed_neg_frac": 0.6096,
+        "CellGemma_R5_dev_calibrated_TrackB_neg_frac": 0.6096,
+        "median_target_delta": {
+          "observed": -0.1989,
+          "B03_R5": -0.0006,
+          "B05_Ridge_R5": -0.0004,
+          "CellGemma_R5_official": -0.0007,
+          "CellGemma_R5_dev_calibrated": -0.0007
+        }
+      },
+      "residual_level_ontarget_pb_scale": {
+        "definition": "Residual sign relative to clipped R5 mean shift (distinct from total-expression knockdown!).",
+        "observed_residual_neg_frac": 0.9605,
+        "B05_Ridge_residual_neg_frac": 0.4825,
+        "CellGemma_R5_emitted_any_sign_frac": 0.057,
+        "CellGemma_R5_emitted_neg_frac": 0.0351,
+        "CellGemma_R5_emitted_pos_frac": 0.0219,
+        "CellGemma_R5_not_emitted_frac": 0.943,
+        "CellGemma_R5_conditional_neg_given_emitted": 0.6154,
+        "CellGemma_R5_median_emitted_rank_when_present": 576.0
+      },
+      "total_expression_knockdown_mpc_scale_shared_PIE_genes": {
+        "n_targets_in_shared_mpc_universe": 228,
+        "observed_mpc_neg_frac": 0.9298,
+        "B03_R5_mpc_neg_frac": 0.3465,
+        "B05_Ridge_R5_mpc_neg_frac": 0.3947,
+        "PIE_delta_p_clipped_mpc_neg_frac": 0.7325
+      }
+    },
+    "D02_Ctrl": {
+      "n_conditions": 167,
+      "n_targets_in_pb_universe": 163,
+      "total_expression_knockdown_pb_scale": {
+        "definition": "Fraction of in-universe perturbations with predicted total-expression delta_pred[g_target] < 0 (apples-to-apples across models).",
+        "observed_neg_frac": 0.8773,
+        "B03_R5_neg_frac": 0.4663,
+        "B05_Ridge_R5_neg_frac": 0.4172,
+        "CellGemma_R5_official_reconstructed_neg_frac": 0.5399,
+        "CellGemma_R5_dev_calibrated_TrackB_neg_frac": 0.4601,
+        "median_target_delta": {
+          "observed": -0.071,
+          "B03_R5": 0.0,
+          "B05_Ridge_R5": 0.0002,
+          "CellGemma_R5_official": -0.0001,
+          "CellGemma_R5_dev_calibrated": 0.0
+        }
+      },
+      "residual_level_ontarget_pb_scale": {
+        "definition": "Residual sign relative to clipped R5 mean shift (distinct from total-expression knockdown!).",
+        "observed_residual_neg_frac": 0.8834,
+        "B05_Ridge_residual_neg_frac": 0.4663,
+        "CellGemma_R5_emitted_any_sign_frac": 0.2577,
+        "CellGemma_R5_emitted_neg_frac": 0.0982,
+        "CellGemma_R5_emitted_pos_frac": 0.1595,
+        "CellGemma_R5_not_emitted_frac": 0.7423,
+        "CellGemma_R5_conditional_neg_given_emitted": 0.381,
+        "CellGemma_R5_median_emitted_rank_when_present": 1130.5
+      }
+    },
+    "D02_LPS": {
+      "n_conditions": 167,
+      "n_targets_in_pb_universe": 163,
+      "total_expression_knockdown_pb_scale": {
+        "definition": "Fraction of in-universe perturbations with predicted total-expression delta_pred[g_target] < 0 (apples-to-apples across models).",
+        "observed_neg_frac": 0.8589,
+        "B03_R5_neg_frac": 0.4601,
+        "B05_Ridge_R5_neg_frac": 0.4663,
+        "CellGemma_R5_official_reconstructed_neg_frac": 0.5092,
+        "CellGemma_R5_dev_calibrated_TrackB_neg_frac": 0.4601,
+        "median_target_delta": {
+          "observed": -0.0874,
+          "B03_R5": 0.0,
+          "B05_Ridge_R5": 0.0001,
+          "CellGemma_R5_official": -0.0,
+          "CellGemma_R5_dev_calibrated": 0.0
+        }
+      },
+      "residual_level_ontarget_pb_scale": {
+        "definition": "Residual sign relative to clipped R5 mean shift (distinct from total-expression knockdown!).",
+        "observed_residual_neg_frac": 0.8528,
+        "B05_Ridge_residual_neg_frac": 0.4601,
+        "CellGemma_R5_emitted_any_sign_frac": 0.2883,
+        "CellGemma_R5_emitted_neg_frac": 0.1656,
+        "CellGemma_R5_emitted_pos_frac": 0.1227,
+        "CellGemma_R5_not_emitted_frac": 0.7117,
+        "CellGemma_R5_conditional_neg_given_emitted": 0.5745,
+        "CellGemma_R5_median_emitted_rank_when_present": 802.0
+      }
+    },
+    "D02_Pooled": {
+      "n_conditions": 334,
+      "n_targets_in_pb_universe": 326,
+      "total_expression_knockdown_pb_scale": {
+        "definition": "Fraction of in-universe perturbations with predicted total-expression delta_pred[g_target] < 0 (apples-to-apples across models).",
+        "observed_neg_frac": 0.8681,
+        "B03_R5_neg_frac": 0.4632,
+        "B05_Ridge_R5_neg_frac": 0.4417,
+        "CellGemma_R5_official_reconstructed_neg_frac": 0.5245,
+        "CellGemma_R5_dev_calibrated_TrackB_neg_frac": 0.4601,
+        "median_target_delta": {
+          "observed": -0.0784,
+          "B03_R5": 0.0,
+          "B05_Ridge_R5": 0.0001,
+          "CellGemma_R5_official": -0.0,
+          "CellGemma_R5_dev_calibrated": 0.0
+        }
+      },
+      "residual_level_ontarget_pb_scale": {
+        "definition": "Residual sign relative to clipped R5 mean shift (distinct from total-expression knockdown!).",
+        "observed_residual_neg_frac": 0.8681,
+        "B05_Ridge_residual_neg_frac": 0.4632,
+        "CellGemma_R5_emitted_any_sign_frac": 0.273,
+        "CellGemma_R5_emitted_neg_frac": 0.1319,
+        "CellGemma_R5_emitted_pos_frac": 0.1411,
+        "CellGemma_R5_not_emitted_frac": 0.727,
+        "CellGemma_R5_conditional_neg_given_emitted": 0.4831,
+        "CellGemma_R5_median_emitted_rank_when_present": 948.0
+      },
+      "total_expression_knockdown_mpc_scale_shared_PIE_genes": {
+        "n_targets_in_shared_mpc_universe": 326,
+        "observed_mpc_neg_frac": 0.8681,
+        "B03_R5_mpc_neg_frac": 0.5092,
+        "B05_Ridge_R5_mpc_neg_frac": 0.4755,
+        "PIE_delta_p_clipped_mpc_neg_frac": 0.819
+      }
+    }
+  }
+}

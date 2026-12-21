@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-12-10T19:21:12.871488+00:00",
+  "verification_id": "NB46_V19_FINAL_ZENODO_CLEAN_EXTRACTION_CPU_REPRODUCTION",
+  "scope_clarification": "Offline CPU evaluation reproduction from finalized frozen predictions and derived experimental summary NPZs inside the exact unmodified v1.9 release archives (not independent GPU re-inference).",
+  "execution_environment": {
+    "os": "Windows 11",
+    "python_version": "3.12.4",
+    "architecture": "AMD64",
+    "hardware_mode": "CPU-only (USD 0.00)"
+  },
+  "verified_v19_public_archives": {
+    "code_and_data_archive": {
+      "filename": "CellPerturb-Audit-Zenodo-Code-and-Data-v1.9.zip",
+      "bytes": 94934192,
+      "sha256": "80638d9764e2b68d3a1d05691d92d057f1fc0337db27da93143a7ce2b6f33d21",
+      "verified_members_sha256": 193,
+      "contains_manuscript_or_figures": false
+    },
+    "companion_npz_archive": {
+      "filename": "CellPerturb-Audit-Experimental-Data-NPZ-v1.9.zip",
+      "bytes": 705337290,
+      "sha256": "9bc200e1afea830bef2569b6dc126bce6bc79a93d13ab3bcd00e7665949307f0",
+      "verified_members_sha256": 6
+    },
+    "anonymous_reviewer_code_archive_twin": {
+      "filename": "CellPerturb-Audit-Anonymous-Reviewer-Code-and-Data-v1.9.zip",
+      "bytes": 94928899,
+      "sha256": "37ef8535cfe798bb0d75eeb8671106d423460c54d14490bb6ba2a02e46a7775a",
+      "zero_identifying_leaks_verified": true,
+      "clean_extract_pytest_passed": 50
+    }
+  },
+  "clean_extracted_pytest": {
+    "n_passed": 50,
+    "summary_line": "============================= 50 passed in 34.15s ============================="
+  },
+  "clean_extracted_confirmatory_reproduction": {
+    "command": "python 07_src/evaluation/evaluate_stage_c_portable.py --data-root . --out-dir repro-out-v19 --reference-v14-json 09_analysis/stage_c_confirmatory_results/stage_c_confirmatory_results_v1_4.json",
+    "evaluation_seconds": 3698.3,
+    "n_numeric_leaves_compared": 4175,
+    "max_abs_diff_primary_and_comparators": 0.0,
+    "max_abs_diff_all_leaves_incl_mlp": 0.0,
+    "exact_reproduction_primary_pass": true
+  },
+  "total_verification_seconds": 3840.29,
+  "hash_integrity_guarantee": "This receipt is saved as an external sidecar and in the reviewer verification package AFTER finalizing both v1.9 Zenodo ZIPs, ensuring zero circular hash mutation."
+}

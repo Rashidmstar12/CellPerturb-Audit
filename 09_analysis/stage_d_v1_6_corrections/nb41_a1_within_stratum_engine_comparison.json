@@ -1,0 +1,161 @@
+{
+  "timestamp_utc": "2026-12-04T18:06:31.068700+00:00",
+  "notebook": "NB41_A1_A2_within_stratum_observational_engine_comparison",
+  "analysis_tier": "post_confirmatory_methodological_audit",
+  "title": "Within-Stratum Observational Inference-Engine Comparison (D02_GSE327644 Ctrl R0)",
+  "allocation_mechanism": "NONRANDOM sequential batch-index transition following Modal credit depletion during execution: Transformers BF16 processed 38 alphabetically ordered targets (AAGAB to E2F7, prefixes ['A', 'B', 'C', 'D', 'E']; batches S2_B013..S2_B016), whereas vLLM BF16 processed the remaining 129 targets (EIF2AK2 to ZNF79, prefixes E-Z; batches S2_B017..S2_B029).",
+  "methodological_limitations": [
+    "Nonrandom alphabetical A-C versus D-Z target allocation can covary with gene-symbol families or paralog clusters (e.g., ATP*, BCL*, CD*, CY* prefixes).",
+    "Sample size (n=38 vs n=129) provides limited power to detect modest engine differences.",
+    "Observational within-stratum similarity does NOT establish formal stochastic equivalence between Transformers and vLLM under temperature=0.7 sampling.",
+    "Cross-cohort differences in EOS termination rate (9.4% unadjusted pooled Transformers vs 41.4% vLLM) remain strongly confounded with dataset composition (D03=100% Transformers, D01=100% vLLM) and cannot be attributed definitively to either biological context or Simpson's paradox without matched-engine evaluation across all three cohorts."
+  ],
+  "transformers_targets_range": [
+    "AAGAB",
+    "E2F7"
+  ],
+  "vllm_targets_range": [
+    "EIF2AK2",
+    "ZNF79"
+  ],
+  "n_transformers": 38,
+  "n_vllm": 129,
+  "observed_metrics": {
+    "design_note": "Unconfounded within-stratum comparison inside D02_GSE327644 Ctrl R0 (identical cohort, stimulation state, reference vector, prompt template, and BF16 precision; split reflects sequential batch index S2_B013-016 [A-C targets, n=38] vs S2_B017-029 [D-Z targets, n=129]).",
+    "n_transformers": 38,
+    "n_vllm": 129,
+    "baseline_target_balance_check": {
+      "obs_delta_L2_norm": {
+        "n_a": 38,
+        "n_b": 129,
+        "mean_a": 3.01394,
+        "sd_a": 0.44862,
+        "median_a": 2.93854,
+        "mean_b": 3.10651,
+        "sd_b": 0.6892,
+        "median_b": 2.93399,
+        "mean_diff_a_minus_b": -0.09257,
+        "perm_p_two_sided": 0.43531,
+        "mann_whitney_p_two_sided": 0.90429
+      },
+      "B02_R0_baseline_pearson": {
+        "n_a": 38,
+        "n_b": 129,
+        "mean_a": 0.00571,
+        "sd_a": 0.02689,
+        "median_a": 0.00508,
+        "mean_b": 0.0037,
+        "sd_b": 0.02886,
+        "median_b": 0.0004,
+        "mean_diff_a_minus_b": 0.002,
+        "perm_p_two_sided": 0.70186,
+        "mann_whitney_p_two_sided": 0.58385
+      }
+    },
+    "eos_rate": {
+      "transformers": "6/38 (15.8%)",
+      "vllm": "13/129 (10.1%)",
+      "transformers_rate": 0.1579,
+      "vllm_rate": 0.1008,
+      "fisher_exact_p": 0.38328
+    },
+    "contradiction_presence_rate": {
+      "transformers": "19/38 (50.0%)",
+      "vllm": "76/129 (58.9%)",
+      "transformers_rate": 0.5,
+      "vllm_rate": 0.5891,
+      "fisher_exact_p": 0.35576
+    },
+    "new_tokens": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 7268.31579,
+      "sd_a": 2395.94749,
+      "median_a": 8192.0,
+      "mean_b": 7563.89922,
+      "sd_b": 2010.22992,
+      "median_b": 8192.0,
+      "mean_diff_a_minus_b": -295.58344,
+      "perm_p_two_sided": 0.5201,
+      "mann_whitney_p_two_sided": 0.38111
+    },
+    "valid_unique_genes": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 2064.92105,
+      "sd_a": 642.73236,
+      "median_a": 2285.0,
+      "mean_b": 2141.17829,
+      "sd_b": 583.99717,
+      "median_b": 2287.0,
+      "mean_diff_a_minus_b": -76.25724,
+      "perm_p_two_sided": 0.5037,
+      "mann_whitney_p_two_sided": 0.83818
+    },
+    "same_sign_duplicates": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 1383.26316,
+      "sd_a": 587.05912,
+      "median_a": 1512.5,
+      "mean_b": 1444.84496,
+      "sd_b": 514.33549,
+      "median_b": 1548.0,
+      "mean_diff_a_minus_b": -61.5818,
+      "perm_p_two_sided": 0.53729,
+      "mann_whitney_p_two_sided": 0.56563
+    },
+    "SP50_primary": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 0.01,
+      "sd_a": 0.01294,
+      "median_a": 0.0,
+      "mean_b": 0.01116,
+      "sd_b": 0.01519,
+      "median_b": 0.0,
+      "mean_diff_a_minus_b": -0.00116,
+      "perm_p_two_sided": 0.70746,
+      "mann_whitney_p_two_sided": 0.825
+    },
+    "CondDir50": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 0.52526,
+      "sd_a": 0.08196,
+      "median_a": 0.52,
+      "mean_b": 0.52868,
+      "sd_b": 0.0947,
+      "median_b": 0.54,
+      "mean_diff_a_minus_b": -0.00342,
+      "perm_p_two_sided": 0.84343,
+      "mann_whitney_p_two_sided": 0.78736
+    },
+    "Pearson_r_official_decoder": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 0.00037,
+      "sd_a": 0.03604,
+      "median_a": -0.00087,
+      "mean_b": 0.00722,
+      "sd_b": 0.03534,
+      "median_b": 0.00686,
+      "mean_diff_a_minus_b": -0.00685,
+      "perm_p_two_sided": 0.29914,
+      "mann_whitney_p_two_sided": 0.35461
+    },
+    "RMSE_official_decoder": {
+      "n_a": 38,
+      "n_b": 129,
+      "mean_a": 0.08312,
+      "sd_a": 0.01697,
+      "median_a": 0.08967,
+      "mean_b": 0.08595,
+      "sd_b": 0.0152,
+      "median_b": 0.0912,
+      "mean_diff_a_minus_b": -0.00283,
+      "perm_p_two_sided": 0.33473,
+      "mann_whitney_p_two_sided": 0.22261
+    }
+  }
+}
